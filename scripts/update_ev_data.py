@@ -91,7 +91,7 @@ def norm(s):
 def parse_rate(cr):
     cr = (cr or "").strip()
     if not cr:
-        return (None, None, False, False)
+        return (None, None, None, None, False, False)
     kwh_vals = [float(m) for m in re.findall(r"(\d+(?:\.\d+)?)\s*元\s*[/／每]\s*度", cr)]
     kwh_vals += [float(m) for m in re.findall(r"每度\s*(\d+(?:\.\d+)?)\s*元", cr)]
     kwh_vals += [float(m) for m in re.findall(r"1\s*度\s*(\d+(?:\.\d+)?)\s*元", cr)]
@@ -103,7 +103,9 @@ def parse_rate(cr):
     is_offpeak = ("離峰" in cr) and not bool(re.search(r"一般\s*/?\s*(\d+(?:\.\d+)?)\s*元", cr))
     return (
         round(min(pos_kwh), 2) if pos_kwh else None,
+        round(max(pos_kwh), 2) if pos_kwh else None,
         round(min(pos_min), 2) if pos_min else None,
+        round(max(pos_min), 2) if pos_min else None,
         zero_or_free,
         is_offpeak,
     )
@@ -230,7 +232,7 @@ def main():
                 continue
 
             cr = (s.get("ChargingRate") or "").strip()
-            min_kwh, min_min, zero_free, is_offpeak = parse_rate(cr)
+            min_kwh, max_kwh, min_min, max_min, zero_free, is_offpeak = parse_rate(cr)
             if min_kwh is None and min_min is None and not zero_free:
                 continue
 
@@ -267,8 +269,12 @@ def main():
             }
             if min_kwh is not None:
                 rec["kwh"] = min_kwh
+                if max_kwh is not None and max_kwh > min_kwh:
+                    rec["mkwh"] = max_kwh
             if min_min is not None:
                 rec["min"] = min_min
+                if max_min is not None and max_min > min_min:
+                    rec["mmin"] = max_min
             if zero_free and min_kwh is None and min_min is None:
                 rec["free"] = True
             if is_offpeak:
