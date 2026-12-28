@@ -1,0 +1,22 @@
+name: Probe OSM Camera Directions
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Run OSM Overpass direction probe (dry-run)
+        run: python3 scripts/probe_osm_directions.py

@@ -55,13 +55,38 @@ def http_get_bytes(url: str, timeout: int = 30) -> bytes:
         return resp.read()
 
 
-def fetch_npa_7320_count() -> int | None:
-    """Best-effort reference count check against Taiwan NPA dataset 7320."""
+def parse_taiwan_direction(raw: str) -> float | None:
+    """Parse explicit one-way compass direction strings from Taiwan NPA 7320 CSV."""
+    d = (raw or "").strip()
+    if not d or "雙向" in d or "雙" in d:
+        return None
+    if any(k in d for k in ("西南向東北", "西南往東北", "東北向")):
+        return 45.0
+    if any(k in d for k in ("東北向西南", "東北往西南", "西南向")):
+        return 225.0
+    if any(k in d for k in ("西北向東南", "西北往東南", "東南向")):
+        return 135.0
+    if any(k in d for k in ("東南向西北", "東南往西北", "西北向")):
+        return 315.0
+    if any(k in d for k in ("北向南", "北往南", "往南", "南下")) or d == "南向":
+        return 180.0
+    if any(k in d for k in ("南向北", "南往北", "往北", "北上")) or d == "北向":
+        return 0.0
+    if any(k in d for k in ("西向東", "西往東", "往東")) or d == "東向":
+        return 90.0
+    if any(k in d for k in ("東向西", "東往西", "往西")) or d == "西向":
+        return 270.0
+    return None
+
+
+def fetch_npa_7320_directions() -> tuple[int | None, dict[tuple[float, float], str]]:
+    """Best-effort reference count and direct-text lookup from Taiwan NPA dataset 7320."""
     try:
-        raw = http_get_bytes(NPA_7320_CSV_URL, timeout=20)
+        raw = http_get_bytes(NPA_7320_CSV_URL, timeout=25)
         text = raw.decode("utf-8-sig", errors="replace")
         reader = csv.reader(io.StringIO(text))
         count = 0
+        lookup: dict[tuple[float, float], str] = {}
         for row in reader:
             if len(row) < 9:
                 continue
@@ -72,10 +97,11 @@ def fetch_npa_7320_count() -> int | None:
                 continue
             if 20.0 <= lat <= 27.0 and 117.0 <= lng <= 123.5:
                 count += 1
-        return count
+                lookup[(round(lat, 4), round(lng, 4))] = row[7].strip()
+        return count, lookup
     except (urllib.error.URLError, TimeoutError, OSError, RuntimeError) as exc:
-        print(f"WARN: NPA 7320 reference check skipped: {exc}", file=sys.stderr)
-        return None
+        print(f"WARN: NPA 7320 fetch skipped: {exc}", file=sys.stderr)
+        return None, {}
 
 
 def normalize_features(geojson_data: dict) -> tuple[list[dict], Counter]:
@@ -194,7 +220,17 @@ def main() -> int:
     records, type_counts = normalize_features(geojson_data)
     validate_against_previous(records, type_counts, force=args.force)
 
-    npa_count = None if args.skip_npa else fetch_npa_7320_count()
+    npa_count, npa_dirs = (None, {}) if args.skip_npa else fetch_npa_7320_directions()
+    dir_backfilled_npa = 0
+    if npa_dirs:
+        for rec in records:
+            if rec.get("type") != "fixed" or rec.get("dir") is not None:
+                continue
+            raw_dir = npa_dirs.get((round(rec["lat"], 4), round(rec["lng"], 4)), "")
+            parsed = parse_taiwan_direction(raw_dir)
+            if parsed is not None:
+                rec["dir"] = parsed
+                dir_backfilled_npa += 1
 
     data_bytes = (
         json.dumps(records, ensure_ascii=False, separators=(",", ":")) + "\n"
@@ -213,6 +249,7 @@ def main() -> int:
         "red_light_count": type_counts["red_light"],
         "tech_count": type_counts["tech"],
         "npa_7320_count": npa_count,
+        "dir_backfilled_npa": dir_backfilled_npa,
         "sha256": sha256,
         "data_url": PUBLIC_DATA_URL,
     }
@@ -224,7 +261,7 @@ def main() -> int:
         f"OK: {len(records)} cameras "
         f"(fixed={type_counts['fixed']}, section={type_counts['section']}, "
         f"red_light={type_counts['red_light']}, tech={type_counts['tech']}, "
-        f"npa_7320={npa_count}, size={len(data_bytes)} bytes)"
+        f"npa_7320={npa_count}, dir_backfilled_npa={dir_backfilled_npa}, size={len(data_bytes)} bytes)"
     )
     return 0
 
