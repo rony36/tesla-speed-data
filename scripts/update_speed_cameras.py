@@ -29,6 +29,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 OUT_DATA = ROOT / "tw_speed_cameras.json"
 OUT_MANIFEST = ROOT / "cameras_manifest.json"
+OVERRIDES_FILE = ROOT / "camera_overrides.json"
 
 UPSTREAM_GEOJSON_URL = (
     "https://raw.githubusercontent.com/gde-pass/tw-speed-trap/main/data/cameras.geojson"
@@ -357,12 +358,64 @@ def validate_against_previous(new_records: list[dict], type_counts: Counter, for
             pass
 
 
+def apply_overrides(records: list[dict]) -> int:
+    if not OVERRIDES_FILE.exists():
+        return 0
+    raw = json.loads(OVERRIDES_FILE.read_text(encoding="utf-8"))
+    overrides = raw.get("overrides", {}) if isinstance(raw, dict) else {}
+    applied = 0
+    for rec in records:
+        ov = overrides.get(rec.get("id"))
+        if not isinstance(ov, dict):
+            continue
+        changed = False
+        if "is_highway" in ov and isinstance(ov["is_highway"], bool):
+            rec["is_highway"] = ov["is_highway"]
+            changed = True
+        if "limit" in ov and isinstance(ov["limit"], int):
+            rec["limit"] = ov["limit"]
+            changed = True
+        if "dir" in ov:
+            if ov["dir"] is None:
+                rec.pop("dir", None)
+            else:
+                rec["dir"] = round(float(ov["dir"]) % 360.0, 1)
+            changed = True
+        if changed:
+            applied += 1
+    return applied
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Update mirrored Taiwan speed camera dataset.")
     parser.add_argument("--force", action="store_true", help="Override drop-ratio safety guard.")
     parser.add_argument("--skip-npa", action="store_true", help="Skip NPA 7320 reference count check.")
     parser.add_argument("--skip-osm", action="store_true", help="Skip OSM Overpass direction backfill.")
+    parser.add_argument(
+        "--apply-overrides-only",
+        action="store_true",
+        help="Re-apply camera_overrides.json to existing tw_speed_cameras.json without fetching upstream.",
+    )
     args = parser.parse_args()
+
+    if args.apply_overrides_only:
+        records = json.loads(OUT_DATA.read_text(encoding="utf-8"))
+        # Strip any prior override-only is_highway keys before re-applying cleanly
+        for rec in records:
+            rec.pop("is_highway", None)
+        overrides_applied = apply_overrides(records)
+        data_bytes = (
+            json.dumps(records, ensure_ascii=False, separators=(",", ":")) + "\n"
+        ).encode("utf-8")
+        sha256 = hashlib.sha256(data_bytes).hexdigest()
+        OUT_DATA.write_bytes(data_bytes)
+        manifest = json.loads(OUT_MANIFEST.read_text(encoding="utf-8")) if OUT_MANIFEST.exists() else {}
+        manifest["updated_at"] = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+        manifest["overrides_applied"] = overrides_applied
+        manifest["sha256"] = sha256
+        OUT_MANIFEST.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print(f"OK (overrides-only): {len(records)} cameras, overrides_applied={overrides_applied}, size={len(data_bytes)} bytes")
+        return 0
 
     print(f"Fetching {UPSTREAM_GEOJSON_URL} ...")
     raw_geojson = http_get_bytes(UPSTREAM_GEOJSON_URL, timeout=45)
@@ -391,6 +444,8 @@ def main() -> int:
         print(f"Stage 2 OSM backfill for {len(osm_candidates)} non-bidirectional fixed cameras...")
         dir_backfilled_osm_sc_tag, dir_backfilled_osm_oneway = backfill_osm_directions(osm_candidates)
 
+    overrides_applied = apply_overrides(records)
+
     data_bytes = (
         json.dumps(records, ensure_ascii=False, separators=(",", ":")) + "\n"
     ).encode("utf-8")
@@ -411,6 +466,7 @@ def main() -> int:
         "dir_backfilled_npa": dir_backfilled_npa,
         "dir_backfilled_osm_sc_tag": dir_backfilled_osm_sc_tag,
         "dir_backfilled_osm_oneway": dir_backfilled_osm_oneway,
+        "overrides_applied": overrides_applied,
         "sha256": sha256,
         "data_url": PUBLIC_DATA_URL,
     }
@@ -424,7 +480,7 @@ def main() -> int:
         f"red_light={type_counts['red_light']}, tech={type_counts['tech']}, "
         f"npa_7320={npa_count}, dir_npa={dir_backfilled_npa}, "
         f"dir_osm_sc={dir_backfilled_osm_sc_tag}, dir_osm_oneway={dir_backfilled_osm_oneway}, "
-        f"size={len(data_bytes)} bytes)"
+        f"overrides={overrides_applied}, size={len(data_bytes)} bytes)"
     )
     return 0
 

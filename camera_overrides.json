@@ -1,0 +1,49 @@
+{
+  "_comment": "Curated per-camera overrides applied by scripts/update_speed_cameras.py. Keys are camera IDs in tw_speed_cameras.json. Supported fields: is_highway (bool), limit (int), dir (float|null), note (str, reference only).",
+  "overrides": {
+    "13940-45": {
+      "is_highway": false,
+      "note": "國道一號北向34.4K 實地為泰山橋下匝道口限速50，非主線/五楊高架"
+    },
+    "13940-6": {
+      "is_highway": false,
+      "note": "國道一號南向34.4K 實地為泰山橋下匝道口限速50，非主線/五楊高架"
+    },
+    "13940-121": {
+      "is_highway": false,
+      "note": "國道三號北向122.5K 實地為匝道限速40，非主線"
+    },
+    "13940-176": {
+      "is_highway": true,
+      "note": "基隆港西岸聯外道路(臺2己線)1.1K 真實快速道路主線限速50"
+    },
+    "d63a4013173b": {
+      "is_highway": false,
+      "note": "台中市大安區西濱公路(台61線)143.5K(近南埔路) 實地備註為橋下限速40"
+    },
+    "070189732986": {
+      "is_highway": true,
+      "note": "苗栗縣後龍台61線105.3K 工區主線真實限速50開拍"
+    },
+    "27e3298dc7a4": {
+      "is_highway": false,
+      "note": "基隆萬瑞快速公路(台62線)與基金二路一巷口 平面路口限速40"
+    },
+    "71322df8d2d4": {
+      "is_highway": false,
+      "note": "基隆台62甲線與東海街口 平面路口限速40"
+    },
+    "e6665a7dbdf2": {
+      "is_highway": false,
+      "note": "新竹縣中豐路與台68線路口 平面路口限速50"
+    },
+    "45242e8a488c": {
+      "is_highway": false,
+      "note": "彰化縣和美鎮台61乙與彰新路6段路口 平面路口限速60"
+    },
+    "be6c3675558c": {
+      "is_highway": false,
+      "note": "台南市南科南路與新港社高架橋前 平面路口限速60"
+    }
+  }
+}
