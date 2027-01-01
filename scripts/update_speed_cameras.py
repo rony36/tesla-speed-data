@@ -39,7 +39,9 @@ PUBLIC_DATA_URL = (
 )
 
 VALID_TYPES = {"fixed", "section", "red_light", "tech"}
-EXCLUDED_LANES = {"motorcycle", "slow"}
+# Only skip dedicated motorcycle lanes (cars cannot enter); keep "slow" lanes
+# because cars still enter them on wide boulevards (e.g., Taiwan Blvd).
+EXCLUDED_LANES = {"motorcycle"}
 OVERRIDE_COORD_FALLBACK_M = 25.0
 MIN_TOTAL = 2000
 MIN_SPEED_ENFORCEMENT = 1500  # fixed + section
