@@ -681,6 +681,30 @@
       "new_lng": 121.257026,
       "dir": null,
       "note": "GSV 2026-11 3-ray triangulated (RMS 0.56m, user-assisted + dual-angle verified) 391m farmland drift; SW curb concrete pedestal at 早月橋 18.7m SE of 仁和路二段×517巷, curved L-arm + cylindrical swivel turret (currently aimed SE 129.5°, Taoyuan Police 雙向, L=50)"
+    },
+    "6fbe6cd584c0": {
+      "lat": 24.961102,
+      "lng": 121.31854,
+      "new_lat": 24.96068,
+      "new_lng": 121.318233,
+      "dir": 111.0,
+      "note": "GSV 2024-07 & 2026-07 5-ray triangulated (RMS 0.07m, gsv-pole-hunter v1.4) 56.3m drift; intact raised median WNW of 八德轉運站 crosswalk opposite 權億汽車(和強路58號), fixed eastward L-arm 3-lens face ESE 111.0° (official 西往東, L=50)"
+    },
+    "11766ccd541b": {
+      "lat": 24.960634,
+      "lng": 121.318436,
+      "new_lat": 24.96138,
+      "new_lng": 121.316079,
+      "dir": 290.1,
+      "note": "GSV 2026-08 5-ray triangulated (RMS 0.87m, gsv-pole-hunter v1.4) 251.7m police-PDF copy-paste drift (was placed on 58號); raised center median opposite 金陽保修廠(和強路127號), fixed westward L-arm facing WNW 290.1° (official 往桃園方向, L=50)"
+    },
+    "9cd5652b750b": {
+      "lat": 24.990446,
+      "lng": 121.1744,
+      "new_lat": 24.990927,
+      "new_lng": 121.175515,
+      "dir": 116.8,
+      "note": "GSV 2026-05 4-ray triangulated (RMS 0.80m, gsv-pole-hunter v1.4, 14 calls) 124.7m factory parcel-centroid drift; SW curb at SE corner of 中福廠 wall(中正路四段353號), fixed non-swivel L-arm facing ESE 116.8° (official 往中壢方向, 50+警52 94m WNW, L=50)"
     }
   }
 }

@@ -487,8 +487,8 @@ def cmd_cleanup(args: argparse.Namespace) -> None:
 
 
 def normalize_negative_flag_values(argv: list[str]) -> list[str]:
-    """Allow `--offsets -90,-30,30,90` and `--lateral -9` without argparse error."""
-    value_flags = {"--offsets", "--lateral", "--dists", "--pitch"}
+    """Allow `--offsets -90,-30,30,90`, `--lateral -9`, and `--pano-id -...` without argparse error."""
+    value_flags = {"--offsets", "--lateral", "--dists", "--pitch", "--pano-id"}
     out: list[str] = []
     i = 0
     while i < len(argv):
@@ -503,7 +503,7 @@ def normalize_negative_flag_values(argv: list[str]) -> list[str]:
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Interactive GSV pole-hunting CLI (v1.4)")
+    ap = argparse.ArgumentParser(description="Interactive GSV pole-hunting CLI (v1.5)")
     sub = ap.add_subparsers(dest="cmd", required=True)
 
     ol = sub.add_parser("osm-lookup", help="Fast C++-filtered OSM address (w/ bracketing) & speed_camera lookup")
