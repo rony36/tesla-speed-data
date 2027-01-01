@@ -1025,6 +1025,100 @@
       "new_lng": 120.505202,
       "dir": 359.4,
       "note": "GSV 2025-03 4-ray triangulated (RMS 0.17m, gsv-pole-hunter v1.6.1); 國道三號北向 284.07K E shoulder pole 5-6m N of ETC 284.0K gantry, fixed NB 359.4° (警52 verified at 284.85K, L=110)"
+    },
+    "4ad243c4b657": {
+      "lat": 23.788769,
+      "lng": 120.271,
+      "new_lat": 23.788727,
+      "new_lng": 120.270857,
+      "dir": 21.4,
+      "note": "GSV dual-angle L3 locked (3-ray RMS 1.71m): 麥寮台17線中央分隔島南向北單向桿 axis 21.4° (L=60); excluded 1.16km dup ce82a8ec9c92"
+    },
+    "5f1e154b4be4": {
+      "lat": 23.789198,
+      "lng": 120.27038,
+      "new_lat": 23.789155,
+      "new_lng": 120.270636,
+      "dir": 106.0,
+      "note": "GSV dual-angle L3 locked (4-pano RMS 1.55m): 麥寮工業路中央分隔島西向東單向桿 axis 106.0° (L=70); fixes trailing-space 西向東 null dir bug"
+    },
+    "ce82a8ec9c92": {
+      "lat": 23.796311,
+      "lng": 120.278653,
+      "exclude": true,
+      "note": "GSV verified ghost duplicate of 4ad243c4b657 (台17×工業路); gov.tw:178358 pasted 橋頭 台17×154 coords 1,158m NE (zero NB pole)"
+    },
+    "eee540cd1b19": {
+      "lat": 24.176645,
+      "lng": 120.57916,
+      "new_lat": 24.176675,
+      "new_lng": 120.579154,
+      "dir": 285.7,
+      "note": "GSV 2025-12 dual-angle L3 locked (4-ray RMS 0.57m, 3.4m from raw): 龍井向上路六段10.2K 中央分隔島固定東向西單向桿 axis 285.7° (fixes cardinal 270°, L=60)"
+    },
+    "29a0137a960b": {
+      "lat": 24.20065,
+      "lng": 120.57022,
+      "exclude": true,
+      "note": "GSV 2026-01 verified ghost duplicate of eee540cd1b19 (向上路六段10.2K); gov.tw:83881 drifted 2,816m NW into 沙鹿區 50km/h section zone (zero pole)"
+    },
+    "c05790b0b232": {
+      "lat": 24.277452,
+      "lng": 120.71295,
+      "new_lat": 24.277422,
+      "new_lng": 120.712953,
+      "dir": 78.2,
+      "note": "GSV 2025-10 dual-angle L3 locked (5-ray RMS 0.18m, 3.4m from raw): 豐原國豐路一段501號(拖吊場前)單行道西向東固定桿 axis 78.2° (fixes cardinal 90°, L=50)"
+    },
+    "111cbd6968af": {
+      "lat": 24.27778,
+      "lng": 120.72178,
+      "exclude": true,
+      "note": "GSV 2024-08/2025-12 verified ghost duplicate of c05790b0b232 (國豐路一段501號); gov.tw:83881 drifted 897m E to 三豐路口 (zero pole)"
+    },
+    "52356d39c7b8": {
+      "lat": 24.09387,
+      "lng": 120.6401,
+      "new_lat": 24.093886,
+      "new_lng": 120.639287,
+      "dir": null,
+      "note": "GSV 2025-12 dual-angle L3 locked (3-ray RMS 0.04m, 82.6m W of raw): 烏日環河路二段春源鋼鐵中央分隔島手動轉向桿; official 東西雙向 keep dir=null (L=60)"
+    },
+    "7e41d6fdd655": {
+      "lat": 24.09453,
+      "lng": 120.637,
+      "exclude": true,
+      "note": "GSV 2025-12 verified ghost duplicate of 52356d39c7b8 (烏日環河路二段春源鋼鐵); gov.tw:7320 drifted 243m WNW (zero pole)"
+    },
+    "3f848db490a8": {
+      "lat": 24.12745,
+      "lng": 120.62967,
+      "new_lat": 24.127427,
+      "new_lng": 120.629701,
+      "dir": 137.8,
+      "note": "GSV 2025-09/2022-07 dual-angle L3 locked (4-ray RMS 0.07m, 4.1m from raw): 南屯環中路四段643號(近永春東五路)中央分隔島固定北向南桿 axis 137.8° (fixes cardinal 180° by -42.2°, L=60)"
+    },
+    "7ec7020b898c": {
+      "lat": 24.13112,
+      "lng": 120.62593,
+      "exclude": true,
+      "note": "GSV 2025-09 verified ghost duplicate of 3f848db490a8 (環中路四段643號); gov.tw:83881 drifted 560m NW (zero pole)"
+    },
+    "3b40db9d8682": {
+      "lat": 24.13171,
+      "lng": 120.70705,
+      "new_lat": 24.131544,
+      "new_lng": 120.70707,
+      "dir": 22.7,
+      "note": "GSV 2025-11 dual-angle L3 locked (4-ray RMS 0.25m, 18.6m S of raw): 東區環中東路四段近東義街口(台74橋下)往北固定桿 axis 22.7° (L=50); distinct from 53d9359b0cf4"
+    },
+    "53d9359b0cf4": {
+      "lat": 24.14412,
+      "lng": 120.712036,
+      "new_lat": 24.1441,
+      "new_lng": 120.712076,
+      "dir": 25.2,
+      "note": "GSV 2025-12 dual-angle L3 locked (4.6m from raw): real NB pole at 太平區環中東路四段×十甲路口 axis 25.2° (L=50); 7320 text mislabeled 東義街口, NOT dup of 3b40db9d8682"
     }
   }
 }
