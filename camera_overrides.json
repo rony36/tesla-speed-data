@@ -649,6 +649,30 @@
       "new_lng": 121.261664,
       "dir": null,
       "note": "GSV 2024-08 & 2026-06 4-pano triangulated (<1.2m err, gsv-pole-hunter v1.1, 19 calls) 120m alley-interior drift; center-median swivel pole ~25m WSW of 文中路一段265巷, Taoyuan Police PDF upgraded to 雙向, keep bidirectional (L=50)"
+    },
+    "77a5f6a8ad2b": {
+      "lat": 25.13194,
+      "lng": 121.7445,
+      "new_lat": 25.1321,
+      "new_lng": 121.745032,
+      "dir": 211.0,
+      "note": "GSV dual-angle verified (gsv-pole-hunter v1.2, 13 calls, 4-ray RMS 1.35m) 56.5m drift; NW curb of 義一路 43.3m NE of 信二×義一, fixed non-swivel L-arm facing 211.0° SW (+31° fix from coarse 180°, L=50)"
+    },
+    "2881fb96a924": {
+      "lat": 24.275433,
+      "lng": 120.78272,
+      "new_lat": 24.274677,
+      "new_lng": 120.783689,
+      "dir": 275.8,
+      "note": "GSV dual-angle verified (gsv-pole-hunter v1.2, 15 calls, 5-ray RMS 0.3-2.1m) 130m residential-alley drift; center median ~25m E of 豐勢路×廣華街, strictly one-way WB 275.8° (台3線 legal 北向南 runs E->W here; fixed non-swivel 2-lens housing + 70+警52 140m E, zero EB sign)"
+    },
+    "1f28b82906e0": {
+      "lat": 25.021631,
+      "lng": 121.362755,
+      "new_lat": 25.020522,
+      "new_lng": 121.362608,
+      "dir": null,
+      "note": "GSV 2025-10/11 5-ray triangulated (gsv-pole-hunter v1.2, 17 calls, 0.72m RMS) 124.1m lane-interior drift (geocoded to 829巷11之1號); center median of 振興路 opposite 欣聲貨柜屋, perpendicular shot proved rotatable swivel turret matching 2026 Taoyuan Police 雙向 (L=50)"
     }
   }
 }

@@ -235,15 +235,18 @@ for obj in osmium.FileProcessor(pbf).with_filter(osmium.filter.EntityFilter(osmi
         if d <= rad_m:
             cams.append({{"node_id": obj.id, "lat": round(la,6), "lng": round(lo,6), "dist_m": round(d,1), "tags": dict(obj.tags)}})
 
-# 2. Fast C++ KeyFilter for addr:housenumber (with automatic bracketing fallback!)
+# 2. Fast C++ KeyFilter for addr:housenumber (with main-road vs lane separation + same-parity bracketing!)
 bracket = []
 if houseno or street:
     import re
     def parse_num(s):
-        m = re.match(r"^(\d+)", str(s or "").strip())
+        m = re.match(r"^(\\d+)", str(s or "").strip())
         return int(m.group(1)) if m else None
     target_num = parse_num(houseno)
-    all_on_street = []
+    want_lane = any(k in street for k in ("巷", "弄"))
+    main_on_street = []
+    lane_on_street = []
+    lane_addrs = []
     for obj in osmium.FileProcessor(pbf).with_filter(osmium.filter.EntityFilter(osmium.osm.NODE)).with_filter(osmium.filter.KeyFilter("addr:housenumber")):
         if not obj.location.valid():
             continue
@@ -259,20 +262,31 @@ if houseno or street:
         if d > rad_m:
             continue
         rec = {{"node_id": obj.id, "lat": round(la,6), "lng": round(lo,6), "dist_m": round(d,1), "street": st, "housenumber": hn, "name": obj.tags.get("name",""), "full": full}}
-        all_on_street.append((parse_num(hn), rec))
+        is_sub_lane = (not want_lane) and any(k in st for k in ("巷", "弄"))
+        num = parse_num(hn)
+        if is_sub_lane:
+            lane_on_street.append((num, rec))
+        else:
+            main_on_street.append((num, rec))
         if not houseno or (houseno == hn or f"{{houseno}}號" in hn or houseno in full):
-            addrs.append(rec)
-    if not addrs and target_num is not None and all_on_street:
-        lows = [x for x in all_on_street if x[0] is not None and x[0] < target_num and x[0] % 2 == target_num % 2]
-        highs = [x for x in all_on_street if x[0] is not None and x[0] > target_num and x[0] % 2 == target_num % 2]
+            if is_sub_lane:
+                lane_addrs.append(rec)
+            else:
+                addrs.append(rec)
+    pool = main_on_street if main_on_street else lane_on_street
+    if not addrs and target_num is not None and pool:
+        lows = [x for x in pool if x[0] is not None and x[0] < target_num and x[0] % 2 == target_num % 2]
+        highs = [x for x in pool if x[0] is not None and x[0] > target_num and x[0] % 2 == target_num % 2]
         if not lows:
-            lows = [x for x in all_on_street if x[0] is not None and x[0] < target_num]
+            lows = [x for x in pool if x[0] is not None and x[0] < target_num]
         if not highs:
-            highs = [x for x in all_on_street if x[0] is not None and x[0] > target_num]
+            highs = [x for x in pool if x[0] is not None and x[0] > target_num]
         if lows:
             bracket.append(max(lows, key=lambda x: x[0])[1])
         if highs:
             bracket.append(min(highs, key=lambda x: x[0])[1])
+    if not addrs and lane_addrs:
+        addrs = lane_addrs
 
 cams.sort(key=lambda x: x["dist_m"])
 addrs.sort(key=lambda x: x["dist_m"])
