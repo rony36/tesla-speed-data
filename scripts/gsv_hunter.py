@@ -235,8 +235,15 @@ for obj in osmium.FileProcessor(pbf).with_filter(osmium.filter.EntityFilter(osmi
         if d <= rad_m:
             cams.append({{"node_id": obj.id, "lat": round(la,6), "lng": round(lo,6), "dist_m": round(d,1), "tags": dict(obj.tags)}})
 
-# 2. Fast C++ KeyFilter for addr:housenumber (if requested)
+# 2. Fast C++ KeyFilter for addr:housenumber (with automatic bracketing fallback!)
+bracket = []
 if houseno or street:
+    import re
+    def parse_num(s):
+        m = re.match(r"^(\d+)", str(s or "").strip())
+        return int(m.group(1)) if m else None
+    target_num = parse_num(houseno)
+    all_on_street = []
     for obj in osmium.FileProcessor(pbf).with_filter(osmium.filter.EntityFilter(osmium.osm.NODE)).with_filter(osmium.filter.KeyFilter("addr:housenumber")):
         if not obj.location.valid():
             continue
@@ -248,15 +255,28 @@ if houseno or street:
         full = obj.tags.get("addr:full") or ""
         if street and (street not in st and street not in full):
             continue
-        if houseno and (houseno != hn and f"{{houseno}}號" not in hn and houseno not in full):
-            continue
         d = dist_m(clat, clng, la, lo)
-        if d <= rad_m:
-            addrs.append({{"node_id": obj.id, "lat": round(la,6), "lng": round(lo,6), "dist_m": round(d,1), "street": st, "housenumber": hn, "name": obj.tags.get("name",""), "full": full}})
+        if d > rad_m:
+            continue
+        rec = {{"node_id": obj.id, "lat": round(la,6), "lng": round(lo,6), "dist_m": round(d,1), "street": st, "housenumber": hn, "name": obj.tags.get("name",""), "full": full}}
+        all_on_street.append((parse_num(hn), rec))
+        if not houseno or (houseno == hn or f"{{houseno}}號" in hn or houseno in full):
+            addrs.append(rec)
+    if not addrs and target_num is not None and all_on_street:
+        lows = [x for x in all_on_street if x[0] is not None and x[0] < target_num and x[0] % 2 == target_num % 2]
+        highs = [x for x in all_on_street if x[0] is not None and x[0] > target_num and x[0] % 2 == target_num % 2]
+        if not lows:
+            lows = [x for x in all_on_street if x[0] is not None and x[0] < target_num]
+        if not highs:
+            highs = [x for x in all_on_street if x[0] is not None and x[0] > target_num]
+        if lows:
+            bracket.append(max(lows, key=lambda x: x[0])[1])
+        if highs:
+            bracket.append(min(highs, key=lambda x: x[0])[1])
 
 cams.sort(key=lambda x: x["dist_m"])
 addrs.sort(key=lambda x: x["dist_m"])
-print(json.dumps({{"osm_speed_cameras": cams[:10], "osm_addresses": addrs[:10]}}, ensure_ascii=False, indent=2))
+print(json.dumps({{"osm_speed_cameras": cams[:10], "osm_addresses": addrs[:10], "osm_address_bracket": bracket}}, ensure_ascii=False, indent=2))
 """
     cmd = [
         "uv",
@@ -403,13 +423,41 @@ def cmd_zoom(args: argparse.Namespace) -> None:
     ]
     tiles: list[Image.Image] = []
     meta_rows: list[dict] = []
+    seen_keys: set[tuple[str, int]] = set()
     for tag, la, lo, hdg in specs:
-        im, info = render_tile(key, tag, la, lo, hdg, args.fov, args.pitch, args.radius)
+        meta = fetch_metadata(key, la, lo, args.radius)
+        if meta.get("status") == "OK":
+            k = (meta["pano_id"], round(hdg))
+            if k in seen_keys:
+                meta_rows.append({"tag": tag, "status": "SKIPPED_DUP_PANO", "pano_id": meta["pano_id"]})
+                continue
+            seen_keys.add(k)
+        im, info = render_tile(key, tag, la, lo, hdg, args.fov, args.pitch, args.radius, pano_override=meta)
         tiles.append(im)
         meta_rows.append(info)
     out_path = out_dir / f"{args.tag}.jpg"
     save_grid(tiles, out_path)
     print(json.dumps({"out": str(out_path), "tiles": meta_rows}, ensure_ascii=False, indent=2))
+
+
+def cmd_shot(args: argparse.Namespace) -> None:
+    """Surgical 1-tile shot directly on an exact pano_id (immune to CAoS hijacking) or lat/lng."""
+    key = load_api_key()
+    out_dir = HUNT_DIR / args.cid
+    if args.pano_id:
+        # Query free metadata by pano_id to get exact lat/lng/date for banner
+        params = urllib.parse.urlencode({"pano": args.pano_id, "key": key})
+        bump_usage(meta_delta=1)
+        with urllib.request.urlopen(
+            f"https://maps.googleapis.com/maps/api/streetview/metadata?{params}", timeout=15
+        ) as resp:
+            meta = json.loads(resp.read().decode("utf-8"))
+        im, info = render_tile(key, args.tag, 0.0, 0.0, args.heading, args.fov, args.pitch, pano_override=meta)
+    else:
+        im, info = render_tile(key, args.tag, args.lat, args.lng, args.heading, args.fov, args.pitch, args.radius)
+    out_path = out_dir / f"{args.tag}.jpg"
+    save_grid([im], out_path)
+    print(json.dumps({"out": str(out_path), "tile": info}, ensure_ascii=False, indent=2))
 
 
 def cmd_cleanup(args: argparse.Namespace) -> None:
@@ -441,10 +489,10 @@ def normalize_negative_flag_values(argv: list[str]) -> list[str]:
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Interactive GSV pole-hunting CLI (v1.1)")
+    ap = argparse.ArgumentParser(description="Interactive GSV pole-hunting CLI (v1.2)")
     sub = ap.add_subparsers(dest="cmd", required=True)
 
-    ol = sub.add_parser("osm-lookup", help="Fast C++-filtered OSM address & speed_camera lookup")
+    ol = sub.add_parser("osm-lookup", help="Fast C++-filtered OSM address (w/ bracketing) & speed_camera lookup")
     ol.add_argument("--lat", type=float, required=True)
     ol.add_argument("--lng", type=float, required=True)
     ol.add_argument("--radius-m", type=int, default=800)
@@ -489,7 +537,7 @@ def main() -> None:
     c.add_argument("--radius", type=int, default=25)
     c.set_defaults(func=cmd_chase)
 
-    z = sub.add_parser("zoom", help="Dual-angle fov=30..35 close-up around candidate pole")
+    z = sub.add_parser("zoom", help="Dual-angle fov=30..35 close-up around candidate pole (auto-dedups panos)")
     z.add_argument("--cid", required=True)
     z.add_argument("--tag", default="zoom")
     z.add_argument("--lat", type=float, required=True)
@@ -501,6 +549,18 @@ def main() -> None:
     z.add_argument("--pitch", type=int, default=4)
     z.add_argument("--radius", type=int, default=20)
     z.set_defaults(func=cmd_zoom)
+
+    sh = sub.add_parser("shot", help="Surgical 1-tile shot by exact --pano-id or --lat/--lng")
+    sh.add_argument("--cid", required=True)
+    sh.add_argument("--tag", default="shot")
+    sh.add_argument("--pano-id", default="")
+    sh.add_argument("--lat", type=float, default=0.0)
+    sh.add_argument("--lng", type=float, default=0.0)
+    sh.add_argument("--heading", type=float, required=True)
+    sh.add_argument("--fov", type=int, default=35)
+    sh.add_argument("--pitch", type=int, default=3)
+    sh.add_argument("--radius", type=int, default=15)
+    sh.set_defaults(func=cmd_shot)
 
     cl = sub.add_parser("cleanup", help="Delete temporary hunt JPEGs")
     cl.add_argument("--cid", default="")

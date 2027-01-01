@@ -641,6 +641,14 @@
       "new_lng": 120.657015,
       "dir": 313.2,
       "note": "GSV 2025-11 & 2025-12 dual-angle verified (gsv-pole-hunter v1.0, 16 calls) 116.5m drift; central median nose pole opposite 方茂工業(環河路一段702號), rear-shooting 313.2° NW (東向西, +43.2° fix), 60+警52 verified 195m SE"
+    },
+    "bb2f03f96ad9": {
+      "lat": 24.989258,
+      "lng": 121.262245,
+      "new_lat": 24.990205,
+      "new_lng": 121.261664,
+      "dir": null,
+      "note": "GSV 2024-08 & 2026-06 4-pano triangulated (<1.2m err, gsv-pole-hunter v1.1, 19 calls) 120m alley-interior drift; center-median swivel pole ~25m WSW of 文中路一段265巷, Taoyuan Police PDF upgraded to 雙向, keep bidirectional (L=50)"
     }
   }
 }
