@@ -232,7 +232,11 @@
     },
     "7ed513f40497": {
       "dir": null,
-      "note": "觀音區濱海路(台15線)與文化路口(#45) 桃園警局114/10/31公告為雙向超速(限速70)"
+      "note": "GSV 2026-08 dual-angle L3 locked (3-ray RMS 0.43m): 觀音台15×文化路 2025-01-01 雙向科技執法 SW分隔島主桿 dir=null (L=70); distinct from 8371083353db 130.5m NE",
+      "lat": 25.02473,
+      "lng": 121.08644,
+      "new_lat": 25.024759,
+      "new_lng": 121.086373
     },
     "81d08546251c": {
       "is_highway": true,
@@ -1369,6 +1373,94 @@
       "lng": 121.355489,
       "exclude": true,
       "note": "GSV 2025-07 verified duplicate of 0eb8bbe6fe9f (台7乙線8.3K co-located 2m beside fixed pole, same L=40 雙向)"
+    },
+    "262a99897382": {
+      "lat": 24.990383,
+      "lng": 121.31265,
+      "new_lat": 24.990271,
+      "new_lng": 121.312505,
+      "dir": 69.4,
+      "note": "GSV 2026-07 dual-angle L3 locked (4-ray RMS 0.33m): 桃園復興路129號(MOS前)台1線固定往北(ENE)桿 axis 69.4° (L=50)"
+    },
+    "c5236af89d9d": {
+      "lat": 24.990523,
+      "lng": 121.313011,
+      "exclude": true,
+      "note": "GSV 2026-07 verified duplicate of 262a99897382 (復興路129號前 single fixed pole; gov.tw:178168 geocoded to 中正路口 58m ENE)"
+    },
+    "7a593c027eae": {
+      "lat": 25.02502,
+      "lng": 121.369056,
+      "exclude": true,
+      "note": "Verified duplicate of faff949863ad (龜山振興路1051之1號前, 2026-05-25 tender 115traffic025); gov.tw:178168 drifted 48.8m W onto canal bridge"
+    },
+    "996d50dd9360": {
+      "lat": 25.005877,
+      "lng": 121.29077,
+      "new_lat": 25.005888,
+      "new_lng": 121.290925,
+      "dir": 226.8,
+      "note": "GSV 2026-06 dual-angle L3 locked (4-ray RMS 0.38m): 桃園大興西路三段×正光路 NW快慢分隔島固定往南桃園交流道(SW)桿 axis 226.8° (L=50); distinct from 25935-5"
+    },
+    "25935-5": {
+      "lat": 25.005362,
+      "lng": 121.2906,
+      "new_lat": 25.005167,
+      "new_lng": 121.290469,
+      "dir": 46.5,
+      "note": "GSV 2026-01 dual-angle L3 locked (3-ray RMS 0.03m): 桃園大興西路三段×正光路 SE快慢分隔島固定往永安路(NE)桿 axis 46.5° (L=50); distinct from 996d50dd9360"
+    },
+    "e03d6e5fb2cd": {
+      "lat": 25.049377,
+      "lng": 121.29094,
+      "new_lat": 25.049325,
+      "new_lng": 121.291051,
+      "dir": 152.9,
+      "note": "GSV 2026-01/08 dual-angle L3 locked (RMS 0.54m): 蘆竹中正路369號中央分隔島固定往桃園交流道(SE)桿 axis 152.9° (僅SE上游有50+警52, L=50)"
+    },
+    "cccb18069e9f": {
+      "lat": 25.048837,
+      "lng": 121.291327,
+      "exclude": true,
+      "note": "GSV 2026-01/08 verified duplicate of e03d6e5fb2cd (中正路369號前 single fixed pole; gov.tw:178168 geocoded 61m SE to 南山路口, tech covered by ebef326d0979)"
+    },
+    "8371083353db": {
+      "lat": 25.02534,
+      "lng": 121.08704,
+      "new_lat": 25.025501,
+      "new_lng": 121.087376,
+      "dir": null,
+      "note": "GSV 2026-08 dual-angle L3 locked (3-ray RMS 0.25m): 觀音濱海路廣興段845號前中央分隔島手動轉向雙向桿 dir=null (L=70); distinct from 7ed513f40497"
+    },
+    "892991385f91": {
+      "lat": 23.623583,
+      "lng": 120.54913,
+      "new_lat": 23.623532,
+      "new_lng": 120.549015,
+      "dir": null,
+      "note": "GSV 2024-08 dual-angle L3 locked (3-ray RMS 0.04m): 古坑台3線261k+850m無分隔島路側雙向固定桿 A68 dir=null (L=50); distinct from 555e0c5c8ea9"
+    },
+    "555e0c5c8ea9": {
+      "lat": 23.624138,
+      "lng": 120.549875,
+      "new_lat": 23.624107,
+      "new_lng": 120.549892,
+      "dir": null,
+      "note": "GSV 2024-08 dual-angle L3 locked: 古坑台3線光興路×永興路 2024-10-01 雙向路口科技執法 C15 dir=null (L=50); distinct from 892991385f91 110m SW"
+    },
+    "268bfbc3b98c": {
+      "lat": 24.955585,
+      "lng": 121.235538,
+      "new_lat": 24.955488,
+      "new_lng": 121.23553,
+      "dir": null,
+      "note": "GSV 2026-05/11 dual-angle L3 locked (3-ray RMS 0.23m): 中壢中山東×中北路 2025-01-01 雙向路口科技執法 SW角主桿 dir=null (L=50)"
+    },
+    "f93757e904b8": {
+      "lat": 24.955116,
+      "lng": 121.234436,
+      "exclude": true,
+      "note": "GSV 2026-05/11 verified duplicate of 268bfbc3b98c (中北路二段468號×中山東路); gov.tw:7320 geocoded 123m SW onto 大全聯 parcel frontage (zero pole)"
     }
   }
 }
