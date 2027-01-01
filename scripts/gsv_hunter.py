@@ -503,7 +503,7 @@ def normalize_negative_flag_values(argv: list[str]) -> list[str]:
 
 
 def main() -> None:
-    ap = argparse.ArgumentParser(description="Interactive GSV pole-hunting CLI (v1.2)")
+    ap = argparse.ArgumentParser(description="Interactive GSV pole-hunting CLI (v1.4)")
     sub = ap.add_subparsers(dest="cmd", required=True)
 
     ol = sub.add_parser("osm-lookup", help="Fast C++-filtered OSM address (w/ bracketing) & speed_camera lookup")
@@ -524,7 +524,7 @@ def main() -> None:
     p.add_argument("--radius", type=int, default=20)
     p.set_defaults(func=cmd_probe)
 
-    s = sub.add_parser("sweep", help="Fetch 2x2 contact sheet across offsets")
+    s = sub.add_parser("sweep", help="Fetch 2x2 contact sheet across offsets (default fov=70 covers both curbs)")
     s.add_argument("--cid", required=True)
     s.add_argument("--tag", default="sweep")
     s.add_argument("--lat", type=float, required=True)
@@ -533,7 +533,7 @@ def main() -> None:
     s.add_argument("--offsets", default="-90,-30,30,90")
     s.add_argument("--direction", choices=["inward", "outward", "fwd", "opp"], default="inward")
     s.add_argument("--lateral", type=float, default=0.0)
-    s.add_argument("--fov", type=int, default=50)
+    s.add_argument("--fov", type=int, default=70)
     s.add_argument("--pitch", type=int, default=3)
     s.add_argument("--radius", type=int, default=25)
     s.set_defaults(func=cmd_sweep)
@@ -546,7 +546,7 @@ def main() -> None:
     c.add_argument("--sign-faces", type=float, required=True, help="Direction the sign front faces")
     c.add_argument("--dists", default="60,120,180,240")
     c.add_argument("--lateral", type=float, default=0.0)
-    c.add_argument("--fov", type=int, default=45)
+    c.add_argument("--fov", type=int, default=60)
     c.add_argument("--pitch", type=int, default=3)
     c.add_argument("--radius", type=int, default=25)
     c.set_defaults(func=cmd_chase)

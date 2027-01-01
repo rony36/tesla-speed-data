@@ -673,6 +673,14 @@
       "new_lng": 121.362608,
       "dir": null,
       "note": "GSV 2025-10/11 5-ray triangulated (gsv-pole-hunter v1.2, 17 calls, 0.72m RMS) 124.1m lane-interior drift (geocoded to 829巷11之1號); center median of 振興路 opposite 欣聲貨柜屋, perpendicular shot proved rotatable swivel turret matching 2026 Taoyuan Police 雙向 (L=50)"
+    },
+    "c8c42c07dfb1": {
+      "lat": 24.911953,
+      "lng": 121.259544,
+      "new_lat": 24.909279,
+      "new_lng": 121.257026,
+      "dir": null,
+      "note": "GSV 2026-11 3-ray triangulated (RMS 0.56m, user-assisted + dual-angle verified) 391m farmland drift; SW curb concrete pedestal at 早月橋 18.7m SE of 仁和路二段×517巷, curved L-arm + cylindrical swivel turret (currently aimed SE 129.5°, Taoyuan Police 雙向, L=50)"
     }
   }
 }
