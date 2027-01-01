@@ -721,6 +721,14 @@
       "new_lng": 120.491238,
       "dir": null,
       "note": "GSV 2024-05 3-ray triangulated (RMS 0.18m, user-assisted + dual-angle verified) 332.3m 11-arcsec PDF-typo drift; S sidewalk of 187乙線 ~18m E of 屏69/新光路 beside 溪洲埤後期幹線 railing, curved L-arm + cylindrical swivel turret on undivided road (official 雙向, 60+警52 145m E, L=60)"
+    },
+    "69a61e24808b": {
+      "lat": 23.667603,
+      "lng": 120.47478,
+      "new_lat": 23.667827,
+      "new_lng": 120.475466,
+      "dir": 191.3,
+      "note": "User-accepted OSM community speed_camera node 13521130994 (74.1m fix out of 僑真國小 campus onto 台1線/延平路二段 center median, axis 191.3° SB matching Yunlin Police 北向南 L=50); GSV frozen at 2022-11 pre-install & 2026-03 CAoS active median roadwork"
     }
   }
 }
