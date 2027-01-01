@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-27T23:27:25Z",
-  "count": 2165,
-  "cheap_count": 1529,
-  "entrance_enriched": 361,
-  "sha256": "39292d7e28076769dbc1129e6a2727f5e6f44ce62a9b10c6674636a7dc735254",
+  "updated_at": "2027-01-01T07:38:58Z",
+  "count": 2625,
+  "cheap_count": 1750,
+  "entrance_enriched": 363,
+  "sha256": "c9af780476fb6d5db82c881cf0e38ae8fcf043779305c1d6831d7794ec5ccf7f",
   "data_url": "https://raw.githubusercontent.com/rony36/tesla-speed-data/main/tw_cheap_ev.json"
 }
