@@ -157,7 +157,10 @@
       "is_highway": true,
       "lat": 25.066557,
       "lng": 121.5277,
-      "note": "臺北新生北路高架道民族東路入口 高架主線限速70"
+      "note": "臺北新生北路高架道民族東路入口 高架主線限速70; GSV 2025-02 & 2025-05 5-ray triangulated (RMS 0.87m, gsv-pole-hunter v1.6.1, 12 calls), concrete gore nose pole fixed SB 181.3° (70+警52 140m N & 70 60m S verified)",
+      "new_lat": 25.066546,
+      "new_lng": 121.52775,
+      "dir": 181.3
     },
     "4ceb1c9ed05a": {
       "is_highway": true,
@@ -870,8 +873,10 @@
     "20990c162ca9": {
       "lat": 24.197182,
       "lng": 120.650085,
-      "dir": 65.1,
-      "note": "GSV+OSM verified real-axis bearing adjustment 90° -> 65.1° (CONFIRMED_BEARING_ADJUST:90->65.1;tai74_13.3K_NE)"
+      "dir": 65.3,
+      "note": "GSV 2025-10 4-ray triangulated (RMS 0.33m, gsv-pole-hunter v1.6.1); 台74線 literal 13.30K (98.6m NE of green 13.2 km post), center median fixed NE 65.3° (往中清路, L=80); excluded 693m SW dup 86fd6fb52c8f",
+      "new_lat": 24.197312,
+      "new_lng": 120.65002
     },
     "22b5196689f7": {
       "lat": 23.896322,
@@ -962,6 +967,64 @@
       "lng": 120.37534,
       "dir": 33.0,
       "note": "GSV+OSM verified real-axis bearing adjustment 0° -> 33.0° (CONFIRMED_BEARING_ADJUST:0->33.0;tai1_N)"
+    },
+    "86fd6fb52c8f": {
+      "lat": 24.19432,
+      "lng": 120.64403,
+      "exclude": true,
+      "note": "GSV 2025-10 elevated-deck verified ghost duplicate of 20990c162ca9 (台74線 13.3K 往中清路); gov.tw:83881 drifted 692.7m SW to empty ~12.6K deck"
+    },
+    "1a714b56a962": {
+      "lat": 24.200447,
+      "lng": 120.70982,
+      "new_lat": 24.200449,
+      "new_lng": 120.709841,
+      "dir": 90.3,
+      "note": "GSV 2025-11 3-ray triangulated (RMS 0.15m, gsv-pole-hunter v1.6.1); 台74線 19.4K EB on-ramp merge gore nose pole, fixed EB 90.3° (往太平, L=80)"
+    },
+    "246035a89c52": {
+      "lat": 24.20075,
+      "lng": 120.70975,
+      "new_lat": 24.200677,
+      "new_lng": 120.709843,
+      "dir": 270.3,
+      "note": "GSV 2024-11 & 2025-12 4-ray triangulated (RMS 0.79m, gsv-pole-hunter v1.6.1); 台74線 19.4K WB Exit 18 gore nose pole, fixed WB 270.3° (往烏日/快官, L=80); excluded 124m E dup 07ece76e34b9"
+    },
+    "07ece76e34b9": {
+      "lat": 24.2006,
+      "lng": 120.71106,
+      "exclude": true,
+      "note": "GSV 2024-11 elevated-deck verified ghost duplicate of 246035a89c52 (台74線 19.4K 往快官/烏日); gov.tw:83881 drifted 123.7m E to empty overhead VD sign gantry"
+    },
+    "4dbb5ff13e5d": {
+      "lat": 24.149885,
+      "lng": 120.71485,
+      "new_lat": 24.149885,
+      "new_lng": 120.714799,
+      "dir": 19.5,
+      "note": "GSV 2025-12 3-ray triangulated (RMS 0.04m, gsv-pole-hunter v1.6.1, 20 calls); 台74線 25.9K NB gore nose pole, elevated real axis 19.5° (fixes coarse 0° & under-viaduct 13.1°, 80+警52 450m upstream)"
+    },
+    "b7ea986b8e08": {
+      "lat": 24.100637,
+      "lng": 120.69191,
+      "new_lat": 24.076239,
+      "new_lng": 120.684001,
+      "dir": 317.0,
+      "note": "GSV 2025-04 & 2025-11 4-ray triangulated (RMS 0.54m, gsv-pole-hunter v1.6.1, 24 calls) 2,829.2m SSW relocation! Real 台74線 35K (green 35 km post right beside pole at Exit 34 草湖 NB gore), fixed NW 317.0° (fixes coarse 0°, L=80); excluded 1.3km SSE dup ea179b9b68c0"
+    },
+    "ea179b9b68c0": {
+      "lat": 24.06599,
+      "lng": 120.69011,
+      "exclude": true,
+      "note": "GSV 2025-11/12 elevated-deck verified ghost duplicate of b7ea986b8e08 (台74線 35K 往太平); gov.tw:83881 drifted 1,297.5m SSE to empty ~36.3K deck"
+    },
+    "ceaa21d23f9b": {
+      "lat": 23.55806,
+      "lng": 120.505014,
+      "new_lat": 23.558153,
+      "new_lng": 120.505202,
+      "dir": 359.4,
+      "note": "GSV 2025-03 4-ray triangulated (RMS 0.17m, gsv-pole-hunter v1.6.1); 國道三號北向 284.07K E shoulder pole 5-6m N of ETC 284.0K gantry, fixed NB 359.4° (警52 verified at 284.85K, L=110)"
     }
   }
 }
