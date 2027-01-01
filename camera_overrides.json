@@ -617,6 +617,14 @@
       "new_lng": 121.742555,
       "dir": null,
       "note": "GSV 2025-05 verified 1.95km drift from 台62 viaduct to 東勢街47-3號 (基福公路 台2丙); swivel-mount pole+white box on E sidewalk beside blue truck, official bidirectional (L=50)"
+    },
+    "217b113b4ecc": {
+      "lat": 24.952522,
+      "lng": 121.25115,
+      "new_lat": 24.95452,
+      "new_lng": 121.25121,
+      "dir": null,
+      "note": "GSV 2025-06 & 2026-11 verified 222m dead-end alley drift; striped pole+white radar box on W sidewalk ~15m N of 普忠路×770巷, dual 警52 signs both approaches, keep bidirectional (L=50)"
     }
   }
 }
