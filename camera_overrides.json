@@ -192,7 +192,8 @@
       "is_highway": true,
       "lat": 22.578098,
       "lng": 120.326035,
-      "note": "高雄高速公路接金福路高架聯絡道南下(900M) 高架聯絡道限速40"
+      "note": "高雄高速公路接金福路高架聯絡道南下(900M) 高架聯絡道限速40; GSV verified one-way elevated; align coarse 180° -> OSM axis 232.2° (sanguo_elevated)",
+      "dir": 232.2
     },
     "64de15df43b0": {
       "limit": 50,
@@ -274,7 +275,8 @@
       "is_highway": true,
       "lat": 25.018555,
       "lng": 121.545944,
-      "note": "臺北基隆高架道下敦化南路段 高架主線限速60"
+      "note": "臺北基隆高架道下敦化南路段 高架主線限速60; GSV verified pole on elevated; align coarse 0° -> OSM axis 46.2° (keelung_elevated)",
+      "dir": 46.2
     },
     "a459875e0c72": {
       "dir": null,
@@ -418,7 +420,8 @@
       "is_highway": true,
       "lat": 22.68351,
       "lng": 120.30761,
-      "note": "高雄大中高架道路文川匝道口 高架主線限速60"
+      "note": "高雄大中高架道路文川匝道口 高架主線限速60; GSV verified one-way elevated; align coarse 270° -> OSM axis 316.5° (dazhong_elevated)",
+      "dir": 316.5
     },
     "e408181d0166": {
       "is_highway": true,
@@ -478,7 +481,8 @@
       "is_highway": true,
       "lat": 22.684856,
       "lng": 120.30621,
-      "note": "高雄大中高架道路華夏匝道口 高架主線限速60"
+      "note": "高雄大中高架道路華夏匝道口 高架主線限速60; GSV verified one-way elevated; align coarse 90° -> OSM axis 139.3° (dazhong_elevated_SE)",
+      "dir": 139.3
     },
     "fb368c297aff": {
       "lat": 25.116095,
@@ -561,6 +565,18 @@
       "lng": 120.56591,
       "exclude": true,
       "note": "GSV 2026-01 verified bogus 4.9km north drift duplicate of cfa80ae1e162 (P171)"
+    },
+    "000c81c4642e": {
+      "lat": 24.74986,
+      "lng": 121.08011,
+      "dir": 134.6,
+      "note": "GSV verified one-way ramp; align coarse 180° -> OSM axis 134.6° (tai68_zhudong_ramp)"
+    },
+    "1cc4d081dbd2": {
+      "lat": 24.786226,
+      "lng": 120.94983,
+      "dir": 307.8,
+      "note": "GSV verified one-way gantry; align coarse 0° -> OSM axis 307.8° (jingguan_blvd_70_gantry)"
     }
   }
 }
