@@ -435,7 +435,7 @@ def main() -> int:
         if parsed is not None:
             rec["dir"] = parsed
             dir_backfilled_npa += 1
-        elif "雙" not in raw_dir:
+        elif "雙" not in raw_dir and "雙向" not in rec.get("desc", "") and "或" not in rec.get("desc", ""):
             osm_candidates.append(rec)
 
     dir_backfilled_osm_sc_tag = 0
