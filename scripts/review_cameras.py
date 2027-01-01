@@ -32,7 +32,9 @@ REVIEW_DIR = ROOT / "review"
 LEDGER_FILE = REVIEW_DIR / "camera_reviews.jsonl"
 DEFAULT_REPORT = REVIEW_DIR / "pending_report.md"
 
-STAGES = ("is_highway", "freeway_km", "osm", "streetview")
+STAGES = ("is_highway", "freeway_km", "osm", "geom", "streetview", "drive")
+EVIDENCE_LEVELS = ("L0", "L1", "L2", "L3", "L4")
+EVIDENCE_RANK = {lvl: idx for idx, lvl in enumerate(EVIDENCE_LEVELS)}
 VALID_STATUSES = {"verified", "needs_human", "stale", "skipped"}
 COORD_STALE_M = 10.0
 RENAME_RADIUS_M = 25.0
@@ -126,6 +128,57 @@ def effective_status(rec: dict, stage: str) -> str:
     return str(chk.get("status") or "unreviewed")
 
 
+def evidence_levels(rec: dict) -> tuple[str, str]:
+    """Compute (pos_level, dir_level) in L0..L4 from verified checks.
+
+    Position levels:
+      L4 = real drive verified (`drive=verified`)
+      L3 = Google Street View verified (`streetview=verified`)
+      L2 = geometry-locked (`geom=verified` or `freeway_km=verified`, no osm/geom conflict)
+      L1 = road-aligned (`osm=verified`, no geom conflict)
+      L0 = unverified, flagged `needs_human`, or `stale`
+
+    Direction levels:
+      L4 = real drive verified (`drive=verified`)
+      L3 = Google Street View verified (`streetview=verified`)
+      L2 = official km-post bearing verified (`freeway_km=verified`) OR
+           road-aligned bidirectional fail-safe (`osm=verified` and `dir is None`)
+      L1 = road-aligned directed (`osm=verified` and `dir is not None`; 180° flip not yet checked)
+      L0 = unverified, flagged `needs_human`, or `stale`
+    """
+    st_drive = effective_status(rec, "drive")
+    st_gsv = effective_status(rec, "streetview")
+    st_geom = effective_status(rec, "geom")
+    st_fwy = effective_status(rec, "freeway_km")
+    st_osm = effective_status(rec, "osm")
+    has_conflict = st_osm in {"needs_human", "stale"} or st_geom in {"needs_human", "stale"}
+
+    if st_drive == "verified":
+        pos = "L4"
+    elif st_gsv == "verified":
+        pos = "L3"
+    elif not has_conflict and (st_geom == "verified" or st_fwy == "verified"):
+        pos = "L2"
+    elif not has_conflict and st_osm == "verified":
+        pos = "L1"
+    else:
+        pos = "L0"
+
+    cam_dir = (rec.get("snapshot") or {}).get("dir")
+    if st_drive == "verified":
+        direc = "L4"
+    elif st_gsv == "verified":
+        direc = "L3"
+    elif st_fwy == "verified":
+        direc = "L2"
+    elif not has_conflict and st_osm == "verified":
+        direc = "L2" if cam_dir is None else "L1"
+    else:
+        direc = "L0"
+
+    return pos, direc
+
+
 def stage_applies(rec: dict, stage: str) -> bool:
     cam_type = rec.get("type")
     snap = rec.get("snapshot") or {}
@@ -133,9 +186,9 @@ def stage_applies(rec: dict, stage: str) -> bool:
         return cam_type == "fixed"
     if stage == "freeway_km":
         return cam_type == "fixed" and snap.get("src") == "gov.tw:13940"
-    if stage == "osm":
-        return cam_type == "fixed"
-    if stage == "streetview":
+    if stage == "geom":
+        return cam_type == "fixed" and "geom" in (rec.get("checks") or {})
+    if stage in {"osm", "streetview", "drive"}:
         return cam_type == "fixed"
     return True
 
@@ -166,7 +219,9 @@ def invalidate_checks(rec: dict, changes: list[tuple[str, str]], date_str: str) 
         "is_highway": {"limit", "is_highway", "coord"},
         "freeway_km": {"coord", "dir"},
         "osm": {"coord", "desc"},
+        "geom": {"coord", "desc"},
         "streetview": {"coord", "dir"},
+        "drive": {"coord", "dir", "limit"},
     }
 
     for stage, triggers in affected_by_stage.items():
@@ -317,6 +372,22 @@ def cmd_status(args: argparse.Namespace) -> int:
             f"{counts['stale']:>7} {counts['skipped']:>8} {counts['unreviewed']:>11} {pct:>6.1f}%"
         )
 
+    pos_counts: Counter = Counter()
+    dir_counts: Counter = Counter()
+    for r in scoped:
+        pl, dl = evidence_levels(r)
+        pos_counts[pl] += 1
+        dir_counts[dl] += 1
+    print(f"\nEvidence levels (type={args.type}, n={len(scoped)}):")
+    print(
+        "  pos_level : "
+        + " | ".join(f"{lvl}={pos_counts[lvl]}" for lvl in EVIDENCE_LEVELS)
+    )
+    print(
+        "  dir_level : "
+        + " | ".join(f"{lvl}={dir_counts[lvl]}" for lvl in EVIDENCE_LEVELS)
+    )
+
     if args.by_city:
         stage = args.stage
         city_stats: dict[str, Counter] = defaultdict(Counter)
@@ -353,8 +424,10 @@ def cmd_queue(args: argparse.Namespace) -> int:
         if args.status
         else {"stale", "needs_human", "unreviewed"}
     )
+    max_pos_rank = EVIDENCE_RANK[args.max_pos_level] if args.max_pos_level else 99
+    max_dir_rank = EVIDENCE_RANK[args.max_dir_level] if args.max_dir_level else 99
 
-    items: list[tuple[int, str, dict]] = []
+    items: list[tuple[int, int, int, str, str, str, dict]] = []
     for rec in ledger.values():
         if rec.get("lifecycle") != "active":
             continue
@@ -366,17 +439,24 @@ def cmd_queue(args: argparse.Namespace) -> int:
             continue
         if args.only_null_dir and rec["snapshot"].get("dir") is not None:
             continue
+        if args.only_directed and rec["snapshot"].get("dir") is None:
+            continue
         st = effective_status(rec, stage)
         if st not in wanted_statuses:
             continue
-        items.append((STATUS_PRIORITY.get(st, 9), st, rec))
+        pl, dl = evidence_levels(rec)
+        if EVIDENCE_RANK[pl] > max_pos_rank or EVIDENCE_RANK[dl] > max_dir_rank:
+            continue
+        items.append((STATUS_PRIORITY.get(st, 9), EVIDENCE_RANK[pl], EVIDENCE_RANK[dl], st, pl, dl, rec))
 
     items.sort(
         key=lambda x: (
             x[0],
-            0 if x[2]["snapshot"].get("dir") is None else 1,
-            x[2].get("city") or "",
-            x[2]["id"],
+            min(x[1], x[2]),
+            x[2],
+            x[1],
+            x[6].get("city") or "",
+            x[6]["id"],
         )
     )
 
@@ -388,9 +468,12 @@ def cmd_queue(args: argparse.Namespace) -> int:
             {
                 "id": rec["id"],
                 "status": st,
+                "pos_level": pl,
+                "dir_level": dl,
                 "city": rec["city"],
                 "type": rec["type"],
                 **rec["snapshot"],
+                "osm_axis_deg": ((rec.get("checks") or {}).get("osm") or {}).get("axis_deg"),
                 "check": (rec.get("checks") or {}).get(stage),
                 "gsv_url": gsv_url(
                     rec["snapshot"]["lat"],
@@ -398,7 +481,7 @@ def cmd_queue(args: argparse.Namespace) -> int:
                     rec["snapshot"].get("dir"),
                 ),
             }
-            for _, st, rec in sliced
+            for _, _, _, st, pl, dl, rec in sliced
         ]
         print(json.dumps(out, ensure_ascii=False, indent=2))
         return 0
@@ -407,9 +490,9 @@ def cmd_queue(args: argparse.Namespace) -> int:
         print(
             f"# Review Queue — stage `{stage}` ({len(sliced)} / {total_matching} pending)\n"
         )
-        print("| Status | ID | City | Limit | Dir | Desc | Links |")
-        print("|---|---|---|---:|---:|---|---|")
-        for _, st, rec in sliced:
+        print("| Status | Evid (pos/dir) | ID | City | Limit | Dir | Desc | Links |")
+        print("|---|---|---|---|---:|---:|---|---|")
+        for _, _, _, st, pl, dl, rec in sliced:
             s = rec["snapshot"]
             dir_s = "雙向" if s["dir"] is None else f"{s['dir']:.0f}°"
             links = (
@@ -418,7 +501,7 @@ def cmd_queue(args: argparse.Namespace) -> int:
             )
             desc = s["desc"].replace("|", "/")
             print(
-                f"| `{st}` | `{rec['id']}` | {rec['city']} | {s['limit']} | "
+                f"| `{st}` | `{pl}/{dl}` | `{rec['id']}` | {rec['city']} | {s['limit']} | "
                 f"{dir_s} | {desc} | {links} |"
             )
         return 0
@@ -426,7 +509,7 @@ def cmd_queue(args: argparse.Namespace) -> int:
     print(
         f"Queue for stage={stage} (showing {len(sliced)} of {total_matching} pending):"
     )
-    for _, st, rec in sliced:
+    for _, _, _, st, pl, dl, rec in sliced:
         s = rec["snapshot"]
         dir_s = "null" if s["dir"] is None else f"{s['dir']:.0f}"
         extra = ""
@@ -436,7 +519,7 @@ def cmd_queue(args: argparse.Namespace) -> int:
         elif chk.get("note"):
             extra = f" [{chk['note']}]"
         print(
-            f"  [{st:<11}] {rec['id']:<14} {rec['city']:<4} "
+            f"  [{st:<11}] {pl}/{dl} {rec['id']:<14} {rec['city']:<4} "
             f"L={str(s['limit']):<3} dir={dir_s:<4} {s['desc']}{extra}"
         )
     return 0
@@ -628,6 +711,19 @@ def build_parser() -> argparse.ArgumentParser:
     p_queue.add_argument("--city", default="")
     p_queue.add_argument("--status", default="", help="Comma-separated status filter")
     p_queue.add_argument("--only-null-dir", action="store_true")
+    p_queue.add_argument("--only-directed", action="store_true")
+    p_queue.add_argument(
+        "--max-pos-level",
+        default="",
+        choices=["", *EVIDENCE_LEVELS],
+        help="Only include cameras with pos_level <= this level",
+    )
+    p_queue.add_argument(
+        "--max-dir-level",
+        default="",
+        choices=["", *EVIDENCE_LEVELS],
+        help="Only include cameras with dir_level <= this level",
+    )
     p_queue.add_argument("--limit", type=int, default=30)
     p_queue.add_argument("--format", default="table", choices=["table", "md", "json"])
     p_queue.set_defaults(func=cmd_queue)
