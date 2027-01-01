@@ -531,6 +531,22 @@
       "new_lng": 120.663901,
       "dir": null,
       "note": "GSV 2025-10 verified 730m drift (2024-12 absent); junction red-light/multi-func cameras (median striped pole + mast-arm pair), keep bidirectional"
+    },
+    "4feef6db29a8": {
+      "lat": 24.929602,
+      "lng": 121.2054,
+      "new_lat": 24.925561,
+      "new_lng": 121.1899,
+      "dir": 70.8,
+      "note": "GSV 2024-09 & 2026-11 dual-angle verified 1.63km drift; median pole+white box SW of 陸橋南路×19巷, lens faces 70.8° NE (rear-shooting NE traffic)"
+    },
+    "7885b05f0f9d": {
+      "lat": 22.620205,
+      "lng": 120.346664,
+      "new_lat": 22.621102,
+      "new_lng": 120.345745,
+      "dir": null,
+      "note": "GSV 2026-09 verified 156m drift from 新富路 to 國泰路二段×南京路; median pole+white box SE of junction, keep bidirectional pending side-profile check"
     }
   }
 }
