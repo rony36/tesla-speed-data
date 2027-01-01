@@ -251,6 +251,15 @@ def apply_overrides(records: list[dict], type_counts: Counter | None = None) -> 
                     effective_change = True
                 rec["dir"] = target_dir
 
+        if "new_lat" in ov and "new_lng" in ov and isinstance(ov["new_lat"], (int, float)) and isinstance(ov["new_lng"], (int, float)):
+            had_patch_field = True
+            target_lat = round(float(ov["new_lat"]), 6)
+            target_lng = round(float(ov["new_lng"]), 6)
+            if rec.get("lat") != target_lat or rec.get("lng") != target_lng:
+                effective_change = True
+            rec["lat"] = target_lat
+            rec["lng"] = target_lng
+
         if had_patch_field:
             if effective_change:
                 applied += 1
