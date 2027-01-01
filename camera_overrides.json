@@ -1545,6 +1545,132 @@
       "new_lng": 120.509689,
       "dir": 53.5,
       "note": "GSV 2026-11 dual-angle L3 locked (3-ray RMS 0.45m, 20.3m SW): 和美彰新路5段×嘉卿路 中央分隔島固定東向桿 axis 53.5° (fixes 90° by -36.5°, L=60)"
+    },
+    "c93e67d25a55": {
+      "lat": 22.561941,
+      "lng": 120.33221,
+      "new_lat": 22.561607,
+      "new_lng": 120.332466,
+      "dir": 322.9,
+      "note": "GSV 2026-06/10 dual-angle L3 locked (4-ray RMS 0.64m, 45.6m SE): 高雄東亞南路×平和7路 隔音牆凹槽固定南向北桿 axis 322.9° (fixes 0°, L=60)"
+    },
+    "a6228a4b0e6a": {
+      "lat": 24.60738,
+      "lng": 120.7674,
+      "new_lat": 24.607354,
+      "new_lng": 120.767325,
+      "dir": 124.0,
+      "note": "GSV 2026-07 dual-angle L3 locked (4-ray RMS 0.09m): 苗栗台6線0.992K(1K牌西北8m)固定西向東桿 axis 124.0° (僅西向東有60+警52, fixes 90°, L=60)"
+    },
+    "8658594a874e": {
+      "lat": 22.878002,
+      "lng": 120.57057,
+      "new_lat": 22.878016,
+      "new_lng": 120.570545,
+      "dir": 308.4,
+      "note": "GSV 2025-04 dual-angle L3 locked (5-ray RMS 0.16m): 美濃台28線中華路×獅山街固定東向西桿 axis 308.4° (僅東向西270m有60+警52, fixes 270°, L=60)"
+    },
+    "46c0379b9154": {
+      "lat": 24.198784,
+      "lng": 120.51382,
+      "new_lat": 24.198934,
+      "new_lng": 120.514187,
+      "dir": 201.6,
+      "note": "GSV 2026-01 dual-angle L3 locked (3-ray RMS 0.53m, 40.8m ENE off 台61 viaduct onto surface 西濱路二段): 龍井西濱×臨港東橋下固定南下桿 axis 201.6° (L=60)"
+    },
+    "e18638382602": {
+      "lat": 24.621752,
+      "lng": 120.95179,
+      "new_lat": 24.621687,
+      "new_lng": 120.951935,
+      "dir": 36.9,
+      "note": "GSV 2026-09 dual-angle L3 locked (5-ray RMS 0.57m): 三灣台3線101.2K固定南向北桿 axis 36.9° (苗警1150727單向南向北+僅SW有60+警52, fixes 0°, L=60)"
+    },
+    "e2e485282ef4": {
+      "lat": 24.19317,
+      "lng": 120.64267,
+      "new_lat": 24.193178,
+      "new_lng": 120.642638,
+      "dir": 44.2,
+      "note": "GSV 2025-10 cross-track dual-angle L3 locked (3-ray RMS 0.44m): 西屯環中路二段766號(台74橋下分隔島)固定南向北桿 axis 44.2° (fixes 0° 44.2° boundary, L=60)"
+    },
+    "253205d75ac6": {
+      "lat": 24.842299,
+      "lng": 120.93412,
+      "new_lat": 24.842196,
+      "new_lng": 120.933901,
+      "dir": 46.8,
+      "note": "GSV 2026-03/04 dual-angle L3 locked (4-ray RMS 0.07m, 24.9m SW): 新竹西濱×東大四 中央分隔島固定北上桿 axis 46.8° (fixes 0° by +46.8°, L=60)"
+    },
+    "3f76d3344aa7": {
+      "lat": 24.842539,
+      "lng": 120.9342,
+      "new_lat": 24.842668,
+      "new_lng": 120.934288,
+      "dir": 218.4,
+      "note": "GSV 2024-05 historical pole / 2026-04 empty pad+cone (3-ray RMS 0.48m, 16.9m NE): 新竹西濱×東大四 南下基座(HCCP 2026-12仍列有效待重裝) axis 218.4° (L=60)"
+    },
+    "a40d4eadf11b": {
+      "lat": 23.717178,
+      "lng": 120.44133,
+      "new_lat": 23.717186,
+      "new_lng": 120.441251,
+      "dir": 309.1,
+      "note": "GSV 2024-02 dual-angle L3 locked (4-ray RMS 0.18m): 虎尾158縣道×林森路一段 中央分隔島固定東向西桿 axis 309.1° (僅SE有60+警52, fixes 270°, L=60)"
+    },
+    "2cee0adfcc85": {
+      "lat": 24.690813,
+      "lng": 120.9131,
+      "new_lat": 24.690743,
+      "new_lng": 120.913164,
+      "dir": 214.1,
+      "note": "GSV 2026-09 dual-angle L3 locked (5-ray RMS 0.85m): 頭份中華路×自強路 中央分隔島固定北向南桿 axis 214.1° (fixes 180°, L=60)"
+    },
+    "6d1b09c8f027": {
+      "lat": 24.690542,
+      "lng": 120.91287,
+      "dir": 33.2,
+      "note": "GSV 2026-05/09 verified overhead 2022-09 tech-enforcement gantry + 3 前方路口科技執法 signs (no 2nd fixed pole); aligned NB dir 0°->33.2° (L=60)"
+    },
+    "a2376f1576c6": {
+      "lat": 22.55905,
+      "lng": 120.33443,
+      "new_lat": 22.559043,
+      "new_lng": 120.334431,
+      "dir": 142.4,
+      "note": "GSV 2022-05/2026-10 dual-angle L3 locked (5-ray RMS 0.62m): 高雄東亞南路×平和2路 懸臂雙機門架北向南 axis 142.4° (fixes 180° by -37.6°, L=60)"
+    },
+    "4745070e2af9": {
+      "lat": 22.9106,
+      "lng": 120.46642,
+      "new_lat": 22.91063,
+      "new_lng": 120.466449,
+      "dir": 143.7,
+      "note": "GSV 2025-03/04 dual-angle L3 locked (3-ray RMS 0.08m): 高雄內門旗文路(台3線401.88K)中央分隔島固定北向南桿 axis 143.7° (僅NW有60+警52, fixes 180°, L=60)"
+    },
+    "833c503e1558": {
+      "lat": 23.717049,
+      "lng": 120.42356,
+      "new_lat": 23.716988,
+      "new_lng": 120.423627,
+      "dir": 77.7,
+      "note": "GSV 2024-02 dual-angle L3 locked (5-ray RMS 0.56m): 虎尾文科路×廉使路 中央分隔島固定西向東桿 axis 77.7° (僅西向上游200m有60+警52, L=60)"
+    },
+    "b645ba33f164": {
+      "lat": 24.16781,
+      "lng": 120.64096,
+      "new_lat": 24.168032,
+      "new_lng": 120.640613,
+      "dir": 129.8,
+      "note": "GSV 2024-10/2025-04 dual-angle L3 locked (6-ray RMS 0.71m, 43m NW): 西屯臺灣大道三段×河南路三段 中央分隔島固定往市區桿 axis 129.8° (fixes 90° by +39.8°, L=60)"
+    },
+    "129830d877e9": {
+      "lat": 22.595959,
+      "lng": 120.316284,
+      "new_lat": 22.595999,
+      "new_lng": 120.316357,
+      "dir": 323.6,
+      "note": "GSV 2026-07/10 dual-angle L3 locked (3-ray RMS 0.18m): 高雄中山三路×凱旋四路 快慢分隔島固定南向北桿 axis 323.6° (fixes 0° & Stage1 150° skew, L=60)"
     }
   }
 }
