@@ -547,6 +547,20 @@
       "new_lng": 120.345745,
       "dir": null,
       "note": "GSV 2026-09 verified 156m drift from 新富路 to 國泰路二段×南京路; median pole+white box SE of junction, keep bidirectional pending side-profile check"
+    },
+    "cfa80ae1e162": {
+      "lat": 24.27555,
+      "lng": 120.54719,
+      "new_lat": 24.276749,
+      "new_lng": 120.547556,
+      "dir": 199.1,
+      "note": "GSV 2026-01 dual-angle verified exact P171 pier pole (~35m S of 台10線/中清路九段), 140m N of 中社路; rear-shooting 199.1° SSW"
+    },
+    "ed76a7bfd78d": {
+      "lat": 24.320395,
+      "lng": 120.56591,
+      "exclude": true,
+      "note": "GSV 2026-01 verified bogus 4.9km north drift duplicate of cfa80ae1e162 (P171)"
     }
   }
 }
