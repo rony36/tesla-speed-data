@@ -1215,6 +1215,160 @@
       "lng": 121.080171,
       "exclude": true,
       "note": "GSV verified duplicate of L3-locked 000c81c4642e (台68線竹東匝道口×北興路三段 one-way ramp 134.6°; 173211 had 90° vs 7320 180°, 7.2m apart)"
+    },
+    "dc9016f87437": {
+      "lat": 23.55051,
+      "lng": 119.6143,
+      "new_lat": 23.550547,
+      "new_lng": 119.614329,
+      "dir": 303.7,
+      "note": "GSV 2026-05 dual-angle L3 locked (4-ray RMS 0.62m): 澎湖縣道204線興仁段4K 固定東南向西北桿 axis 303.7° (L=50)"
+    },
+    "14aa774f12bf": {
+      "lat": 23.55051,
+      "lng": 119.6143,
+      "exclude": true,
+      "note": "GSV 2026-05 verified 0m duplicate of dc9016f87437 (澎湖204線4K); gov.tw:156415 had corrupted tag 180 snapped to 180°-flipped 124°"
+    },
+    "2308626a9624": {
+      "lat": 22.998642,
+      "lng": 120.24956,
+      "new_lat": 22.998584,
+      "new_lng": 120.249401,
+      "dir": 89.9,
+      "note": "GSV 2025-07 dual-angle L3 locked (5-ray RMS 0.47m): 永康復興路×26巷中央分隔島固定東向桿 axis 89.9° (L=50)"
+    },
+    "0d899af6a38f": {
+      "lat": 22.998642,
+      "lng": 120.24956,
+      "exclude": true,
+      "note": "GSV 2025-07 verified 0m duplicate of 2308626a9624 (永康復興×26巷); gov.tw:7320 had 90°-off 南向 typo nulled to dir=None"
+    },
+    "63e44b102c42": {
+      "lat": 23.697744,
+      "lng": 120.542336,
+      "new_lat": 23.697837,
+      "new_lng": 120.542618,
+      "dir": 258.4,
+      "note": "GSV 2024-07 dual-angle L3 locked (3-ray RMS 0.90m, 30.6m ENE of raw): 斗六大學路×鎮南路中央分隔島固定東向西桿 axis 258.4° (L=60)"
+    },
+    "a72a7b63e059": {
+      "lat": 23.697744,
+      "lng": 120.542336,
+      "exclude": true,
+      "note": "GSV 2024-07 verified 0m duplicate of 63e44b102c42 (斗六大學×鎮南); gov.tw:7320 had 180°-inverted 西向東 (90°) label"
+    },
+    "bc3ededf04d2": {
+      "lat": 23.695944,
+      "lng": 120.53308,
+      "new_lat": 23.696114,
+      "new_lng": 120.53367,
+      "dir": 80.0,
+      "note": "GSV 2024-07 dual-angle L3 locked (4-ray RMS 1.00m, 63m ENE of raw): 斗六大學路×雲科大中央分隔島固定西向東(台3南向北)桿 axis 80.0° (L=60)"
+    },
+    "c04411b75dff": {
+      "lat": 23.695943,
+      "lng": 120.53308,
+      "exclude": true,
+      "note": "GSV 2024-07 verified 0.1m duplicate of bc3ededf04d2 (大學路×雲科大); gov.tw:178358 legal 南向北 rejected as 80° off compass 80° and nulled"
+    },
+    "805cd6936557": {
+      "lat": 25.074657,
+      "lng": 121.58999,
+      "new_lat": 25.074606,
+      "new_lng": 121.589989,
+      "dir": null,
+      "note": "GSV 2025-04 dual-angle L3 locked (4-ray RMS 0.18m): 台北成功路二段373號中央分隔島手動轉向雙頭怪 + 雙向永久50+警52, 設雙向 dir=null (L=50)"
+    },
+    "a0fe27a9d800": {
+      "lat": 25.074657,
+      "lng": 121.589992,
+      "exclude": true,
+      "note": "GSV 2025-04 verified 0.2m duplicate of 805cd6936557 (成功路二段373號 single swivel-turret pole with dual 警52; merged as dir=null)"
+    },
+    "1c8506b05e87": {
+      "lat": 24.619045,
+      "lng": 120.949905,
+      "new_lat": 24.618964,
+      "new_lng": 120.949716,
+      "dir": null,
+      "note": "GSV 2026-09 dual-angle L3 locked (3-ray RMS 0.38m): 三灣台3線101.5K大河老街口無分隔島路側雙頭怪, 苗警1150727公告雙向 keep dir=null (L=60)"
+    },
+    "3d21ca14bb04": {
+      "lat": 24.619045,
+      "lng": 120.949903,
+      "exclude": true,
+      "note": "GSV 2026-09 verified 0.2m duplicate of 1c8506b05e87 (台3線101.5K single no-median bidirectional pole; merged as dir=null)"
+    },
+    "678c7727b756": {
+      "lat": 24.83135,
+      "lng": 121.08766,
+      "new_lat": 24.831364,
+      "new_lng": 121.087688,
+      "dir": 255.3,
+      "note": "GSV 2026-09 dual-angle L3 locked (5-ray RMS 0.16m): 新埔楊新路一段322號固定拍車頭東往西單向桿 axis 255.3° (僅西向上游260m有50+警52, L=50)"
+    },
+    "a48988e87384": {
+      "lat": 24.831332,
+      "lng": 121.087676,
+      "exclude": true,
+      "note": "GSV 2026-09 verified 2.6m duplicate of 678c7727b756 (楊新路一段322號 single fixed 東往西 pole; gov.tw:173211 PDF omits dir column)"
+    },
+    "41b92de61ee1": {
+      "lat": 24.694756,
+      "lng": 120.978784,
+      "new_lat": 24.694739,
+      "new_lng": 120.978826,
+      "dir": null,
+      "note": "GSV 2026-05/06 dual-angle L3 locked (4-ray RMS 0.26m): 峨眉台3線91.2K無分隔島雙頭怪 + 西向上游220m門架60+警52, 保留雙向 dir=null (L=60)"
+    },
+    "bffd47e8e264": {
+      "lat": 24.69473,
+      "lng": 120.9788,
+      "exclude": true,
+      "note": "GSV 2026-05/06 verified 3.3m duplicate of 41b92de61ee1 (峨眉台3線91.2K); gov.tw:7320 stale single-dir 90° misses enforced westbound traffic"
+    },
+    "3374504b151c": {
+      "lat": 24.275217,
+      "lng": 120.72201,
+      "new_lat": 24.275189,
+      "new_lng": 120.721993,
+      "dir": 4.4,
+      "note": "GSV 2025-10 dual-angle L3 locked (6-ray RMS 1.03m): 豐原三豐路二段510號中央分隔島固定南往北桿 axis 4.4° (僅北上150m有50+警52, L=50)"
+    },
+    "b87645b4395d": {
+      "lat": 24.27519,
+      "lng": 120.72198,
+      "exclude": true,
+      "note": "GSV 2025-10 verified 4.3m duplicate of 3374504b151c (三豐路二段510號 single fixed 南往北 pole; gov.tw:83881 omitted dir)"
+    },
+    "a725360904be": {
+      "lat": 24.80531,
+      "lng": 121.14964,
+      "new_lat": 24.805344,
+      "new_lng": 121.149642,
+      "dir": 260.5,
+      "note": "GSV 2026-04/09 dual-angle L3 locked (3-ray RMS 0.73m): 關西竹118線22.7K(大同茅仔埔5鄰35號)紐澤西護欄分隔固定東向西桿 axis 260.5° (L=50)"
+    },
+    "f004cbc9748f": {
+      "lat": 24.805318,
+      "lng": 121.149698,
+      "exclude": true,
+      "note": "GSV 2026-04/09 verified 5.9m duplicate of a725360904be (大同茅仔埔5鄰35號); gov.tw:173211 had 180°-flipped dir=90°"
+    },
+    "0eb8bbe6fe9f": {
+      "lat": 24.853813,
+      "lng": 121.356186,
+      "new_lat": 24.853739,
+      "new_lng": 121.355673,
+      "dir": null,
+      "note": "GSV 2025-07 dual-angle L3 locked (4-ray RMS 0.38m, 52.4m WSW of raw): 大溪台7乙線8.3K無分隔島雙向固定桿+旁2m科技執法門架, keep dir=null (L=40)"
+    },
+    "31b8c9924223": {
+      "lat": 24.853831,
+      "lng": 121.355489,
+      "exclude": true,
+      "note": "GSV 2025-07 verified duplicate of 0eb8bbe6fe9f (台7乙線8.3K co-located 2m beside fixed pole, same L=40 雙向)"
     }
   }
 }
