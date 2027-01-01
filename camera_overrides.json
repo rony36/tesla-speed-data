@@ -625,6 +625,14 @@
       "new_lng": 121.25121,
       "dir": null,
       "note": "GSV 2025-06 & 2026-11 verified 222m dead-end alley drift; striped pole+white radar box on W sidewalk ~15m N of 普忠路×770巷, dual 警52 signs both approaches, keep bidirectional (L=50)"
+    },
+    "3b69a77145e6": {
+      "lat": 25.13,
+      "lng": 121.78361,
+      "new_lat": 25.127006,
+      "new_lng": 121.783268,
+      "dir": 89.4,
+      "note": "GSV 2024-05 dual-angle verified 335m truncated-lat drift (25.130000); striped pole+double-lens white box on S curb of 深澳坑路, rear-shooting 89.4° E (西向東, L=50)"
     }
   }
 }
