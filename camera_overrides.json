@@ -705,6 +705,22 @@
       "new_lng": 121.175515,
       "dir": 116.8,
       "note": "GSV 2026-05 4-ray triangulated (RMS 0.80m, gsv-pole-hunter v1.4, 14 calls) 124.7m factory parcel-centroid drift; SW curb at SE corner of 中福廠 wall(中正路四段353號), fixed non-swivel L-arm facing ESE 116.8° (official 往中壢方向, 50+警52 94m WNW, L=50)"
+    },
+    "6b4044edc88a": {
+      "lat": 24.958342,
+      "lng": 121.18032,
+      "new_lat": 24.960021,
+      "new_lng": 121.186524,
+      "dir": 266.0,
+      "note": "GSV 2026-10 4-ray triangulated (RMS 1.58m, user-assisted + dual-angle verified) 652.7m drift; N curb in front of 源益汽車/日芯車坊(民族路雙連一段168/174號), front lens+sloped visor facing W 266.0° / smooth rear facing E (official 往新屋方向, L=50)"
+    },
+    "4144878b6481": {
+      "lat": 22.485254,
+      "lng": 120.49082,
+      "new_lat": 22.488218,
+      "new_lng": 120.491238,
+      "dir": null,
+      "note": "GSV 2024-05 3-ray triangulated (RMS 0.18m, user-assisted + dual-angle verified) 332.3m 11-arcsec PDF-typo drift; S sidewalk of 187乙線 ~18m E of 屏69/新光路 beside 溪洲埤後期幹線 railing, curved L-arm + cylindrical swivel turret on undivided road (official 雙向, 60+警52 145m E, L=60)"
     }
   }
 }
