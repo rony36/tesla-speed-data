@@ -1,1724 +1,1778 @@
 {
- "_comment": "Curated per-camera overrides applied by scripts/update_speed_cameras.py. Keys are camera IDs in tw_speed_cameras.json. Supported fields: is_highway (bool), limit (int), dir (float|null), note (str, reference only).",
- "overrides": {
-  "013f0ca359e7": {
-   "dir": null,
-   "note": "嘉義縣台3線272.2K(大南國小)(#4) 嘉義縣警局115/12/02公告為雙向(限速60)"
-  },
-  "070189732986": {
-   "is_highway": true,
-   "lat": 24.610762,
-   "lng": 120.75758,
-   "note": "苗栗縣後龍台61線105.3K 工區主線真實限速50開拍"
-  },
-  "07d6431b4d98": {
-   "lat": 25.115122,
-   "lng": 121.6935,
-   "dir": 46.0,
-   "note": "GSV verified 180° flip on 台62 3.4K: pole sits on eastbound shoulder facing 45.9° (swapped with fb368c297aff)"
-  },
-  "129f306d4c2c": {
-   "is_highway": true,
-   "lat": 22.575134,
-   "lng": 120.32586,
-   "note": "高雄高速公路接金福路高架聯絡道北上(500M) 高架聯絡道限速40"
-  },
-  "12ac4a8fbf73": {
-   "is_highway": true,
-   "lat": 25.043743,
-   "lng": 121.5004,
-   "note": "臺北環河南路快速道路中興橋匝道 快速道路主線限速60"
-  },
-  "13940-121": {
-   "is_highway": false,
-   "note": "國道三號北向122.5K 實地為匝道限速40，非主線"
-  },
-  "13940-176": {
-   "is_highway": true,
-   "lat": 25.152981,
-   "lng": 121.732038,
-   "note": "基隆港西岸聯外道路(臺2己線)1.1K 真實快速道路主線限速50"
-  },
-  "13940-41": {
-   "is_highway": true,
-   "lat": 22.585746,
-   "lng": 120.328357,
-   "note": "國道一號南向373.5K 高雄末端主線限速60"
-  },
-  "13940-45": {
-   "is_highway": false,
-   "note": "國道一號北向34.4K 實地為泰山橋下匝道口限速50，非主線/五楊高架"
-  },
-  "13940-6": {
-   "is_highway": false,
-   "note": "國道一號南向34.4K 實地為泰山橋下匝道口限速50，非主線/五楊高架"
-  },
-  "13940-71": {
-   "is_highway": true,
-   "lat": 22.586142,
-   "lng": 120.329146,
-   "note": "國道一號北向373.4K 高雄末端主線限速60"
-  },
-  "17b85b64ee0b": {
-   "is_highway": true,
-   "lat": 22.583641,
-   "lng": 120.30965,
-   "note": "GSV 2024-08 elevated-deck dual-angle L3 locked (5-ray RMS 0.39m, 35.8m NW from surface): 高雄新生高架道路0.82K 南向北固定桿 axis 321.8° (fixes 0°, L=60)",
-   "new_lat": 22.583833,
-   "new_lng": 120.309371,
-   "dir": 321.8
-  },
-  "1a6cbae163a7": {
-   "dir": null,
-   "note": "高雄苓雅區中正一路國軍高雄總醫院旁(#185) 高雄警局115公告為東西向雙向超速(限速50)"
-  },
-  "1c3b9e6fb269": {
-   "dir": null,
-   "note": "臺中沙鹿區向上路七段近321號(#166) 臺中警局114/08/18公告為東西雙向(限速60)"
-  },
-  "1d172bcfb035": {
-   "lat": 23.090631,
-   "lng": 120.282555,
-   "new_lat": 23.107736,
-   "new_lng": 120.268838,
-   "dir": null,
-   "note": "GSV 2025-08 verified 2.36km drift; dual gantries at 南科七路×三抱竹路, keep bidirectional"
-  },
-  "1e1a3d03834b": {
-   "lat": 24.14788,
-   "lng": 120.71965,
-   "exclude": true,
-   "note": "GSV 2025-12 verified bogus drift 536m in 富宜路248巷; keep 4dbb5ff13e5d (7320) on 台74 corridor"
-  },
-  "2212a64439be": {
-   "limit": 50,
-   "note": "新竹市東區慈雲路、埔頂二路口(雙向) 新竹市警局115/12/30公告取締超速(原limit=0)"
-  },
-  "25935-88": {
-   "lat": 25.04252,
-   "lng": 121.236725,
-   "exclude": true,
-   "note": "GSV 2026-02/07 verified drift 1.48km on ditch road; keep 5bc80b9ea98d (7320) on 大竹北路"
-  },
-  "2652d02bf72b": {
-   "is_highway": true,
-   "lat": 23.122286,
-   "lng": 120.45354,
-   "note": "臺南臺84線40.8K 快速公路主線限速70; GSV+OSM verified real-axis bearing 270° -> 308.9°",
-   "dir": 308.9
-  },
-  "27e3298dc7a4": {
-   "is_highway": false,
-   "note": "基隆萬瑞快速公路(台62線)與基金二路一巷口 平面路口限速40"
-  },
-  "30e936ec61b6": {
-   "dir": null,
-   "note": "嘉義縣新港鄉159線與166線路口(#11) 嘉義縣警局115/12/02公告為雙向(限速60)"
-  },
-  "331f4388c64f": {
-   "lat": 25.025955,
-   "lng": 121.48416,
-   "new_lat": 25.00651,
-   "new_lng": 121.451836,
-   "dir": 358.0,
-   "note": "GSV 2025-05 verified swap with 3bd5bc41068f: red 65 shield + pole at (25.00651,121.45184), true axis 358°"
-  },
-  "3661aaf02eb9": {
-   "limit": 50,
-   "note": "新竹市東區中央路、民生路口 新竹市警局115/12/30公告取締超速(原limit=0)"
-  },
-  "37a68e1b4db7": {
-   "is_highway": true,
-   "lat": 25.008957,
-   "lng": 121.581245,
-   "note": "臺北信義快速道路(北往南文山隧道出口處) 快速道路主線限速70"
-  },
-  "3bd5bc41068f": {
-   "lat": 25.00651,
-   "lng": 121.451836,
-   "new_lat": 25.025955,
-   "new_lng": 121.48416,
-   "dir": 343.0,
-   "note": "GSV 2025-03 verified swap with 331f4388c64f: green Wanhua/Sanchong/64 sign + pole at (25.02595,121.48416), true axis 343°",
-   "is_highway": true
-  },
-  "3de265ddd462": {
-   "dir": null,
-   "note": "彰化美鎮和港路與西興路口(#20) 彰化警局公告為南北雙向(限速60)"
-  },
-  "443c5aeec502": {
-   "is_highway": true,
-   "lat": 25.026205,
-   "lng": 121.53762,
-   "note": "臺北建國高架道和平東路上方 高架主線限速70"
-  },
-  "45242e8a488c": {
-   "is_highway": false,
-   "note": "彰化縣和美鎮台61乙與彰新路6段路口 平面路口限速60"
-  },
-  "488e42b03d2f": {
-   "is_highway": true,
-   "lat": 25.066557,
-   "lng": 121.5277,
-   "note": "臺北新生北路高架道民族東路入口 高架主線限速70; GSV 2025-02 & 2025-05 5-ray triangulated (RMS 0.87m, gsv-pole-hunter v1.6.1, 12 calls), concrete gore nose pole fixed SB 181.3° (70+警52 140m N & 70 60m S verified)",
-   "new_lat": 25.066546,
-   "new_lng": 121.52775,
-   "dir": 181.3
-  },
-  "4ceb1c9ed05a": {
-   "is_highway": true,
-   "lat": 25.13919,
-   "lng": 121.75857,
-   "note": "基隆台62甲線1號隧道出口0.7K 主線限速50"
-  },
-  "55d0b36f189b": {
-   "dir": null,
-   "note": "嘉義縣台19線73.1K(六美國小)(#2) 嘉義縣警局115/12/02公告為雙向(限速50)"
-  },
-  "56713ed46933": {
-   "is_highway": true,
-   "lat": 25.124207,
-   "lng": 121.77978,
-   "note": "基隆台62甲線3號隧道內北上3.7K 主線限速60"
-  },
-  "5676acaae0a6": {
-   "dir": null,
-   "note": "彰化田中鎮斗中路1段與東彰南路4段口(#56) 彰化警局公告為東西雙向(限速60)"
-  },
-  "5952d813d5da": {
-   "dir": null,
-   "note": "嘉義市北港路與埤竹路口(#4) 嘉義市警局115/08公告為東西雙向(限速60)"
-  },
-  "5f48869f72af": {
-   "is_highway": true,
-   "lat": 24.036856,
-   "lng": 120.68279,
-   "note": "臺中霧峰區中投公路(台63)11.5K北上 高架主線限速70; GSV+OSM verified real-axis bearing 0° -> 325.1°",
-   "dir": 325.1
-  },
-  "6254e1868ae7": {
-   "is_highway": true,
-   "lat": 22.578098,
-   "lng": 120.326035,
-   "note": "高雄高速公路接金福路高架聯絡道南下(900M) 高架聯絡道限速40; GSV verified one-way elevated; align coarse 180° -> OSM axis 232.2° (sanguo_elevated)",
-   "dir": 232.2
-  },
-  "64de15df43b0": {
-   "limit": 50,
-   "note": "新竹市東區中央路、民權路口 新竹市警局115/12/30公告取締超速(原limit=0)"
-  },
-  "654e637f0e0c": {
-   "lat": 24.05517,
-   "lng": 120.69852,
-   "new_lat": 24.07052,
-   "new_lng": 120.69685,
-   "dir": 191.0,
-   "note": "GSV 2025-10 verified 1.67km drift; pole on 林森路×草湖路 N median facing 191°"
-  },
-  "6847c84b8fd5": {
-   "lat": 24.23361,
-   "lng": 120.56641,
-   "new_lat": 24.22685,
-   "new_lng": 120.57603,
-   "dir": 149.0,
-   "note": "GSV 2026-01 verified 1.20km drift from campus lot; pole on 臺灣大道七段×英才路 median facing 149°"
-  },
-  "71322df8d2d4": {
-   "is_highway": false,
-   "note": "基隆台62甲線與東海街口 平面路口限速40"
-  },
-  "71f694aa6211": {
-   "is_highway": true,
-   "lat": 25.115046,
-   "lng": 121.77535,
-   "note": "新北台62甲線5K(往四腳亭) 快速公路主線限速60"
-  },
-  "7ed513f40497": {
-   "dir": null,
-   "note": "GSV 2026-08 dual-angle L3 locked (3-ray RMS 0.43m): 觀音台15×文化路 2025-01-01 雙向科技執法 SW分隔島主桿 dir=null (L=70); distinct from 8371083353db 130.5m NE",
-   "lat": 25.02473,
-   "lng": 121.08644,
-   "new_lat": 25.024759,
-   "new_lng": 121.086373
-  },
-  "81d08546251c": {
-   "is_highway": true,
-   "lat": 24.0745,
-   "lng": 120.59287,
-   "note": "彰化市台74甲線2.2K 主線限速70"
-  },
-  "85963417046d": {
-   "lat": 24.17162,
-   "lng": 120.70083,
-   "new_lat": 24.16478,
-   "new_lng": 120.70615,
-   "dir": 271.0,
-   "note": "GSV 2025-12 verified 910m drift; twin-lens pole on 太原路三段×旱溪東路二段 E median facing 271°"
-  },
-  "8c6ca00d070f": {
-   "is_highway": true,
-   "lat": 24.980099,
-   "lng": 121.438286,
-   "note": "新北台65線快速公路10.4K(往板橋) 主線限速60"
-  },
-  "901c3a78ed63": {
-   "dir": null,
-   "note": "臺中西屯區環中路三段龍洋巷50-15號前(#70) 臺中警局114/08/18公告為南北雙向(限速60)"
-  },
-  "90f713c380ed": {
-   "is_highway": true,
-   "lat": 23.45666,
-   "lng": 120.19099,
-   "note": "嘉義東石鄉台82線4.65K 快速公路主線限速70"
-  },
-  "93c9780b1d56": {
-   "is_highway": true,
-   "lat": 25.052633,
-   "lng": 121.53678,
-   "note": "臺北建國高架道長春路入口 高架主線限速70"
-  },
-  "98ac27935885": {
-   "is_highway": true,
-   "lat": 25.02822,
-   "lng": 121.46512,
-   "note": "GSV 2025-05 elevated-deck dual-angle L3 locked (4-ray RMS 0.16m): 台64線20.24K往東(Exit 20板橋槽化島)固定桿 axis 150.3° (fixes 180°, 大漢橋彎道 L=60)",
-   "new_lat": 25.028268,
-   "new_lng": 121.465075,
-   "dir": 150.3
-  },
-  "9b6c407ba4ed": {
-   "is_highway": true,
-   "lat": 25.018555,
-   "lng": 121.545944,
-   "note": "臺北基隆高架道下敦化南路段 高架主線限速60; GSV verified pole on elevated; align coarse 0° -> OSM axis 46.2° (keelung_elevated)",
-   "dir": 46.2
-  },
-  "a459875e0c72": {
-   "dir": null,
-   "note": "屏東萬丹鄉188線16.65K萬順路一段(#19) 屏東警局公告為東西雙向(限速50)"
-  },
-  "a64f744687d7": {
-   "is_highway": true,
-   "lat": 25.12413,
-   "lng": 121.77956,
-   "note": "基隆台62甲線3號隧道內南下3.69K 主線限速60"
-  },
-  "ac77f2d48aee": {
-   "dir": null,
-   "note": "高雄楠梓區高楠公路1015-6號前(#207) 高雄警局115公告為南北向雙向超速(限速60)"
-  },
-  "acc45fcce599": {
-   "is_highway": true,
-   "lat": 24.980164,
-   "lng": 121.438095,
-   "note": "新北台65線快速公路10.4K(往土城) 主線限速60"
-  },
-  "ae82222e187a": {
-   "dir": null,
-   "note": "高雄旗山區旗南三路8號以北50公尺處(#230) 高雄警局115公告為南北向雙向超速(限速50)"
-  },
-  "b19a7904c0e9": {
-   "is_highway": true,
-   "lat": 24.09063,
-   "lng": 120.66457,
-   "note": "臺中大里區中投公路(台63)4.4K北上 高架主線限速70"
-  },
-  "b6f374df5eba": {
-   "is_highway": true,
-   "lat": 22.56024,
-   "lng": 120.30972,
-   "note": "高雄過港隧道南孔(旗津往前鎮)汽車道1361M 隧道主線限速60"
-  },
-  "ba745425d695": {
-   "is_highway": true,
-   "lat": 23.12476,
-   "lng": 120.45011,
-   "note": "臺南臺84線40.38K 快速公路主線限速70"
-  },
-  "bb627a707bb0": {
-   "is_highway": true,
-   "lat": 24.031086,
-   "lng": 120.57284,
-   "note": "彰化花壇鄉台74甲線與灣福路口 主線限速70"
-  },
-  "be6c3675558c": {
-   "is_highway": false,
-   "note": "台南市南科南路與新港社高架橋前 平面路口限速60"
-  },
-  "c021aa1ab055": {
-   "dir": null,
-   "note": "彰化芬園鄉大彰路2段與縣安路口(#46) 彰化警局公告為南北雙向(限速50)"
-  },
-  "c6200857ed54": {
-   "dir": null,
-   "note": "臺中清水區臨港路七段(台17線近1K處)(#161) 臺中警局114/08/18公告為雙向(限速70)"
-  },
-  "c804c6941feb": {
-   "lat": 23.319435,
-   "lng": 120.300354,
-   "new_lat": 23.319441,
-   "new_lng": 120.30874,
-   "dir": 73.0,
-   "note": "GSV 2026-02 verified 856m drift; gantry & 50 sign at 長榮路×三興街口 (172線), true axis 73°"
-  },
-  "c9b80b6977d0": {
-   "is_highway": true,
-   "lat": 24.0214,
-   "lng": 120.55818,
-   "note": "彰化花壇鄉台74甲線與彰員路口 主線限速70"
-  },
-  "c9c35025e1b3": {
-   "is_highway": true,
-   "lat": 24.999609,
-   "lng": 121.53528,
-   "note": "臺北水源快道路往南(景福匝道口) 快速道路主線限速60"
-  },
-  "cddaed7095d4": {
-   "lat": 24.13369,
-   "lng": 120.73392,
-   "exclude": true,
-   "note": "GSV verified bogus drift 2.46km in bamboo alley; keep 315986dc435c (7320) verified on 台74 deck"
-  },
-  "ce0af0f5ceca": {
-   "is_highway": true,
-   "lat": 24.86839,
-   "lng": 120.95324,
-   "note": "新竹縣西濱路一段與西濱路二段265巷口(台61線) 主線限速70"
-  },
-  "d3d0754534f6": {
-   "is_highway": true,
-   "lat": 25.009008,
-   "lng": 121.48208,
-   "note": "新北台64線快速公路23K(往西) 主線限速70"
-  },
-  "d3f6638d39a8": {
-   "dir": null,
-   "note": "彰化和美鎮彰美路3段與中興路口(#21) 彰化警局公告為東西雙向(限速60)"
-  },
-  "d63a4013173b": {
-   "is_highway": false,
-   "note": "台中市大安區西濱公路(台61線)143.5K(近南埔路) 實地備註為橋下限速40"
-  },
-  "d7f83fc806bb": {
-   "lat": 24.14771,
-   "lng": 120.63971,
-   "new_lat": 24.146879,
-   "new_lng": 120.640676,
-   "dir": null,
-   "note": "GSV 2025-09 verified 135m drift; warning & 50 sign at 惠中路三段×向上路二段, keep bidirectional"
-  },
-  "d861e5a2d5d6": {
-   "is_highway": true,
-   "lat": 25.047054,
-   "lng": 121.48569,
-   "note": "新北環河快速道路新北大橋旁(往中和) 快速道路主線限速70"
-  },
-  "d9aa11debe8e": {
-   "is_highway": true,
-   "lat": 24.089636,
-   "lng": 120.66426,
-   "note": "臺中大里區中投公路(台63)4.5K南下 高架主線限速70"
-  },
-  "dbaf690fb058": {
-   "is_highway": true,
-   "lat": 25.05026,
-   "lng": 121.49154,
-   "note": "新北環河快速道路3.2K(往中和) 快速道路主線限速70"
-  },
-  "de39e801ce1c": {
-   "is_highway": true,
-   "lat": 25.020859,
-   "lng": 121.52018,
-   "note": "臺北水源快速道路同安街口 快速道路主線限速60"
-  },
-  "e060d5d6fd46": {
-   "is_highway": true,
-   "lat": 22.68351,
-   "lng": 120.30761,
-   "note": "高雄大中高架道路文川匝道口 高架主線限速60; GSV verified one-way elevated; align coarse 270° -> OSM axis 316.5° (dazhong_elevated)",
-   "dir": 316.5
-  },
-  "e408181d0166": {
-   "is_highway": true,
-   "lat": 24.037436,
-   "lng": 120.68192,
-   "note": "臺中霧峰區中投公路(台63)11.4K南下 高架主線限速70"
-  },
-  "e623dd7bf7ce": {
-   "is_highway": true,
-   "lat": 22.97128,
-   "lng": 120.31324,
-   "note": "臺南臺86線17.85K 快速公路主線限速70"
-  },
-  "e6665a7dbdf2": {
-   "is_highway": false,
-   "note": "新竹縣中豐路與台68線路口 平面路口限速50"
-  },
-  "e88bb5654b75": {
-   "lat": 24.33259,
-   "lng": 120.65483,
-   "new_lat": 24.31952,
-   "new_lng": 120.66855,
-   "dir": 299.0,
-   "note": "GSV 2026-05 verified 1.94km drift; pole on 甲后路三段×水頭一路 SE median facing 299°"
-  },
-  "e8c64a27df50": {
-   "lat": 24.85749,
-   "lng": 121.00296,
-   "exclude": true,
-   "note": "GSV ZERO_RESULTS drift 278m in field; keep 88650cdafbb3 (173211) verified at 中華路×鳳岡路"
-  },
-  "eda8c6c0fb25": {
-   "is_highway": true,
-   "lat": 25.059223,
-   "lng": 121.48877,
-   "note": "新北中山高架橋上(往新莊) 高架主線限速50"
-  },
-  "eebe175f51cd": {
-   "lat": 24.10492,
-   "lng": 120.69316,
-   "new_lat": 24.08095,
-   "new_lng": 120.6886,
-   "dir": 171.0,
-   "note": "GSV 2025-11 verified 2.74km drift; pole on median facing 171° S (road painted 60)"
-  },
-  "f027c7522c42": {
-   "is_highway": true,
-   "lat": 22.56438,
-   "lng": 120.31559,
-   "note": "高雄過港隧道北孔(前鎮往旗津)汽車道850M 隧道主線限速60"
-  },
-  "f3c738b2310a": {
-   "dir": null,
-   "note": "彰化二水鄉縣152線與外環道(員集路1段與水森路口)(#77) 彰化警局公告為東西雙向(限速50)"
-  },
-  "fa151eb49bba": {
-   "is_highway": true,
-   "lat": 22.684856,
-   "lng": 120.30621,
-   "note": "高雄大中高架道路華夏匝道口 高架主線限速60; GSV verified one-way elevated; align coarse 90° -> OSM axis 139.3° (dazhong_elevated_SE)",
-   "dir": 139.3
-  },
-  "fb368c297aff": {
-   "lat": 25.116095,
-   "lng": 121.69441,
-   "dir": 227.0,
-   "note": "GSV verified 180° flip on 台62 3K+290: pole sits on westbound shoulder near 1五堵 facing 227.1° (swapped with 07d6431b4d98)"
-  },
-  "ffddca46e0ec": {
-   "is_highway": true,
-   "lat": 24.063442,
-   "lng": 120.59272,
-   "note": "彰化市台74甲線3.4K 主線限速70"
-  },
-  "b23bbddbf512": {
-   "lat": 24.22963,
-   "lng": 120.64325,
-   "new_lat": 24.228365,
-   "new_lng": 120.630979,
-   "dir": 25.2,
-   "note": "GSV 2025-12 verified 1.25km drift (2024-09 absent); median pole+white box SSW of 科雅×平和 facing 25.2° NNE"
-  },
-  "e42115f68d80": {
-   "lat": 24.16392,
-   "lng": 120.68831,
-   "new_lat": 24.163264,
-   "new_lng": 120.685069,
-   "dir": 179.1,
-   "note": "GSV 2025-12 verified 337m drift (2024-11 construction absent); 50+警52+「前方路口設有科技執法」+gantry facing 179.1° S"
-  },
-  "b064ab97838c": {
-   "lat": 24.13952,
-   "lng": 120.64006,
-   "new_lat": 24.145026,
-   "new_lng": 120.633089,
-   "dir": 125.9,
-   "note": "GSV 2025-09/12 verified 936m drift (2024-12 absent); median pole+white box & overhead dual-lens gantry both facing 125.9° SE"
-  },
-  "9bbafe69093d": {
-   "lat": 24.14563,
-   "lng": 120.68389,
-   "new_lat": 24.144897,
-   "new_lng": 120.681923,
-   "dir": 222.2,
-   "note": "GSV 2025-12 verified 216m drift; median pole+white box on SW-bound 三民路三段1號 facing 222.2° SW"
-  },
-  "1788be074583": {
-   "lat": 24.15549,
-   "lng": 120.66273,
-   "new_lat": 24.161968,
-   "new_lng": 120.663901,
-   "dir": null,
-   "note": "GSV 2025-10 verified 730m drift (2024-12 absent); junction red-light/multi-func cameras (median striped pole + mast-arm pair), keep bidirectional"
-  },
-  "4feef6db29a8": {
-   "lat": 24.929602,
-   "lng": 121.2054,
-   "new_lat": 24.925561,
-   "new_lng": 121.1899,
-   "dir": 70.8,
-   "note": "GSV 2024-09 & 2026-11 dual-angle verified 1.63km drift; median pole+white box SW of 陸橋南路×19巷, lens faces 70.8° NE (rear-shooting NE traffic)"
-  },
-  "7885b05f0f9d": {
-   "lat": 22.620205,
-   "lng": 120.346664,
-   "new_lat": 22.621102,
-   "new_lng": 120.345745,
-   "dir": null,
-   "note": "GSV 2026-09 verified 156m drift from 新富路 to 國泰路二段×南京路; median pole+white box SE of junction, keep bidirectional pending side-profile check"
-  },
-  "cfa80ae1e162": {
-   "lat": 24.27555,
-   "lng": 120.54719,
-   "new_lat": 24.276749,
-   "new_lng": 120.547556,
-   "dir": 199.1,
-   "note": "GSV 2026-01 dual-angle verified exact P171 pier pole (~35m S of 台10線/中清路九段), 140m N of 中社路; rear-shooting 199.1° SSW"
-  },
-  "ed76a7bfd78d": {
-   "lat": 24.320395,
-   "lng": 120.56591,
-   "exclude": true,
-   "note": "GSV 2026-01 verified bogus 4.9km north drift duplicate of cfa80ae1e162 (P171)"
-  },
-  "000c81c4642e": {
-   "lat": 24.74986,
-   "lng": 121.08011,
-   "dir": 134.6,
-   "note": "GSV verified one-way ramp; align coarse 180° -> OSM axis 134.6° (tai68_zhudong_ramp)"
-  },
-  "1cc4d081dbd2": {
-   "lat": 24.786226,
-   "lng": 120.94983,
-   "dir": 307.8,
-   "note": "GSV verified one-way gantry; align coarse 0° -> OSM axis 307.8° (jingguan_blvd_70_gantry)"
-  },
-  "c557a16584f9": {
-   "lat": 25.114391,
-   "lng": 121.68534,
-   "new_lat": 25.08044,
-   "new_lng": 121.69844,
-   "dir": 251.2,
-   "note": "GSV 2024-01 dual-angle verified 4.0km drift; median pole E of 明德二路(台5)×福三街, rear-shooting 251.2° WSW (北向南)"
-  },
-  "a556e8f8e154": {
-   "lat": 25.08034,
-   "lng": 121.69804,
-   "new_lat": 25.08025,
-   "new_lng": 121.6979,
-   "dir": 71.1,
-   "note": "GSV 2024-01 dual-angle verified median pole W of 明德二路(台5)×福三街, rear-shooting 71.1° ENE (南向北, fixes 71° offset)"
-  },
-  "5e356db2f0e9": {
-   "lat": 24.30896,
-   "lng": 120.52357,
-   "new_lat": 24.28869,
-   "new_lng": 120.53976,
-   "dir": 32.7,
-   "note": "GSV 2026-01 dual-angle verified 2.78km sea-drift; median 3-lens pole ~100m SW of 臨港路五段×北堤路×漁港路, rear-shooting 32.7° NNE (南往北, L=70)"
-  },
-  "3a87bf495abd": {
-   "lat": 24.93786,
-   "lng": 121.20095,
-   "new_lat": 24.93748,
-   "new_lng": 121.20158,
-   "dir": null,
-   "note": "GSV 2026-11 fov=25 verified 75m farmland drift; median striped pole+white box opposite SUM 安穩汽車 at 延平路三段×260巷, keep bidirectional (L=50)"
-  },
-  "e10274c44064": {
-   "lat": 25.104843,
-   "lng": 121.73496,
-   "new_lat": 25.08874,
-   "new_lng": 121.742555,
-   "dir": null,
-   "note": "GSV 2025-05 verified 1.95km drift from 台62 viaduct to 東勢街47-3號 (基福公路 台2丙); swivel-mount pole+white box on E sidewalk beside blue truck, official bidirectional (L=50)"
-  },
-  "217b113b4ecc": {
-   "lat": 24.952522,
-   "lng": 121.25115,
-   "new_lat": 24.95452,
-   "new_lng": 121.25121,
-   "dir": null,
-   "note": "GSV 2025-06 & 2026-11 verified 222m dead-end alley drift; striped pole+white radar box on W sidewalk ~15m N of 普忠路×770巷, dual 警52 signs both approaches, keep bidirectional (L=50)"
-  },
-  "3b69a77145e6": {
-   "lat": 25.13,
-   "lng": 121.78361,
-   "new_lat": 25.127006,
-   "new_lng": 121.783268,
-   "dir": 89.4,
-   "note": "GSV 2024-05 dual-angle verified 335m truncated-lat drift (25.130000); striped pole+double-lens white box on S curb of 深澳坑路, rear-shooting 89.4° E (西向東, L=50)"
-  },
-  "aae6550017cc": {
-   "lat": 24.087242,
-   "lng": 120.65812,
-   "new_lat": 24.08696,
-   "new_lng": 120.657015,
-   "dir": 313.2,
-   "note": "GSV 2025-11 & 2025-12 dual-angle verified (gsv-pole-hunter v1.0, 16 calls) 116.5m drift; central median nose pole opposite 方茂工業(環河路一段702號), rear-shooting 313.2° NW (東向西, +43.2° fix), 60+警52 verified 195m SE"
-  },
-  "bb2f03f96ad9": {
-   "lat": 24.989258,
-   "lng": 121.262245,
-   "new_lat": 24.990205,
-   "new_lng": 121.261664,
-   "dir": null,
-   "note": "GSV 2024-08 & 2026-06 4-pano triangulated (<1.2m err, gsv-pole-hunter v1.1, 19 calls) 120m alley-interior drift; center-median swivel pole ~25m WSW of 文中路一段265巷, Taoyuan Police PDF upgraded to 雙向, keep bidirectional (L=50)"
-  },
-  "77a5f6a8ad2b": {
-   "lat": 25.13194,
-   "lng": 121.7445,
-   "new_lat": 25.1321,
-   "new_lng": 121.745032,
-   "dir": 211.0,
-   "note": "GSV dual-angle verified (gsv-pole-hunter v1.2, 13 calls, 4-ray RMS 1.35m) 56.5m drift; NW curb of 義一路 43.3m NE of 信二×義一, fixed non-swivel L-arm facing 211.0° SW (+31° fix from coarse 180°, L=50)"
-  },
-  "2881fb96a924": {
-   "lat": 24.275433,
-   "lng": 120.78272,
-   "new_lat": 24.274677,
-   "new_lng": 120.783689,
-   "dir": 275.8,
-   "note": "GSV dual-angle verified (gsv-pole-hunter v1.2, 15 calls, 5-ray RMS 0.3-2.1m) 130m residential-alley drift; center median ~25m E of 豐勢路×廣華街, strictly one-way WB 275.8° (台3線 legal 北向南 runs E->W here; fixed non-swivel 2-lens housing + 70+警52 140m E, zero EB sign)"
-  },
-  "1f28b82906e0": {
-   "lat": 25.021631,
-   "lng": 121.362755,
-   "new_lat": 25.020522,
-   "new_lng": 121.362608,
-   "dir": null,
-   "note": "GSV 2025-10/11 5-ray triangulated (gsv-pole-hunter v1.2, 17 calls, 0.72m RMS) 124.1m lane-interior drift (geocoded to 829巷11之1號); center median of 振興路 opposite 欣聲貨柜屋, perpendicular shot proved rotatable swivel turret matching 2026 Taoyuan Police 雙向 (L=50)"
-  },
-  "c8c42c07dfb1": {
-   "lat": 24.911953,
-   "lng": 121.259544,
-   "new_lat": 24.909279,
-   "new_lng": 121.257026,
-   "dir": null,
-   "note": "GSV 2026-11 3-ray triangulated (RMS 0.56m, user-assisted + dual-angle verified) 391m farmland drift; SW curb concrete pedestal at 早月橋 18.7m SE of 仁和路二段×517巷, curved L-arm + cylindrical swivel turret (currently aimed SE 129.5°, Taoyuan Police 雙向, L=50)"
-  },
-  "6fbe6cd584c0": {
-   "lat": 24.961102,
-   "lng": 121.31854,
-   "new_lat": 24.96068,
-   "new_lng": 121.318233,
-   "dir": 111.0,
-   "note": "GSV 2024-07 & 2026-07 5-ray triangulated (RMS 0.07m, gsv-pole-hunter v1.4) 56.3m drift; intact raised median WNW of 八德轉運站 crosswalk opposite 權億汽車(和強路58號), fixed eastward L-arm 3-lens face ESE 111.0° (official 西往東, L=50)"
-  },
-  "11766ccd541b": {
-   "lat": 24.960634,
-   "lng": 121.318436,
-   "new_lat": 24.96138,
-   "new_lng": 121.316079,
-   "dir": 290.1,
-   "note": "GSV 2026-08 5-ray triangulated (RMS 0.87m, gsv-pole-hunter v1.4) 251.7m police-PDF copy-paste drift (was placed on 58號); raised center median opposite 金陽保修廠(和強路127號), fixed westward L-arm facing WNW 290.1° (official 往桃園方向, L=50)"
-  },
-  "9cd5652b750b": {
-   "lat": 24.990446,
-   "lng": 121.1744,
-   "new_lat": 24.990927,
-   "new_lng": 121.175515,
-   "dir": 116.8,
-   "note": "GSV 2026-05 4-ray triangulated (RMS 0.80m, gsv-pole-hunter v1.4, 14 calls) 124.7m factory parcel-centroid drift; SW curb at SE corner of 中福廠 wall(中正路四段353號), fixed non-swivel L-arm facing ESE 116.8° (official 往中壢方向, 50+警52 94m WNW, L=50)"
-  },
-  "6b4044edc88a": {
-   "lat": 24.958342,
-   "lng": 121.18032,
-   "new_lat": 24.960021,
-   "new_lng": 121.186524,
-   "dir": 266.0,
-   "note": "GSV 2026-10 4-ray triangulated (RMS 1.58m, user-assisted + dual-angle verified) 652.7m drift; N curb in front of 源益汽車/日芯車坊(民族路雙連一段168/174號), front lens+sloped visor facing W 266.0° / smooth rear facing E (official 往新屋方向, L=50)"
-  },
-  "4144878b6481": {
-   "lat": 22.485254,
-   "lng": 120.49082,
-   "new_lat": 22.488218,
-   "new_lng": 120.491238,
-   "dir": null,
-   "note": "GSV 2024-05 3-ray triangulated (RMS 0.18m, user-assisted + dual-angle verified) 332.3m 11-arcsec PDF-typo drift; S sidewalk of 187乙線 ~18m E of 屏69/新光路 beside 溪洲埤後期幹線 railing, curved L-arm + cylindrical swivel turret on undivided road (official 雙向, 60+警52 145m E, L=60)"
-  },
-  "69a61e24808b": {
-   "lat": 23.667603,
-   "lng": 120.47478,
-   "new_lat": 23.667827,
-   "new_lng": 120.475466,
-   "dir": 191.3,
-   "note": "User-accepted OSM community speed_camera node 13521130994 (74.1m fix out of 僑真國小 campus onto 台1線/延平路二段 center median, axis 191.3° SB matching Yunlin Police 北向南 L=50); GSV frozen at 2022-11 pre-install & 2026-03 CAoS active median roadwork"
-  },
-  "d737d645f0c5": {
-   "lat": 24.89299,
-   "lng": 121.184975,
-   "dir": null,
-   "note": "User-accepted bidirectional safety fix: 2026-10 GSV confirmed 40+警52 sign at 龍園三路×梅獅路二段 Y-junction (24.89485,121.18438) facing N to warn SB traffic entering 龍園三路 curve (190m upstream of SIPA twin gantry / gov coord), while gov.tw:7320 listed dir=0.0 (NB); widen to dir=null so SB curve drivers get L=40 alert"
-  },
-  "a8464725360e": {
-   "lat": 25.099508,
-   "lng": 121.45219,
-   "new_lat": 25.099508,
-   "new_lng": 121.452209,
-   "dir": 34.2,
-   "note": "GSV 2025-04 4-ray triangulated (RMS 0.12m, gsv-pole-hunter v1.6.1, 16 calls); 台64線 9.5K 西向 ramp bullnose pole physically runs SW->NE 34.2° (fixes coarse 45°, 80+9.4K verified)"
-  },
-  "4d953ee4e47f": {
-   "lat": 23.67495,
-   "lng": 120.449963,
-   "new_lat": 23.675062,
-   "new_lng": 120.449967,
-   "dir": 138.0,
-   "note": "GSV 2022-11 & 2025-07 5-ray triangulated (RMS 0.98m, gsv-pole-hunter v1.6.1, 19 calls); 台78線 29.4K EB pole on SW median edge (separate from WB 580035a542bc 3.4m away), fixed SE 138.0° (L=100)"
-  },
-  "580035a542bc": {
-   "lat": 23.674978,
-   "lng": 120.450134,
-   "new_lat": 23.675089,
-   "new_lng": 120.449984,
-   "dir": 318.0,
-   "note": "GSV 2022-11 & 2025-07 4-ray triangulated (RMS 0.91m); 台78線 29.4K WB pole on NE median edge, tightened 19.6m NW, fixed NW 318.0° (L=100)"
-  },
-  "10a6d9e1c3dc": {
-   "lat": 23.673025,
-   "lng": 120.45189,
-   "exclude": true,
-   "note": "GSV 2022-11 verified ghost duplicate of 4d953ee4e47f (台78線 29.4K 西向東); sits 299.4m SE on empty viaduct bridge with zero physical pole"
-  },
-  "829541ef3e94": {
-   "lat": 23.68504,
-   "lng": 120.300733,
-   "new_lat": 23.684953,
-   "new_lng": 120.300853,
-   "dir": 289.3,
-   "note": "GSV 2025-07 4-ray triangulated (RMS 0.52m, gsv-pole-hunter v1.6.1, 16 calls); 台78線 13K WB pole on N median edge (separate from EB 8a33803e4af2 8.4m away), fixed WNW 289.3° (100+警52 verified)"
-  },
-  "8a33803e4af2": {
-   "lat": 23.684896,
-   "lng": 120.30063,
-   "new_lat": 23.684942,
-   "new_lng": 120.300772,
-   "dir": 109.3,
-   "note": "GSV 2025-07 3-ray triangulated (RMS 0.24m); 台78線 13K EB pole on S median edge, tightened 16.7m NE + aligned coarse 90° -> 109.3° (L=100)"
-  },
-  "5185e0bc043f": {
-   "lat": 23.685007,
-   "lng": 120.3066,
-   "exclude": true,
-   "note": "GSV 2025-07 verified ghost duplicate of 829541ef3e94 (台78線 13K 東向西); sits 586m E at the 100+警52 upstream warning sign with zero physical pole"
-  },
-  "e8e6353e5245": {
-   "lat": 24.637379,
-   "lng": 120.78327,
-   "new_lat": 24.637478,
-   "new_lng": 120.78331,
-   "dir": 44.4,
-   "note": "GSV 2026-07/08 4-ray triangulated (RMS 0.91m, gsv-pole-hunter v1.6.1, 19 calls); 台61線×苗11 NB fast/slow divider pole, fixed NE 44.4° (+44.4° fix from coarse 0°, 80+警52 290m SW)"
-  },
-  "239d8768dfa1": {
-   "lat": 23.702805,
-   "lng": 120.55346,
-   "new_lat": 23.7029,
-   "new_lng": 120.553497,
-   "dir": 48.1,
-   "limit": 60,
-   "note": "GSV 2024-07 4-ray triangulated (RMS 0.76m, gsv-pole-hunter v1.6.1, 18 calls); 台3線(大學路一段)×成功路 central median pole, fixed NE 48.1° (+48.1° fix from coarse 0°), posted sign above 警52 129m SW is 60 (fixes stale L=70)"
-  },
-  "6dea607cf665": {
-   "lat": 24.108591,
-   "lng": 120.60754,
-   "new_lat": 24.108376,
-   "new_lng": 120.60737,
-   "dir": 290.3,
-   "note": "GSV 2024-10 & 2025-09 4-ray triangulated (RMS 0.75m, gsv-pole-hunter v1.6.1, 20 calls); 台1乙線(中山路三段)×學田路 E median pole, legal 北向南 runs WNW 290.3° (+110.3° critical fix from 180°, L=70)"
-  },
-  "5bab4622727e": {
-   "lat": 24.10859,
-   "lng": 120.60711,
-   "new_lat": 24.108376,
-   "new_lng": 120.60737,
-   "dir": 290.3,
-   "note": "GSV 2024-10 & 2025-09 verified co-located red_light+speed pole with 6dea607cf665 at 烏日中山路三段×學田路; fixes 180°-reversed upstream dir 90° -> 290.3° WNW"
-  },
-  "cb609f110169": {
-   "lat": 24.294132,
-   "lng": 120.55248,
-   "new_lat": 24.29349,
-   "new_lng": 120.551816,
-   "dir": 74.5,
-   "note": "GSV 2026-02 & 2026-07 triangulated (RMS 1.33m, gsv-pole-hunter v1.6.1) 98m SW bridge-drift fix; SW corner 4-cam pole at 臨港路六段×港埠路五段, fixed EB 74.5° (70+警52 150m WSW)"
-  },
-  "0204cae5a9fc": {
-   "lat": 24.13864,
-   "lng": 120.44376,
-   "dir": 212.1,
-   "note": "GSV+OSM verified real-axis bearing adjustment 180° -> 212.1° (CONFIRMED_POLE_SEEN_BEARING_ADJUST:180->212.1;tai61_170.11K_S)"
-  },
-  "0a68960e052f": {
-   "lat": 24.7936,
-   "lng": 121.03848,
-   "dir": 115.1,
-   "note": "GSV+OSM verified real-axis bearing adjustment 90° -> 115.1° (CONFIRMED_BEARING_ADJUST:90->115.1;tai68_12.3K_E)"
-  },
-  "0c265fd98166": {
-   "lat": 24.24623,
-   "lng": 120.60923,
-   "dir": 296.1,
-   "note": "GSV+OSM verified real-axis bearing adjustment 270° -> 296.1° (CONFIRMED_BEARING_ADJUST:270->296.1;shalu_zhongqing6_W)"
-  },
-  "167f0ed42fa6": {
-   "lat": 25.10187,
-   "lng": 121.75308,
-   "dir": 244.0,
-   "note": "GSV+OSM verified real-axis bearing adjustment 270° -> 244.0° (CONFIRMED_BEARING_ADJUST:270->244.0;tai62_11.28K_W)"
-  },
-  "1d9439df1c9b": {
-   "lat": 23.910095,
-   "lng": 120.54227,
-   "dir": 207.8,
-   "note": "GSV+OSM verified real-axis bearing adjustment 180° -> 207.8° (CONFIRMED_BEARING_ADJUST:180->207.8;yongjing_tai1_S)"
-  },
-  "1ed9a61b470b": {
-   "lat": 23.858393,
-   "lng": 120.50349,
-   "dir": 35.5,
-   "note": "GSV+OSM verified real-axis bearing adjustment 0° -> 35.5° (CONFIRMED_BEARING_ADJUST:0->35.5;xizhou_tai1_N)"
-  },
-  "20990c162ca9": {
-   "lat": 24.197182,
-   "lng": 120.650085,
-   "dir": 65.3,
-   "note": "GSV 2025-10 4-ray triangulated (RMS 0.33m, gsv-pole-hunter v1.6.1); 台74線 literal 13.30K (98.6m NE of green 13.2 km post), center median fixed NE 65.3° (往中清路, L=80); excluded 693m SW dup 86fd6fb52c8f",
-   "new_lat": 24.197312,
-   "new_lng": 120.65002
-  },
-  "22b5196689f7": {
-   "lat": 23.896322,
-   "lng": 120.53388,
-   "dir": 208.5,
-   "note": "GSV+OSM verified real-axis bearing adjustment 180° -> 208.5° (CONFIRMED_BEARING_ADJUST:180->208.5;tianwei_tai1_S)"
-  },
-  "28698503fb84": {
-   "lat": 24.267813,
-   "lng": 120.566574,
-   "dir": 29.1,
-   "note": "GSV+OSM verified real-axis bearing adjustment 0° -> 29.1° (CONFIRMED_BEARING_ADJUST:0->29.1;qingshui_zhonghua_N)"
-  },
-  "3de32ac489c6": {
-   "lat": 25.102283,
-   "lng": 121.754326,
-   "dir": 64.0,
-   "note": "GSV+OSM verified real-axis bearing adjustment 90° -> 64.0° (CONFIRMED_POLE_SEEN_BEARING_ADJUST:90->64.0;tai62_11.47K_E)"
-  },
-  "5ff9c8072c82": {
-   "lat": 23.89537,
-   "lng": 120.533394,
-   "dir": 27.5,
-   "note": "GSV+OSM verified real-axis bearing adjustment 0° -> 27.5° (CONFIRMED_BEARING_ADJUST:0->27.5;tianwei_tai1_N)"
-  },
-  "6f9d8598bcd4": {
-   "lat": 24.79509,
-   "lng": 121.0357,
-   "dir": 295.7,
-   "note": "GSV+OSM verified real-axis bearing adjustment 270° -> 295.7° (CONFIRMED_POLE_SEEN_BEARING_ADJUST:270->295.7;tai68_12K_W)"
-  },
-  "77250dd515ed": {
-   "lat": 24.991371,
-   "lng": 121.193,
-   "dir": 41.9,
-   "note": "GSV+OSM verified real-axis bearing adjustment 0° -> 41.9° (CONFIRMED_BEARING_ADJUST:0->41.9;tai31_N)"
-  },
-  "80c807114c7b": {
-   "lat": 24.365833,
-   "lng": 120.64162,
-   "dir": 214.6,
-   "note": "GSV+OSM verified real-axis bearing adjustment 180° -> 214.6° (CONFIRMED_BEARING_ADJUST:180->214.6;tai1_jingguo_S)"
-  },
-  "90d5df5d8f6b": {
-   "lat": 25.044872,
-   "lng": 121.07834,
-   "dir": 223.3,
-   "note": "GSV+OSM verified real-axis bearing adjustment 180° -> 223.3° (CONFIRMED_BEARING_ADJUST:180->223.3;tai61_39.6K_S)"
-  },
-  "b172963f395e": {
-   "lat": 23.142836,
-   "lng": 120.19251,
-   "dir": 325.0,
-   "note": "GSV+OSM verified real-axis bearing adjustment 0° -> 325.0° (CONFIRMED_BEARING_ADJUST:0->325.0;tai19_houying_N)"
-  },
-  "bbb6ad9a3749": {
-   "lat": 23.082523,
-   "lng": 120.231125,
-   "dir": 115.2,
-   "note": "GSV+OSM verified real-axis bearing adjustment 90° -> 115.2° (CONFIRMED_BEARING_ADJUST:90->115.2;fwy8_4.2K_E)"
-  },
-  "d0c651f1c80d": {
-   "lat": 24.291664,
-   "lng": 120.58764,
-   "dir": 207.0,
-   "note": "GSV+OSM verified real-axis bearing adjustment 180° -> 207.0° (CONFIRMED_BEARING_ADJUST:180->207.0;qingshui_zhongshan_S)"
-  },
-  "d7900f9848f8": {
-   "lat": 25.059874,
-   "lng": 121.586334,
-   "dir": 240.5,
-   "note": "GSV+OSM verified real-axis bearing adjustment 270° -> 240.5° (CONFIRMED_POLE_SEEN_BEARING_ADJUST:270->240.5;huandong_elevated_SW)"
-  },
-  "db52f4c52719": {
-   "lat": 24.232218,
-   "lng": 120.63916,
-   "dir": 137.1,
-   "note": "GSV+OSM verified real-axis bearing adjustment 180° -> 137.1° (CONFIRMED_BEARING_ADJUST:180->137.1;zhongqing4_SE)"
-  },
-  "e13bcdb05f31": {
-   "lat": 24.194983,
-   "lng": 120.644775,
-   "dir": 235.9,
-   "note": "GSV+OSM verified real-axis bearing adjustment 270° -> 235.9° (CONFIRMED_BEARING_ADJUST:270->235.9;tai74_12.7K_SW)"
-  },
-  "fd91e26d9f12": {
-   "lat": 23.388468,
-   "lng": 120.37534,
-   "dir": 33.0,
-   "note": "GSV+OSM verified real-axis bearing adjustment 0° -> 33.0° (CONFIRMED_BEARING_ADJUST:0->33.0;tai1_N)"
-  },
-  "86fd6fb52c8f": {
-   "lat": 24.19432,
-   "lng": 120.64403,
-   "exclude": true,
-   "note": "GSV 2025-10 elevated-deck verified ghost duplicate of 20990c162ca9 (台74線 13.3K 往中清路); gov.tw:83881 drifted 692.7m SW to empty ~12.6K deck"
-  },
-  "1a714b56a962": {
-   "lat": 24.200447,
-   "lng": 120.70982,
-   "new_lat": 24.200449,
-   "new_lng": 120.709841,
-   "dir": 90.3,
-   "note": "GSV 2025-11 3-ray triangulated (RMS 0.15m, gsv-pole-hunter v1.6.1); 台74線 19.4K EB on-ramp merge gore nose pole, fixed EB 90.3° (往太平, L=80)"
-  },
-  "246035a89c52": {
-   "lat": 24.20075,
-   "lng": 120.70975,
-   "new_lat": 24.200677,
-   "new_lng": 120.709843,
-   "dir": 270.3,
-   "note": "GSV 2024-11 & 2025-12 4-ray triangulated (RMS 0.79m, gsv-pole-hunter v1.6.1); 台74線 19.4K WB Exit 18 gore nose pole, fixed WB 270.3° (往烏日/快官, L=80); excluded 124m E dup 07ece76e34b9"
-  },
-  "07ece76e34b9": {
-   "lat": 24.2006,
-   "lng": 120.71106,
-   "exclude": true,
-   "note": "GSV 2024-11 elevated-deck verified ghost duplicate of 246035a89c52 (台74線 19.4K 往快官/烏日); gov.tw:83881 drifted 123.7m E to empty overhead VD sign gantry"
-  },
-  "4dbb5ff13e5d": {
-   "lat": 24.149885,
-   "lng": 120.71485,
-   "new_lat": 24.149885,
-   "new_lng": 120.714799,
-   "dir": 19.5,
-   "note": "GSV 2025-12 3-ray triangulated (RMS 0.04m, gsv-pole-hunter v1.6.1, 20 calls); 台74線 25.9K NB gore nose pole, elevated real axis 19.5° (fixes coarse 0° & under-viaduct 13.1°, 80+警52 450m upstream)"
-  },
-  "b7ea986b8e08": {
-   "lat": 24.100637,
-   "lng": 120.69191,
-   "new_lat": 24.076239,
-   "new_lng": 120.684001,
-   "dir": 317.0,
-   "note": "GSV 2025-04 & 2025-11 4-ray triangulated (RMS 0.54m, gsv-pole-hunter v1.6.1, 24 calls) 2,829.2m SSW relocation! Real 台74線 35K (green 35 km post right beside pole at Exit 34 草湖 NB gore), fixed NW 317.0° (fixes coarse 0°, L=80); excluded 1.3km SSE dup ea179b9b68c0"
-  },
-  "ea179b9b68c0": {
-   "lat": 24.06599,
-   "lng": 120.69011,
-   "exclude": true,
-   "note": "GSV 2025-11/12 elevated-deck verified ghost duplicate of b7ea986b8e08 (台74線 35K 往太平); gov.tw:83881 drifted 1,297.5m SSE to empty ~36.3K deck"
-  },
-  "ceaa21d23f9b": {
-   "lat": 23.55806,
-   "lng": 120.505014,
-   "new_lat": 23.558153,
-   "new_lng": 120.505202,
-   "dir": 359.4,
-   "note": "GSV 2025-03 4-ray triangulated (RMS 0.17m, gsv-pole-hunter v1.6.1); 國道三號北向 284.07K E shoulder pole 5-6m N of ETC 284.0K gantry, fixed NB 359.4° (警52 verified at 284.85K, L=110)"
-  },
-  "4ad243c4b657": {
-   "lat": 23.788769,
-   "lng": 120.271,
-   "new_lat": 23.788727,
-   "new_lng": 120.270857,
-   "dir": 21.4,
-   "note": "GSV dual-angle L3 locked (3-ray RMS 1.71m): 麥寮台17線中央分隔島南向北單向桿 axis 21.4° (L=60); excluded 1.16km dup ce82a8ec9c92"
-  },
-  "5f1e154b4be4": {
-   "lat": 23.789198,
-   "lng": 120.27038,
-   "new_lat": 23.789155,
-   "new_lng": 120.270636,
-   "dir": 106.0,
-   "note": "GSV dual-angle L3 locked (4-pano RMS 1.55m): 麥寮工業路中央分隔島西向東單向桿 axis 106.0° (L=70); fixes trailing-space 西向東 null dir bug"
-  },
-  "ce82a8ec9c92": {
-   "lat": 23.796311,
-   "lng": 120.278653,
-   "exclude": true,
-   "note": "GSV verified ghost duplicate of 4ad243c4b657 (台17×工業路); gov.tw:178358 pasted 橋頭 台17×154 coords 1,158m NE (zero NB pole)"
-  },
-  "eee540cd1b19": {
-   "lat": 24.176645,
-   "lng": 120.57916,
-   "new_lat": 24.176675,
-   "new_lng": 120.579154,
-   "dir": 285.7,
-   "note": "GSV 2025-12 dual-angle L3 locked (4-ray RMS 0.57m, 3.4m from raw): 龍井向上路六段10.2K 中央分隔島固定東向西單向桿 axis 285.7° (fixes cardinal 270°, L=60)"
-  },
-  "29a0137a960b": {
-   "lat": 24.20065,
-   "lng": 120.57022,
-   "exclude": true,
-   "note": "GSV 2026-01 verified ghost duplicate of eee540cd1b19 (向上路六段10.2K); gov.tw:83881 drifted 2,816m NW into 沙鹿區 50km/h section zone (zero pole)"
-  },
-  "c05790b0b232": {
-   "lat": 24.277452,
-   "lng": 120.71295,
-   "new_lat": 24.277422,
-   "new_lng": 120.712953,
-   "dir": 78.2,
-   "note": "GSV 2025-10 dual-angle L3 locked (5-ray RMS 0.18m, 3.4m from raw): 豐原國豐路一段501號(拖吊場前)單行道西向東固定桿 axis 78.2° (fixes cardinal 90°, L=50)"
-  },
-  "111cbd6968af": {
-   "lat": 24.27778,
-   "lng": 120.72178,
-   "exclude": true,
-   "note": "GSV 2024-08/2025-12 verified ghost duplicate of c05790b0b232 (國豐路一段501號); gov.tw:83881 drifted 897m E to 三豐路口 (zero pole)"
-  },
-  "52356d39c7b8": {
-   "lat": 24.09387,
-   "lng": 120.6401,
-   "new_lat": 24.093886,
-   "new_lng": 120.639287,
-   "dir": null,
-   "note": "GSV 2025-12 dual-angle L3 locked (3-ray RMS 0.04m, 82.6m W of raw): 烏日環河路二段春源鋼鐵中央分隔島手動轉向桿; official 東西雙向 keep dir=null (L=60)"
-  },
-  "7e41d6fdd655": {
-   "lat": 24.09453,
-   "lng": 120.637,
-   "exclude": true,
-   "note": "GSV 2025-12 verified ghost duplicate of 52356d39c7b8 (烏日環河路二段春源鋼鐵); gov.tw:7320 drifted 243m WNW (zero pole)"
-  },
-  "3f848db490a8": {
-   "lat": 24.12745,
-   "lng": 120.62967,
-   "new_lat": 24.127427,
-   "new_lng": 120.629701,
-   "dir": 137.8,
-   "note": "GSV 2025-09/2022-07 dual-angle L3 locked (4-ray RMS 0.07m, 4.1m from raw): 南屯環中路四段643號(近永春東五路)中央分隔島固定北向南桿 axis 137.8° (fixes cardinal 180° by -42.2°, L=60)"
-  },
-  "7ec7020b898c": {
-   "lat": 24.13112,
-   "lng": 120.62593,
-   "exclude": true,
-   "note": "GSV 2025-09 verified ghost duplicate of 3f848db490a8 (環中路四段643號); gov.tw:83881 drifted 560m NW (zero pole)"
-  },
-  "3b40db9d8682": {
-   "lat": 24.13171,
-   "lng": 120.70705,
-   "new_lat": 24.131544,
-   "new_lng": 120.70707,
-   "dir": 22.7,
-   "note": "GSV 2025-11 dual-angle L3 locked (4-ray RMS 0.25m, 18.6m S of raw): 東區環中東路四段近東義街口(台74橋下)往北固定桿 axis 22.7° (L=50); distinct from 53d9359b0cf4"
-  },
-  "53d9359b0cf4": {
-   "lat": 24.14412,
-   "lng": 120.712036,
-   "new_lat": 24.1441,
-   "new_lng": 120.712076,
-   "dir": 25.2,
-   "note": "GSV 2025-12 dual-angle L3 locked (4.6m from raw): real NB pole at 太平區環中東路四段×十甲路口 axis 25.2° (L=50); 7320 text mislabeled 東義街口, NOT dup of 3b40db9d8682"
-  },
-  "4a250882ec9f": {
-   "lat": 24.215734,
-   "lng": 120.67085,
-   "new_lat": 24.216178,
-   "new_lng": 120.673857,
-   "dir": 239.1,
-   "note": "GSV 2024-12 dual-angle L3 locked (4-ray RMS 1.35m, 309m ENE of raw): 大雅雅潭橋中央分隔島固定東向西桿 axis 239.1° (fixes 270°, L=50)"
-  },
-  "9fd26685230f": {
-   "lat": 24.21614,
-   "lng": 120.6757,
-   "exclude": true,
-   "note": "GSV 2024-12 verified ghost duplicate of 4a250882ec9f (雅潭橋); gov.tw:83881 sits 187m E at upstream 50+警52 sign (zero pole)"
-  },
-  "1ea2f2f6fecd": {
-   "lat": 24.19009,
-   "lng": 120.60586,
-   "new_lat": 24.189411,
-   "new_lng": 120.605734,
-   "dir": 13.4,
-   "note": "GSV 2024-09/2025-12 dual-angle L3 locked (5-ray RMS 0.21m, 76.6m SSW of raw): 西屯東大路一段450號(榮總北院站旁)往西屯路三段固定桿 axis 13.4° (L=50)"
-  },
-  "98b9edf50340": {
-   "lat": 24.18653,
-   "lng": 120.60414,
-   "exclude": true,
-   "note": "GSV 2025-12 verified ghost duplicate of 1ea2f2f6fecd (東大路一段450號); gov.tw:7320 drifted 359m SSW (zero pole)"
-  },
-  "b13f2b7c255d": {
-   "lat": 24.10813,
-   "lng": 120.78156,
-   "new_lat": 24.108116,
-   "new_lng": 120.781613,
-   "dir": null,
-   "note": "GSV 2025-10 dual-angle L3 locked (4-ray RMS 0.45m, 5.6m from raw): 太平長龍路四段25巷口(市道136)轉向桿實拍面向NW ~326° vs 官方西往東, 保留雙向 dir=null (L=40)"
-  },
-  "116dfba2408c": {
-   "lat": 24.107172,
-   "lng": 120.78538,
-   "exclude": true,
-   "note": "GSV 2025-10 verified ghost duplicate of b13f2b7c255d (長龍路四段25巷口); gov.tw:7320 geocoded 396m ESE deep inside 1-lane alley (zero pole)"
-  },
-  "5ce2c6a957a7": {
-   "lat": 24.928421,
-   "lng": 121.213455,
-   "new_lat": 24.928425,
-   "new_lng": 121.213541,
-   "dir": 197.3,
-   "note": "GSV 2026-11 dual-angle L3 locked (3-ray RMS 0.04m, 8.7m from raw): 平鎮中豐路一段166號中央分隔島固定往龍潭(南向)桿 axis 197.3° (L=50)"
-  },
-  "87d2c3adb2da": {
-   "lat": 24.925009,
-   "lng": 121.212327,
-   "exclude": true,
-   "note": "GSV 2026-11 verified ghost duplicate of 5ce2c6a957a7 (中豐路一段166號); gov.tw:178168 copy-pasted 3d1d10408e1f (342巷口) coords 399m S"
-  },
-  "f4e19c980c0b": {
-   "lat": 24.544379,
-   "lng": 120.922968,
-   "new_lat": 24.544486,
-   "new_lng": 120.922982,
-   "dir": 214.9,
-   "note": "GSV 2026-05 dual-angle L3 locked (3-ray RMS 0.05m, 11.9m from raw): 獅潭國中旁台3線113.1K 北向南固定桿 axis 214.9° (fixes 180°, L=60)"
-  },
-  "1e7b77e4c08b": {
-   "lat": 24.5422,
-   "lng": 120.921745,
-   "exclude": true,
-   "note": "GSV 2026-05 verified ghost duplicate of f4e19c980c0b (台3線113.1K獅潭國中); gov.tw:7320 pasted 113.5K coords 284m SSW at 義民廟 (zero pole)"
-  },
-  "e1a0487b2197": {
-   "lat": 23.700327,
-   "lng": 120.548546,
-   "new_lat": 23.700402,
-   "new_lng": 120.548482,
-   "dir": null,
-   "note": "GSV 2024-07 dual-angle L3 locked (3-ray RMS 0.12m, 10.7m from raw): 斗六台3線252k+65m大學路中央分隔島手動轉向桿, 雲警公告南北雙向 keep dir=null (L=60)"
-  },
-  "56799fa3a462": {
-   "lat": 23.699762,
-   "lng": 120.54649,
-   "exclude": true,
-   "note": "GSV 2024-07 verified ghost duplicate of e1a0487b2197 (台3線252k+65m); gov.tw:178358 drifted 215m WSW near upstream warning sign (zero pole)"
-  },
-  "077ee3bf2b67": {
-   "lat": 24.29377,
-   "lng": 120.55207,
-   "exclude": true,
-   "note": "GSV verified duplicate of L3-locked cb609f110169 (清水臨港路×港埠路 single fixed pole EB 74.5°, L=70)"
-  },
-  "bda5b1cff6e7": {
-   "lat": 24.749827,
-   "lng": 121.080171,
-   "exclude": true,
-   "note": "GSV verified duplicate of L3-locked 000c81c4642e (台68線竹東匝道口×北興路三段 one-way ramp 134.6°; 173211 had 90° vs 7320 180°, 7.2m apart)"
-  },
-  "dc9016f87437": {
-   "lat": 23.55051,
-   "lng": 119.6143,
-   "new_lat": 23.550547,
-   "new_lng": 119.614329,
-   "dir": 303.7,
-   "note": "GSV 2026-05 dual-angle L3 locked (4-ray RMS 0.62m): 澎湖縣道204線興仁段4K 固定東南向西北桿 axis 303.7° (L=50)"
-  },
-  "14aa774f12bf": {
-   "lat": 23.55051,
-   "lng": 119.6143,
-   "exclude": true,
-   "note": "GSV 2026-05 verified 0m duplicate of dc9016f87437 (澎湖204線4K); gov.tw:156415 had corrupted tag 180 snapped to 180°-flipped 124°"
-  },
-  "2308626a9624": {
-   "lat": 22.998642,
-   "lng": 120.24956,
-   "new_lat": 22.998584,
-   "new_lng": 120.249401,
-   "dir": 89.9,
-   "note": "GSV 2025-07 dual-angle L3 locked (5-ray RMS 0.47m): 永康復興路×26巷中央分隔島固定東向桿 axis 89.9° (L=50)"
-  },
-  "0d899af6a38f": {
-   "lat": 22.998642,
-   "lng": 120.24956,
-   "exclude": true,
-   "note": "GSV 2025-07 verified 0m duplicate of 2308626a9624 (永康復興×26巷); gov.tw:7320 had 90°-off 南向 typo nulled to dir=None"
-  },
-  "63e44b102c42": {
-   "lat": 23.697744,
-   "lng": 120.542336,
-   "new_lat": 23.697837,
-   "new_lng": 120.542618,
-   "dir": 258.4,
-   "note": "GSV 2024-07 dual-angle L3 locked (3-ray RMS 0.90m, 30.6m ENE of raw): 斗六大學路×鎮南路中央分隔島固定東向西桿 axis 258.4° (L=60)"
-  },
-  "a72a7b63e059": {
-   "lat": 23.697744,
-   "lng": 120.542336,
-   "exclude": true,
-   "note": "GSV 2024-07 verified 0m duplicate of 63e44b102c42 (斗六大學×鎮南); gov.tw:7320 had 180°-inverted 西向東 (90°) label"
-  },
-  "bc3ededf04d2": {
-   "lat": 23.695944,
-   "lng": 120.53308,
-   "new_lat": 23.696114,
-   "new_lng": 120.53367,
-   "dir": 80.0,
-   "note": "GSV 2024-07 dual-angle L3 locked (4-ray RMS 1.00m, 63m ENE of raw): 斗六大學路×雲科大中央分隔島固定西向東(台3南向北)桿 axis 80.0° (L=60)"
-  },
-  "c04411b75dff": {
-   "lat": 23.695943,
-   "lng": 120.53308,
-   "exclude": true,
-   "note": "GSV 2024-07 verified 0.1m duplicate of bc3ededf04d2 (大學路×雲科大); gov.tw:178358 legal 南向北 rejected as 80° off compass 80° and nulled"
-  },
-  "805cd6936557": {
-   "lat": 25.074657,
-   "lng": 121.58999,
-   "new_lat": 25.074606,
-   "new_lng": 121.589989,
-   "dir": null,
-   "note": "GSV 2025-04 dual-angle L3 locked (4-ray RMS 0.18m): 台北成功路二段373號中央分隔島手動轉向雙頭怪 + 雙向永久50+警52, 設雙向 dir=null (L=50)"
-  },
-  "a0fe27a9d800": {
-   "lat": 25.074657,
-   "lng": 121.589992,
-   "exclude": true,
-   "note": "GSV 2025-04 verified 0.2m duplicate of 805cd6936557 (成功路二段373號 single swivel-turret pole with dual 警52; merged as dir=null)"
-  },
-  "1c8506b05e87": {
-   "lat": 24.619045,
-   "lng": 120.949905,
-   "new_lat": 24.618964,
-   "new_lng": 120.949716,
-   "dir": null,
-   "note": "GSV 2026-09 dual-angle L3 locked (3-ray RMS 0.38m): 三灣台3線101.5K大河老街口無分隔島路側雙頭怪, 苗警1150727公告雙向 keep dir=null (L=60)"
-  },
-  "3d21ca14bb04": {
-   "lat": 24.619045,
-   "lng": 120.949903,
-   "exclude": true,
-   "note": "GSV 2026-09 verified 0.2m duplicate of 1c8506b05e87 (台3線101.5K single no-median bidirectional pole; merged as dir=null)"
-  },
-  "678c7727b756": {
-   "lat": 24.83135,
-   "lng": 121.08766,
-   "new_lat": 24.831364,
-   "new_lng": 121.087688,
-   "dir": 255.3,
-   "note": "GSV 2026-09 dual-angle L3 locked (5-ray RMS 0.16m): 新埔楊新路一段322號固定拍車頭東往西單向桿 axis 255.3° (僅西向上游260m有50+警52, L=50)"
-  },
-  "a48988e87384": {
-   "lat": 24.831332,
-   "lng": 121.087676,
-   "exclude": true,
-   "note": "GSV 2026-09 verified 2.6m duplicate of 678c7727b756 (楊新路一段322號 single fixed 東往西 pole; gov.tw:173211 PDF omits dir column)"
-  },
-  "41b92de61ee1": {
-   "lat": 24.694756,
-   "lng": 120.978784,
-   "new_lat": 24.694739,
-   "new_lng": 120.978826,
-   "dir": null,
-   "note": "GSV 2026-05/06 dual-angle L3 locked (4-ray RMS 0.26m): 峨眉台3線91.2K無分隔島雙頭怪 + 西向上游220m門架60+警52, 保留雙向 dir=null (L=60)"
-  },
-  "bffd47e8e264": {
-   "lat": 24.69473,
-   "lng": 120.9788,
-   "exclude": true,
-   "note": "GSV 2026-05/06 verified 3.3m duplicate of 41b92de61ee1 (峨眉台3線91.2K); gov.tw:7320 stale single-dir 90° misses enforced westbound traffic"
-  },
-  "3374504b151c": {
-   "lat": 24.275217,
-   "lng": 120.72201,
-   "new_lat": 24.275189,
-   "new_lng": 120.721993,
-   "dir": 4.4,
-   "note": "GSV 2025-10 dual-angle L3 locked (6-ray RMS 1.03m): 豐原三豐路二段510號中央分隔島固定南往北桿 axis 4.4° (僅北上150m有50+警52, L=50)"
-  },
-  "b87645b4395d": {
-   "lat": 24.27519,
-   "lng": 120.72198,
-   "exclude": true,
-   "note": "GSV 2025-10 verified 4.3m duplicate of 3374504b151c (三豐路二段510號 single fixed 南往北 pole; gov.tw:83881 omitted dir)"
-  },
-  "a725360904be": {
-   "lat": 24.80531,
-   "lng": 121.14964,
-   "new_lat": 24.805344,
-   "new_lng": 121.149642,
-   "dir": 260.5,
-   "note": "GSV 2026-04/09 dual-angle L3 locked (3-ray RMS 0.73m): 關西竹118線22.7K(大同茅仔埔5鄰35號)紐澤西護欄分隔固定東向西桿 axis 260.5° (L=50)"
-  },
-  "f004cbc9748f": {
-   "lat": 24.805318,
-   "lng": 121.149698,
-   "exclude": true,
-   "note": "GSV 2026-04/09 verified 5.9m duplicate of a725360904be (大同茅仔埔5鄰35號); gov.tw:173211 had 180°-flipped dir=90°"
-  },
-  "0eb8bbe6fe9f": {
-   "lat": 24.853813,
-   "lng": 121.356186,
-   "new_lat": 24.853739,
-   "new_lng": 121.355673,
-   "dir": null,
-   "note": "GSV 2025-07 dual-angle L3 locked (4-ray RMS 0.38m, 52.4m WSW of raw): 大溪台7乙線8.3K無分隔島雙向固定桿+旁2m科技執法門架, keep dir=null (L=40)"
-  },
-  "31b8c9924223": {
-   "lat": 24.853831,
-   "lng": 121.355489,
-   "exclude": true,
-   "note": "GSV 2025-07 verified duplicate of 0eb8bbe6fe9f (台7乙線8.3K co-located 2m beside fixed pole, same L=40 雙向)"
-  },
-  "262a99897382": {
-   "lat": 24.990383,
-   "lng": 121.31265,
-   "new_lat": 24.990271,
-   "new_lng": 121.312505,
-   "dir": 69.4,
-   "note": "GSV 2026-07 dual-angle L3 locked (4-ray RMS 0.33m): 桃園復興路129號(MOS前)台1線固定往北(ENE)桿 axis 69.4° (L=50)"
-  },
-  "c5236af89d9d": {
-   "lat": 24.990523,
-   "lng": 121.313011,
-   "exclude": true,
-   "note": "GSV 2026-07 verified duplicate of 262a99897382 (復興路129號前 single fixed pole; gov.tw:178168 geocoded to 中正路口 58m ENE)"
-  },
-  "7a593c027eae": {
-   "lat": 25.02502,
-   "lng": 121.369056,
-   "exclude": true,
-   "note": "Verified duplicate of faff949863ad (龜山振興路1051之1號前, 2026-05-25 tender 115traffic025); gov.tw:178168 drifted 48.8m W onto canal bridge"
-  },
-  "996d50dd9360": {
-   "lat": 25.005877,
-   "lng": 121.29077,
-   "new_lat": 25.005888,
-   "new_lng": 121.290925,
-   "dir": 226.8,
-   "note": "GSV 2026-06 dual-angle L3 locked (4-ray RMS 0.38m): 桃園大興西路三段×正光路 NW快慢分隔島固定往南桃園交流道(SW)桿 axis 226.8° (L=50); distinct from 25935-5"
-  },
-  "25935-5": {
-   "lat": 25.005362,
-   "lng": 121.2906,
-   "new_lat": 25.005167,
-   "new_lng": 121.290469,
-   "dir": 46.5,
-   "note": "GSV 2026-01 dual-angle L3 locked (3-ray RMS 0.03m): 桃園大興西路三段×正光路 SE快慢分隔島固定往永安路(NE)桿 axis 46.5° (L=50); distinct from 996d50dd9360"
-  },
-  "e03d6e5fb2cd": {
-   "lat": 25.049377,
-   "lng": 121.29094,
-   "new_lat": 25.049325,
-   "new_lng": 121.291051,
-   "dir": 152.9,
-   "note": "GSV 2026-01/08 dual-angle L3 locked (RMS 0.54m): 蘆竹中正路369號中央分隔島固定往桃園交流道(SE)桿 axis 152.9° (僅SE上游有50+警52, L=50)"
-  },
-  "cccb18069e9f": {
-   "lat": 25.048837,
-   "lng": 121.291327,
-   "exclude": true,
-   "note": "GSV 2026-01/08 verified duplicate of e03d6e5fb2cd (中正路369號前 single fixed pole; gov.tw:178168 geocoded 61m SE to 南山路口, tech covered by ebef326d0979)"
-  },
-  "8371083353db": {
-   "lat": 25.02534,
-   "lng": 121.08704,
-   "new_lat": 25.025501,
-   "new_lng": 121.087376,
-   "dir": null,
-   "note": "GSV 2026-08 dual-angle L3 locked (3-ray RMS 0.25m): 觀音濱海路廣興段845號前中央分隔島手動轉向雙向桿 dir=null (L=70); distinct from 7ed513f40497"
-  },
-  "892991385f91": {
-   "lat": 23.623583,
-   "lng": 120.54913,
-   "new_lat": 23.623532,
-   "new_lng": 120.549015,
-   "dir": null,
-   "note": "GSV 2024-08 dual-angle L3 locked (3-ray RMS 0.04m): 古坑台3線261k+850m無分隔島路側雙向固定桿 A68 dir=null (L=50); distinct from 555e0c5c8ea9"
-  },
-  "555e0c5c8ea9": {
-   "lat": 23.624138,
-   "lng": 120.549875,
-   "new_lat": 23.624107,
-   "new_lng": 120.549892,
-   "dir": null,
-   "note": "GSV 2024-08 dual-angle L3 locked: 古坑台3線光興路×永興路 2024-10-01 雙向路口科技執法 C15 dir=null (L=50); distinct from 892991385f91 110m SW"
-  },
-  "268bfbc3b98c": {
-   "lat": 24.955585,
-   "lng": 121.235538,
-   "new_lat": 24.955488,
-   "new_lng": 121.23553,
-   "dir": null,
-   "note": "GSV 2026-05/11 dual-angle L3 locked (3-ray RMS 0.23m): 中壢中山東×中北路 2025-01-01 雙向路口科技執法 SW角主桿 dir=null (L=50)"
-  },
-  "f93757e904b8": {
-   "lat": 24.955116,
-   "lng": 121.234436,
-   "exclude": true,
-   "note": "GSV 2026-05/11 verified duplicate of 268bfbc3b98c (中北路二段468號×中山東路); gov.tw:7320 geocoded 123m SW onto 大全聯 parcel frontage (zero pole)"
-  },
-  "ebfa44dfa3c6": {
-   "lat": 24.376858,
-   "lng": 120.689186,
-   "new_lat": 24.376901,
-   "new_lng": 120.689168,
-   "dir": 314.9,
-   "note": "GSV 2026-04 dual-angle L3 locked (4-ray RMS 0.04m): 苗栗縣道140線8.6K 固定東向西桿 axis 314.9° (resolves 44.9° flip boundary from 270°, L=60)"
-  },
-  "7a289fa8bf64": {
-   "lat": 23.655493,
-   "lng": 120.24059,
-   "new_lat": 23.655605,
-   "new_lng": 120.240598,
-   "dir": 225.7,
-   "note": "GSV 2025-07 dual-angle L3 locked (4-ray RMS 1.53m): 雲林東勢雲113線2.45K 固定東往西桿 axis 225.7° (僅東向西上游有60+警52, 雲警1150817東向西, L=60)"
-  },
-  "429daa9c13a3": {
-   "lat": 24.639002,
-   "lng": 120.980835,
-   "new_lat": 24.63892,
-   "new_lng": 120.980931,
-   "dir": null,
-   "note": "GSV 2026-09 dual-angle L3 locked (3-ray RMS 0.15m): 苗栗縣道124乙線2.9K 無分隔島轉向桿 + 雙向上游均立永久警52(SE 210m & NW 185m), 改雙向 dir=null (L=60)"
-  },
-  "272d51c50302": {
-   "lat": 24.594868,
-   "lng": 120.78955,
-   "new_lat": 24.594742,
-   "new_lng": 120.789586,
-   "dir": 130.6,
-   "note": "GSV 2026-08/10 dual-angle L3 locked (4-ray RMS 0.82m): 苗栗台6線3.7K 固定西向東桿 axis 130.6° (fixes 90° by +40.6°, 60+警52 verified, L=60)"
-  },
-  "77a4620b5432": {
-   "lat": 22.9808,
-   "lng": 120.229164,
-   "new_lat": 22.980815,
-   "new_lng": 120.229159,
-   "dir": 39.0,
-   "note": "GSV 2024-12/2025-01 dual-angle L3 locked (RMS 0.20m): 臺南中華東路×東門路 中央分隔島固定北向桿 axis 39.0° (fixes 0° by +39°, L=60)"
-  },
-  "2de0d7085680": {
-   "lat": 24.76567,
-   "lng": 121.08224,
-   "new_lat": 24.765656,
-   "new_lng": 121.082171,
-   "dir": 300.2,
-   "note": "GSV 2026-08 dual-angle L3 locked (5-ray RMS 0.29m): 新竹竹120線11.5K竹林交流道北上匝道口 中央分隔島固定東往西桿 axis 300.2° (fixes 270° & ramp snap, L=60)"
-  },
-  "4971a620b057": {
-   "lat": 24.818996,
-   "lng": 120.9245,
-   "new_lat": 24.819067,
-   "new_lng": 120.924696,
-   "dir": 229.8,
-   "note": "GSV 2026-05 dual-angle L3 locked (4-ray RMS 0.35m, 21.3m NE): 新竹西濱路×海埔路 中央分隔島固定南下桿 axis 229.8° (fixes 180° by +49.8°, L=60)"
-  },
-  "49008f0ad0c1": {
-   "lat": 24.085323,
-   "lng": 120.65899,
-   "new_lat": 24.085113,
-   "new_lng": 120.659297,
-   "dir": 309.9,
-   "note": "GSV 2023-03/2025-11 dual-angle L3 locked (3-ray RMS 0.38m, 39m SE): 霧峰環河路一段638號 中央分隔島拍車頭東往西桿 axis 309.9° (僅SE有60+警52, fixes 270°, L=60)"
-  },
-  "b9668b47183b": {
-   "lat": 23.918741,
-   "lng": 120.58451,
-   "dir": 140.0,
-   "note": "STUCK_OLD_IMAGERY (2025-03-01 Changhua 19-site tech batch vs 2024-04 GSV); official 彰警#44 南向 aligned to local straight intersection axis 140.0° (L2, L=60)"
-  },
-  "7cc0dab8496f": {
-   "lat": 24.136038,
-   "lng": 120.50987,
-   "new_lat": 24.135962,
-   "new_lng": 120.509689,
-   "dir": 53.5,
-   "note": "GSV 2026-11 dual-angle L3 locked (3-ray RMS 0.45m, 20.3m SW): 和美彰新路5段×嘉卿路 中央分隔島固定東向桿 axis 53.5° (fixes 90° by -36.5°, L=60)"
-  },
-  "c93e67d25a55": {
-   "lat": 22.561941,
-   "lng": 120.33221,
-   "new_lat": 22.561607,
-   "new_lng": 120.332466,
-   "dir": 322.9,
-   "note": "GSV 2026-06/10 dual-angle L3 locked (4-ray RMS 0.64m, 45.6m SE): 高雄東亞南路×平和7路 隔音牆凹槽固定南向北桿 axis 322.9° (fixes 0°, L=60)"
-  },
-  "a6228a4b0e6a": {
-   "lat": 24.60738,
-   "lng": 120.7674,
-   "new_lat": 24.607354,
-   "new_lng": 120.767325,
-   "dir": 124.0,
-   "note": "GSV 2026-07 dual-angle L3 locked (4-ray RMS 0.09m): 苗栗台6線0.992K(1K牌西北8m)固定西向東桿 axis 124.0° (僅西向東有60+警52, fixes 90°, L=60)"
-  },
-  "8658594a874e": {
-   "lat": 22.878002,
-   "lng": 120.57057,
-   "new_lat": 22.878016,
-   "new_lng": 120.570545,
-   "dir": 308.4,
-   "note": "GSV 2025-04 dual-angle L3 locked (5-ray RMS 0.16m): 美濃台28線中華路×獅山街固定東向西桿 axis 308.4° (僅東向西270m有60+警52, fixes 270°, L=60)"
-  },
-  "46c0379b9154": {
-   "lat": 24.198784,
-   "lng": 120.51382,
-   "new_lat": 24.198934,
-   "new_lng": 120.514187,
-   "dir": 201.6,
-   "note": "GSV 2026-01 dual-angle L3 locked (3-ray RMS 0.53m, 40.8m ENE off 台61 viaduct onto surface 西濱路二段): 龍井西濱×臨港東橋下固定南下桿 axis 201.6° (L=60)"
-  },
-  "e18638382602": {
-   "lat": 24.621752,
-   "lng": 120.95179,
-   "new_lat": 24.621687,
-   "new_lng": 120.951935,
-   "dir": 36.9,
-   "note": "GSV 2026-09 dual-angle L3 locked (5-ray RMS 0.57m): 三灣台3線101.2K固定南向北桿 axis 36.9° (苗警1150727單向南向北+僅SW有60+警52, fixes 0°, L=60)"
-  },
-  "e2e485282ef4": {
-   "lat": 24.19317,
-   "lng": 120.64267,
-   "new_lat": 24.193178,
-   "new_lng": 120.642638,
-   "dir": 44.2,
-   "note": "GSV 2025-10 cross-track dual-angle L3 locked (3-ray RMS 0.44m): 西屯環中路二段766號(台74橋下分隔島)固定南向北桿 axis 44.2° (fixes 0° 44.2° boundary, L=60)"
-  },
-  "253205d75ac6": {
-   "lat": 24.842299,
-   "lng": 120.93412,
-   "new_lat": 24.842196,
-   "new_lng": 120.933901,
-   "dir": 46.8,
-   "note": "GSV 2026-03/04 dual-angle L3 locked (4-ray RMS 0.07m, 24.9m SW): 新竹西濱×東大四 中央分隔島固定北上桿 axis 46.8° (fixes 0° by +46.8°, L=60)"
-  },
-  "3f76d3344aa7": {
-   "lat": 24.842539,
-   "lng": 120.9342,
-   "new_lat": 24.842668,
-   "new_lng": 120.934288,
-   "dir": 218.4,
-   "note": "GSV 2024-05 historical pole / 2026-04 empty pad+cone (3-ray RMS 0.48m, 16.9m NE): 新竹西濱×東大四 南下基座(HCCP 2026-12仍列有效待重裝) axis 218.4° (L=60)"
-  },
-  "a40d4eadf11b": {
-   "lat": 23.717178,
-   "lng": 120.44133,
-   "new_lat": 23.717186,
-   "new_lng": 120.441251,
-   "dir": 309.1,
-   "note": "GSV 2024-02 dual-angle L3 locked (4-ray RMS 0.18m): 虎尾158縣道×林森路一段 中央分隔島固定東向西桿 axis 309.1° (僅SE有60+警52, fixes 270°, L=60)"
-  },
-  "2cee0adfcc85": {
-   "lat": 24.690813,
-   "lng": 120.9131,
-   "new_lat": 24.690743,
-   "new_lng": 120.913164,
-   "dir": 214.1,
-   "note": "GSV 2026-09 dual-angle L3 locked (5-ray RMS 0.85m): 頭份中華路×自強路 中央分隔島固定北向南桿 axis 214.1° (fixes 180°, L=60)"
-  },
-  "6d1b09c8f027": {
-   "lat": 24.690542,
-   "lng": 120.91287,
-   "dir": 33.2,
-   "note": "GSV 2026-05/09 verified overhead 2022-09 tech-enforcement gantry + 3 前方路口科技執法 signs (no 2nd fixed pole); aligned NB dir 0°->33.2° (L=60)"
-  },
-  "a2376f1576c6": {
-   "lat": 22.55905,
-   "lng": 120.33443,
-   "new_lat": 22.559043,
-   "new_lng": 120.334431,
-   "dir": 142.4,
-   "note": "GSV 2022-05/2026-10 dual-angle L3 locked (5-ray RMS 0.62m): 高雄東亞南路×平和2路 懸臂雙機門架北向南 axis 142.4° (fixes 180° by -37.6°, L=60)"
-  },
-  "4745070e2af9": {
-   "lat": 22.9106,
-   "lng": 120.46642,
-   "new_lat": 22.91063,
-   "new_lng": 120.466449,
-   "dir": 143.7,
-   "note": "GSV 2025-03/04 dual-angle L3 locked (3-ray RMS 0.08m): 高雄內門旗文路(台3線401.88K)中央分隔島固定北向南桿 axis 143.7° (僅NW有60+警52, fixes 180°, L=60)"
-  },
-  "833c503e1558": {
-   "lat": 23.717049,
-   "lng": 120.42356,
-   "new_lat": 23.716988,
-   "new_lng": 120.423627,
-   "dir": 77.7,
-   "note": "GSV 2024-02 dual-angle L3 locked (5-ray RMS 0.56m): 虎尾文科路×廉使路 中央分隔島固定西向東桿 axis 77.7° (僅西向上游200m有60+警52, L=60)"
-  },
-  "b645ba33f164": {
-   "lat": 24.16781,
-   "lng": 120.64096,
-   "new_lat": 24.168032,
-   "new_lng": 120.640613,
-   "dir": 129.8,
-   "note": "GSV 2024-10/2025-04 dual-angle L3 locked (6-ray RMS 0.71m, 43m NW): 西屯臺灣大道三段×河南路三段 中央分隔島固定往市區桿 axis 129.8° (fixes 90° by +39.8°, L=60)"
-  },
-  "129830d877e9": {
-   "lat": 22.595959,
-   "lng": 120.316284,
-   "new_lat": 22.595999,
-   "new_lng": 120.316357,
-   "dir": 323.6,
-   "note": "GSV 2026-07/10 dual-angle L3 locked (3-ray RMS 0.18m): 高雄中山三路×凱旋四路 快慢分隔島固定南向北桿 axis 323.6° (fixes 0° & Stage1 150° skew, L=60)"
-  },
-  "12df9335ea1f": {
-   "new_lat": 24.691673,
-   "new_lng": 121.031621,
-   "dir": 213.7,
-   "note": "GSV L3 Phase2 B3: 台3線84.4K"
-  },
-  "c059928fff7d": {
-   "new_lat": 24.068636,
-   "new_lng": 120.517962,
-   "dir": 3.7,
-   "note": "GSV L3 Phase2 B3: 線東橋 activated 2025-03-01"
-  },
-  "5a40ba627904": {
-   "new_lat": 23.766773,
-   "new_lng": 120.506372,
-   "dir": 210.3,
-   "note": "GSV L3 Phase2 B3: 莿桐156縣道"
-  },
-  "cf45c0422e36": {
-   "new_lat": 24.784479,
-   "new_lng": 120.920265,
-   "dir": null,
-   "note": "GSV L3 Phase2 B3: lens NE vs official 北向南; keep 雙向"
-  },
-  "e0908169d3cd": {
-   "new_lat": 24.26462,
-   "new_lng": 120.725755,
-   "dir": 259.1,
-   "note": "GSV L3 Phase2 B3: 豐原大道六段516"
-  },
-  "6861c29c61d5": {
-   "new_lat": 24.7879,
-   "new_lng": 121.030225,
-   "dir": 301.1,
-   "note": "GSV L3 Phase2 B3: 竹東公道路616"
-  },
-  "88af6fac307e": {
-   "new_lat": 24.086219,
-   "new_lng": 120.676942,
-   "dir": 245.0,
-   "note": "Phase2 B3b: 環河路一段188 GSV L3 single-face SW"
-  },
-  "5bceb882a3cd": {
-   "new_lat": 24.158456,
-   "new_lng": 120.640042,
-   "dir": 90.0,
-   "note": "Phase2 B3b: 市政路123 pole pos ~L2; dir unproven (median, possible 雙頭怪), kept gov dir"
+  "_comment": "Curated per-camera overrides applied by scripts/update_speed_cameras.py. Keys are camera IDs in tw_speed_cameras.json. Supported fields: is_highway (bool), limit (int), dir (float|null), note (str, reference only).",
+  "overrides": {
+    "013f0ca359e7": {
+      "dir": null,
+      "note": "嘉義縣台3線272.2K(大南國小)(#4) 嘉義縣警局115/12/02公告為雙向(限速60)"
+    },
+    "070189732986": {
+      "is_highway": true,
+      "lat": 24.610762,
+      "lng": 120.75758,
+      "note": "苗栗縣後龍台61線105.3K 工區主線真實限速50開拍"
+    },
+    "07d6431b4d98": {
+      "lat": 25.115122,
+      "lng": 121.6935,
+      "dir": 46.0,
+      "note": "GSV verified 180° flip on 台62 3.4K: pole sits on eastbound shoulder facing 45.9° (swapped with fb368c297aff)"
+    },
+    "129f306d4c2c": {
+      "is_highway": true,
+      "lat": 22.575134,
+      "lng": 120.32586,
+      "note": "高雄高速公路接金福路高架聯絡道北上(500M) 高架聯絡道限速40"
+    },
+    "12ac4a8fbf73": {
+      "is_highway": true,
+      "lat": 25.043743,
+      "lng": 121.5004,
+      "note": "臺北環河南路快速道路中興橋匝道 快速道路主線限速60"
+    },
+    "13940-121": {
+      "is_highway": false,
+      "note": "國道三號北向122.5K 實地為匝道限速40，非主線"
+    },
+    "13940-176": {
+      "is_highway": true,
+      "lat": 25.152981,
+      "lng": 121.732038,
+      "note": "基隆港西岸聯外道路(臺2己線)1.1K 真實快速道路主線限速50"
+    },
+    "13940-41": {
+      "is_highway": true,
+      "lat": 22.585746,
+      "lng": 120.328357,
+      "note": "國道一號南向373.5K 高雄末端主線限速60"
+    },
+    "13940-45": {
+      "is_highway": false,
+      "note": "國道一號北向34.4K 實地為泰山橋下匝道口限速50，非主線/五楊高架"
+    },
+    "13940-6": {
+      "is_highway": false,
+      "note": "國道一號南向34.4K 實地為泰山橋下匝道口限速50，非主線/五楊高架"
+    },
+    "13940-71": {
+      "is_highway": true,
+      "lat": 22.586142,
+      "lng": 120.329146,
+      "note": "國道一號北向373.4K 高雄末端主線限速60"
+    },
+    "17b85b64ee0b": {
+      "is_highway": true,
+      "lat": 22.583641,
+      "lng": 120.30965,
+      "note": "GSV 2024-08 elevated-deck dual-angle L3 locked (5-ray RMS 0.39m, 35.8m NW from surface): 高雄新生高架道路0.82K 南向北固定桿 axis 321.8° (fixes 0°, L=60)",
+      "new_lat": 22.583833,
+      "new_lng": 120.309371,
+      "dir": 321.8
+    },
+    "1a6cbae163a7": {
+      "dir": null,
+      "note": "高雄苓雅區中正一路國軍高雄總醫院旁(#185) 高雄警局115公告為東西向雙向超速(限速50)"
+    },
+    "1c3b9e6fb269": {
+      "dir": null,
+      "note": "臺中沙鹿區向上路七段近321號(#166) 臺中警局114/08/18公告為東西雙向(限速60)"
+    },
+    "1d172bcfb035": {
+      "lat": 23.090631,
+      "lng": 120.282555,
+      "new_lat": 23.107736,
+      "new_lng": 120.268838,
+      "dir": null,
+      "note": "GSV 2025-08 verified 2.36km drift; dual gantries at 南科七路×三抱竹路, keep bidirectional"
+    },
+    "1e1a3d03834b": {
+      "lat": 24.14788,
+      "lng": 120.71965,
+      "exclude": true,
+      "note": "GSV 2025-12 verified bogus drift 536m in 富宜路248巷; keep 4dbb5ff13e5d (7320) on 台74 corridor"
+    },
+    "2212a64439be": {
+      "limit": 50,
+      "note": "新竹市東區慈雲路、埔頂二路口(雙向) 新竹市警局115/12/30公告取締超速(原limit=0)"
+    },
+    "25935-88": {
+      "lat": 25.04252,
+      "lng": 121.236725,
+      "exclude": true,
+      "note": "GSV 2026-02/07 verified drift 1.48km on ditch road; keep 5bc80b9ea98d (7320) on 大竹北路"
+    },
+    "2652d02bf72b": {
+      "is_highway": true,
+      "lat": 23.122286,
+      "lng": 120.45354,
+      "note": "臺南臺84線40.8K 快速公路主線限速70; GSV+OSM verified real-axis bearing 270° -> 308.9°",
+      "dir": 308.9
+    },
+    "27e3298dc7a4": {
+      "is_highway": false,
+      "note": "基隆萬瑞快速公路(台62線)與基金二路一巷口 平面路口限速40"
+    },
+    "30e936ec61b6": {
+      "dir": null,
+      "note": "嘉義縣新港鄉159線與166線路口(#11) 嘉義縣警局115/12/02公告為雙向(限速60)"
+    },
+    "331f4388c64f": {
+      "lat": 25.025955,
+      "lng": 121.48416,
+      "new_lat": 25.00651,
+      "new_lng": 121.451836,
+      "dir": 358.0,
+      "note": "GSV 2025-05 verified swap with 3bd5bc41068f: red 65 shield + pole at (25.00651,121.45184), true axis 358°"
+    },
+    "3661aaf02eb9": {
+      "limit": 50,
+      "note": "新竹市東區中央路、民生路口 新竹市警局115/12/30公告取締超速(原limit=0)"
+    },
+    "37a68e1b4db7": {
+      "is_highway": true,
+      "lat": 25.008957,
+      "lng": 121.581245,
+      "note": "臺北信義快速道路(北往南文山隧道出口處) 快速道路主線限速70"
+    },
+    "3bd5bc41068f": {
+      "lat": 25.00651,
+      "lng": 121.451836,
+      "new_lat": 25.025955,
+      "new_lng": 121.48416,
+      "dir": 343.0,
+      "note": "GSV 2025-03 verified swap with 331f4388c64f: green Wanhua/Sanchong/64 sign + pole at (25.02595,121.48416), true axis 343°",
+      "is_highway": true
+    },
+    "3de265ddd462": {
+      "dir": null,
+      "note": "彰化美鎮和港路與西興路口(#20) 彰化警局公告為南北雙向(限速60)"
+    },
+    "443c5aeec502": {
+      "is_highway": true,
+      "lat": 25.026205,
+      "lng": 121.53762,
+      "note": "臺北建國高架道和平東路上方 高架主線限速70"
+    },
+    "45242e8a488c": {
+      "is_highway": false,
+      "note": "彰化縣和美鎮台61乙與彰新路6段路口 平面路口限速60"
+    },
+    "488e42b03d2f": {
+      "is_highway": true,
+      "lat": 25.066557,
+      "lng": 121.5277,
+      "note": "臺北新生北路高架道民族東路入口 高架主線限速70; GSV 2025-02 & 2025-05 5-ray triangulated (RMS 0.87m, gsv-pole-hunter v1.6.1, 12 calls), concrete gore nose pole fixed SB 181.3° (70+警52 140m N & 70 60m S verified)",
+      "new_lat": 25.066546,
+      "new_lng": 121.52775,
+      "dir": 181.3
+    },
+    "4ceb1c9ed05a": {
+      "is_highway": true,
+      "lat": 25.13919,
+      "lng": 121.75857,
+      "note": "基隆台62甲線1號隧道出口0.7K 主線限速50"
+    },
+    "55d0b36f189b": {
+      "dir": null,
+      "note": "嘉義縣台19線73.1K(六美國小)(#2) 嘉義縣警局115/12/02公告為雙向(限速50)"
+    },
+    "56713ed46933": {
+      "is_highway": true,
+      "lat": 25.124207,
+      "lng": 121.77978,
+      "note": "基隆台62甲線3號隧道內北上3.7K 主線限速60"
+    },
+    "5676acaae0a6": {
+      "dir": null,
+      "note": "彰化田中鎮斗中路1段與東彰南路4段口(#56) 彰化警局公告為東西雙向(限速60)"
+    },
+    "5952d813d5da": {
+      "dir": null,
+      "note": "嘉義市北港路與埤竹路口(#4) 嘉義市警局115/08公告為東西雙向(限速60)"
+    },
+    "5f48869f72af": {
+      "is_highway": true,
+      "lat": 24.036856,
+      "lng": 120.68279,
+      "note": "臺中霧峰區中投公路(台63)11.5K北上 高架主線限速70; GSV+OSM verified real-axis bearing 0° -> 325.1°",
+      "dir": 325.1
+    },
+    "6254e1868ae7": {
+      "is_highway": true,
+      "lat": 22.578098,
+      "lng": 120.326035,
+      "note": "高雄高速公路接金福路高架聯絡道南下(900M) 高架聯絡道限速40; GSV verified one-way elevated; align coarse 180° -> OSM axis 232.2° (sanguo_elevated)",
+      "dir": 232.2
+    },
+    "64de15df43b0": {
+      "limit": 50,
+      "note": "新竹市東區中央路、民權路口 新竹市警局115/12/30公告取締超速(原limit=0)"
+    },
+    "654e637f0e0c": {
+      "lat": 24.05517,
+      "lng": 120.69852,
+      "new_lat": 24.07052,
+      "new_lng": 120.69685,
+      "dir": 191.0,
+      "note": "GSV 2025-10 verified 1.67km drift; pole on 林森路×草湖路 N median facing 191°"
+    },
+    "6847c84b8fd5": {
+      "lat": 24.23361,
+      "lng": 120.56641,
+      "new_lat": 24.22685,
+      "new_lng": 120.57603,
+      "dir": 149.0,
+      "note": "GSV 2026-01 verified 1.20km drift from campus lot; pole on 臺灣大道七段×英才路 median facing 149°"
+    },
+    "71322df8d2d4": {
+      "is_highway": false,
+      "note": "基隆台62甲線與東海街口 平面路口限速40"
+    },
+    "71f694aa6211": {
+      "is_highway": true,
+      "lat": 25.115046,
+      "lng": 121.77535,
+      "note": "新北台62甲線5K(往四腳亭) 快速公路主線限速60"
+    },
+    "7ed513f40497": {
+      "dir": null,
+      "note": "GSV 2026-08 dual-angle L3 locked (3-ray RMS 0.43m): 觀音台15×文化路 2025-01-01 雙向科技執法 SW分隔島主桿 dir=null (L=70); distinct from 8371083353db 130.5m NE",
+      "lat": 25.02473,
+      "lng": 121.08644,
+      "new_lat": 25.024759,
+      "new_lng": 121.086373
+    },
+    "81d08546251c": {
+      "is_highway": true,
+      "lat": 24.0745,
+      "lng": 120.59287,
+      "note": "彰化市台74甲線2.2K 主線限速70"
+    },
+    "85963417046d": {
+      "lat": 24.17162,
+      "lng": 120.70083,
+      "new_lat": 24.16478,
+      "new_lng": 120.70615,
+      "dir": 271.0,
+      "note": "GSV 2025-12 verified 910m drift; twin-lens pole on 太原路三段×旱溪東路二段 E median facing 271°"
+    },
+    "8c6ca00d070f": {
+      "is_highway": true,
+      "lat": 24.980099,
+      "lng": 121.438286,
+      "note": "GSV 2024-10/2025-05/06 dual-angle L3 locked (RMS 1.82m): 台65線10.4K高架往板橋 槽化島鼻端固定單向拍車尾 axis 24.6° (fixes 0°, L=60)",
+      "new_lat": 24.980078,
+      "new_lng": 121.438308,
+      "dir": 24.6
+    },
+    "901c3a78ed63": {
+      "dir": null,
+      "note": "臺中西屯區環中路三段龍洋巷50-15號前(#70) 臺中警局114/08/18公告為南北雙向(限速60)"
+    },
+    "90f713c380ed": {
+      "is_highway": true,
+      "lat": 23.45666,
+      "lng": 120.19099,
+      "note": "嘉義東石鄉台82線4.65K 快速公路主線限速70"
+    },
+    "93c9780b1d56": {
+      "is_highway": true,
+      "lat": 25.052633,
+      "lng": 121.53678,
+      "note": "臺北建國高架道長春路入口 高架主線限速70"
+    },
+    "98ac27935885": {
+      "is_highway": true,
+      "lat": 25.02822,
+      "lng": 121.46512,
+      "note": "GSV 2025-05 elevated-deck dual-angle L3 locked (4-ray RMS 0.16m): 台64線20.24K往東(Exit 20板橋槽化島)固定桿 axis 150.3° (fixes 180°, 大漢橋彎道 L=60)",
+      "new_lat": 25.028268,
+      "new_lng": 121.465075,
+      "dir": 150.3
+    },
+    "9b6c407ba4ed": {
+      "is_highway": true,
+      "lat": 25.018555,
+      "lng": 121.545944,
+      "note": "臺北基隆高架道下敦化南路段 高架主線限速60; GSV verified pole on elevated; align coarse 0° -> OSM axis 46.2° (keelung_elevated)",
+      "dir": 46.2
+    },
+    "a459875e0c72": {
+      "dir": null,
+      "note": "屏東萬丹鄉188線16.65K萬順路一段(#19) 屏東警局公告為東西雙向(限速50)"
+    },
+    "a64f744687d7": {
+      "is_highway": true,
+      "lat": 25.12413,
+      "lng": 121.77956,
+      "note": "基隆台62甲線3號隧道內南下3.69K 主線限速60"
+    },
+    "ac77f2d48aee": {
+      "dir": null,
+      "note": "高雄楠梓區高楠公路1015-6號前(#207) 高雄警局115公告為南北向雙向超速(限速60)"
+    },
+    "acc45fcce599": {
+      "is_highway": true,
+      "lat": 24.980164,
+      "lng": 121.438095,
+      "note": "GSV 2023-07/2025-05 dual-angle L3 locked (RMS 1.29m): 台65線10.4K高架往土城 出口分隔島固定單向拍車尾 axis 205.0° (fixes 180°, L=60)",
+      "new_lat": 24.980146,
+      "new_lng": 121.438159,
+      "dir": 205.0
+    },
+    "ae82222e187a": {
+      "dir": null,
+      "note": "高雄旗山區旗南三路8號以北50公尺處(#230) 高雄警局115公告為南北向雙向超速(限速50)"
+    },
+    "b19a7904c0e9": {
+      "is_highway": true,
+      "lat": 24.09063,
+      "lng": 120.66457,
+      "note": "臺中大里區中投公路(台63)4.4K北上 高架主線限速70"
+    },
+    "b6f374df5eba": {
+      "is_highway": true,
+      "lat": 22.56024,
+      "lng": 120.30972,
+      "note": "高雄過港隧道南孔(旗津往前鎮)汽車道1361M 隧道主線限速60"
+    },
+    "ba745425d695": {
+      "is_highway": true,
+      "lat": 23.12476,
+      "lng": 120.45011,
+      "note": "臺南臺84線40.38K 快速公路主線限速70"
+    },
+    "bb627a707bb0": {
+      "is_highway": true,
+      "lat": 24.031086,
+      "lng": 120.57284,
+      "note": "彰化花壇鄉台74甲線與灣福路口 主線限速70"
+    },
+    "be6c3675558c": {
+      "is_highway": false,
+      "note": "台南市南科南路與新港社高架橋前 平面路口限速60"
+    },
+    "c021aa1ab055": {
+      "dir": null,
+      "note": "彰化芬園鄉大彰路2段與縣安路口(#46) 彰化警局公告為南北雙向(限速50)"
+    },
+    "c6200857ed54": {
+      "dir": null,
+      "note": "臺中清水區臨港路七段(台17線近1K處)(#161) 臺中警局114/08/18公告為雙向(限速70)"
+    },
+    "c804c6941feb": {
+      "lat": 23.319435,
+      "lng": 120.300354,
+      "new_lat": 23.319441,
+      "new_lng": 120.30874,
+      "dir": 73.0,
+      "note": "GSV 2026-02 verified 856m drift; gantry & 50 sign at 長榮路×三興街口 (172線), true axis 73°"
+    },
+    "c9b80b6977d0": {
+      "is_highway": true,
+      "lat": 24.0214,
+      "lng": 120.55818,
+      "note": "彰化花壇鄉台74甲線與彰員路口 主線限速70"
+    },
+    "c9c35025e1b3": {
+      "is_highway": true,
+      "lat": 24.999609,
+      "lng": 121.53528,
+      "note": "臺北水源快道路往南(景福匝道口) 快速道路主線限速60"
+    },
+    "cddaed7095d4": {
+      "lat": 24.13369,
+      "lng": 120.73392,
+      "exclude": true,
+      "note": "GSV verified bogus drift 2.46km in bamboo alley; keep 315986dc435c (7320) verified on 台74 deck"
+    },
+    "ce0af0f5ceca": {
+      "is_highway": true,
+      "lat": 24.86839,
+      "lng": 120.95324,
+      "note": "新竹縣西濱路一段與西濱路二段265巷口(台61線) 主線限速70"
+    },
+    "d3d0754534f6": {
+      "is_highway": true,
+      "lat": 25.009008,
+      "lng": 121.48208,
+      "note": "新北台64線快速公路23K(往西) 主線限速70"
+    },
+    "d3f6638d39a8": {
+      "dir": null,
+      "note": "彰化和美鎮彰美路3段與中興路口(#21) 彰化警局公告為東西雙向(限速60)"
+    },
+    "d63a4013173b": {
+      "is_highway": false,
+      "note": "台中市大安區西濱公路(台61線)143.5K(近南埔路) 實地備註為橋下限速40"
+    },
+    "d7f83fc806bb": {
+      "lat": 24.14771,
+      "lng": 120.63971,
+      "new_lat": 24.146879,
+      "new_lng": 120.640676,
+      "dir": null,
+      "note": "GSV 2025-09 verified 135m drift; warning & 50 sign at 惠中路三段×向上路二段, keep bidirectional"
+    },
+    "d861e5a2d5d6": {
+      "is_highway": true,
+      "lat": 25.047054,
+      "lng": 121.48569,
+      "note": "新北環河快速道路新北大橋旁(往中和) 快速道路主線限速70"
+    },
+    "d9aa11debe8e": {
+      "is_highway": true,
+      "lat": 24.089636,
+      "lng": 120.66426,
+      "note": "臺中大里區中投公路(台63)4.5K南下 高架主線限速70"
+    },
+    "dbaf690fb058": {
+      "is_highway": true,
+      "lat": 25.05026,
+      "lng": 121.49154,
+      "note": "新北環河快速道路3.2K(往中和) 快速道路主線限速70"
+    },
+    "de39e801ce1c": {
+      "is_highway": true,
+      "lat": 25.020859,
+      "lng": 121.52018,
+      "note": "臺北水源快速道路同安街口 快速道路主線限速60"
+    },
+    "e060d5d6fd46": {
+      "is_highway": true,
+      "lat": 22.68351,
+      "lng": 120.30761,
+      "note": "高雄大中高架道路文川匝道口 高架主線限速60; GSV verified one-way elevated; align coarse 270° -> OSM axis 316.5° (dazhong_elevated)",
+      "dir": 316.5
+    },
+    "e408181d0166": {
+      "is_highway": true,
+      "lat": 24.037436,
+      "lng": 120.68192,
+      "note": "臺中霧峰區中投公路(台63)11.4K南下 高架主線限速70"
+    },
+    "e623dd7bf7ce": {
+      "is_highway": true,
+      "lat": 22.97128,
+      "lng": 120.31324,
+      "note": "臺南臺86線17.85K 快速公路主線限速70"
+    },
+    "e6665a7dbdf2": {
+      "is_highway": false,
+      "note": "新竹縣中豐路與台68線路口 平面路口限速50"
+    },
+    "e88bb5654b75": {
+      "lat": 24.33259,
+      "lng": 120.65483,
+      "new_lat": 24.31952,
+      "new_lng": 120.66855,
+      "dir": 299.0,
+      "note": "GSV 2026-05 verified 1.94km drift; pole on 甲后路三段×水頭一路 SE median facing 299°"
+    },
+    "e8c64a27df50": {
+      "lat": 24.85749,
+      "lng": 121.00296,
+      "exclude": true,
+      "note": "GSV ZERO_RESULTS drift 278m in field; keep 88650cdafbb3 (173211) verified at 中華路×鳳岡路"
+    },
+    "eda8c6c0fb25": {
+      "is_highway": true,
+      "lat": 25.059223,
+      "lng": 121.48877,
+      "note": "新北中山高架橋上(往新莊) 高架主線限速50"
+    },
+    "eebe175f51cd": {
+      "lat": 24.10492,
+      "lng": 120.69316,
+      "new_lat": 24.08095,
+      "new_lng": 120.6886,
+      "dir": 171.0,
+      "note": "GSV 2025-11 verified 2.74km drift; pole on median facing 171° S (road painted 60)"
+    },
+    "f027c7522c42": {
+      "is_highway": true,
+      "lat": 22.56438,
+      "lng": 120.31559,
+      "note": "高雄過港隧道北孔(前鎮往旗津)汽車道850M 隧道主線限速60"
+    },
+    "f3c738b2310a": {
+      "dir": null,
+      "note": "彰化二水鄉縣152線與外環道(員集路1段與水森路口)(#77) 彰化警局公告為東西雙向(限速50)"
+    },
+    "fa151eb49bba": {
+      "is_highway": true,
+      "lat": 22.684856,
+      "lng": 120.30621,
+      "note": "高雄大中高架道路華夏匝道口 高架主線限速60; GSV verified one-way elevated; align coarse 90° -> OSM axis 139.3° (dazhong_elevated_SE)",
+      "dir": 139.3
+    },
+    "fb368c297aff": {
+      "lat": 25.116095,
+      "lng": 121.69441,
+      "dir": 227.0,
+      "note": "GSV verified 180° flip on 台62 3K+290: pole sits on westbound shoulder near 1五堵 facing 227.1° (swapped with 07d6431b4d98)"
+    },
+    "ffddca46e0ec": {
+      "is_highway": true,
+      "lat": 24.063442,
+      "lng": 120.59272,
+      "note": "彰化市台74甲線3.4K 主線限速70"
+    },
+    "b23bbddbf512": {
+      "lat": 24.22963,
+      "lng": 120.64325,
+      "new_lat": 24.228365,
+      "new_lng": 120.630979,
+      "dir": 25.2,
+      "note": "GSV 2025-12 verified 1.25km drift (2024-09 absent); median pole+white box SSW of 科雅×平和 facing 25.2° NNE"
+    },
+    "e42115f68d80": {
+      "lat": 24.16392,
+      "lng": 120.68831,
+      "new_lat": 24.163264,
+      "new_lng": 120.685069,
+      "dir": 179.1,
+      "note": "GSV 2025-12 verified 337m drift (2024-11 construction absent); 50+警52+「前方路口設有科技執法」+gantry facing 179.1° S"
+    },
+    "b064ab97838c": {
+      "lat": 24.13952,
+      "lng": 120.64006,
+      "new_lat": 24.145026,
+      "new_lng": 120.633089,
+      "dir": 125.9,
+      "note": "GSV 2025-09/12 verified 936m drift (2024-12 absent); median pole+white box & overhead dual-lens gantry both facing 125.9° SE"
+    },
+    "9bbafe69093d": {
+      "lat": 24.14563,
+      "lng": 120.68389,
+      "new_lat": 24.144897,
+      "new_lng": 120.681923,
+      "dir": 222.2,
+      "note": "GSV 2025-12 verified 216m drift; median pole+white box on SW-bound 三民路三段1號 facing 222.2° SW"
+    },
+    "1788be074583": {
+      "lat": 24.15549,
+      "lng": 120.66273,
+      "new_lat": 24.161968,
+      "new_lng": 120.663901,
+      "dir": null,
+      "note": "GSV 2025-10 verified 730m drift (2024-12 absent); junction red-light/multi-func cameras (median striped pole + mast-arm pair), keep bidirectional"
+    },
+    "4feef6db29a8": {
+      "lat": 24.929602,
+      "lng": 121.2054,
+      "new_lat": 24.925561,
+      "new_lng": 121.1899,
+      "dir": 70.8,
+      "note": "GSV 2024-09 & 2026-11 dual-angle verified 1.63km drift; median pole+white box SW of 陸橋南路×19巷, lens faces 70.8° NE (rear-shooting NE traffic)"
+    },
+    "7885b05f0f9d": {
+      "lat": 22.620205,
+      "lng": 120.346664,
+      "new_lat": 22.621102,
+      "new_lng": 120.345745,
+      "dir": null,
+      "note": "GSV 2026-09 verified 156m drift from 新富路 to 國泰路二段×南京路; median pole+white box SE of junction, keep bidirectional pending side-profile check"
+    },
+    "cfa80ae1e162": {
+      "lat": 24.27555,
+      "lng": 120.54719,
+      "new_lat": 24.276749,
+      "new_lng": 120.547556,
+      "dir": 199.1,
+      "note": "GSV 2026-01 dual-angle verified exact P171 pier pole (~35m S of 台10線/中清路九段), 140m N of 中社路; rear-shooting 199.1° SSW"
+    },
+    "ed76a7bfd78d": {
+      "lat": 24.320395,
+      "lng": 120.56591,
+      "exclude": true,
+      "note": "GSV 2026-01 verified bogus 4.9km north drift duplicate of cfa80ae1e162 (P171)"
+    },
+    "000c81c4642e": {
+      "lat": 24.74986,
+      "lng": 121.08011,
+      "dir": 134.6,
+      "note": "GSV verified one-way ramp; align coarse 180° -> OSM axis 134.6° (tai68_zhudong_ramp)"
+    },
+    "1cc4d081dbd2": {
+      "lat": 24.786226,
+      "lng": 120.94983,
+      "dir": 307.8,
+      "note": "GSV verified one-way gantry; align coarse 0° -> OSM axis 307.8° (jingguan_blvd_70_gantry)"
+    },
+    "c557a16584f9": {
+      "lat": 25.114391,
+      "lng": 121.68534,
+      "new_lat": 25.08044,
+      "new_lng": 121.69844,
+      "dir": 251.2,
+      "note": "GSV 2024-01 dual-angle verified 4.0km drift; median pole E of 明德二路(台5)×福三街, rear-shooting 251.2° WSW (北向南)"
+    },
+    "a556e8f8e154": {
+      "lat": 25.08034,
+      "lng": 121.69804,
+      "new_lat": 25.08025,
+      "new_lng": 121.6979,
+      "dir": 71.1,
+      "note": "GSV 2024-01 dual-angle verified median pole W of 明德二路(台5)×福三街, rear-shooting 71.1° ENE (南向北, fixes 71° offset)"
+    },
+    "5e356db2f0e9": {
+      "lat": 24.30896,
+      "lng": 120.52357,
+      "new_lat": 24.28869,
+      "new_lng": 120.53976,
+      "dir": 32.7,
+      "note": "GSV 2026-01 dual-angle verified 2.78km sea-drift; median 3-lens pole ~100m SW of 臨港路五段×北堤路×漁港路, rear-shooting 32.7° NNE (南往北, L=70)"
+    },
+    "3a87bf495abd": {
+      "lat": 24.93786,
+      "lng": 121.20095,
+      "new_lat": 24.93748,
+      "new_lng": 121.20158,
+      "dir": null,
+      "note": "GSV 2026-11 fov=25 verified 75m farmland drift; median striped pole+white box opposite SUM 安穩汽車 at 延平路三段×260巷, keep bidirectional (L=50)"
+    },
+    "e10274c44064": {
+      "lat": 25.104843,
+      "lng": 121.73496,
+      "new_lat": 25.08874,
+      "new_lng": 121.742555,
+      "dir": null,
+      "note": "GSV 2025-05 verified 1.95km drift from 台62 viaduct to 東勢街47-3號 (基福公路 台2丙); swivel-mount pole+white box on E sidewalk beside blue truck, official bidirectional (L=50)"
+    },
+    "217b113b4ecc": {
+      "lat": 24.952522,
+      "lng": 121.25115,
+      "new_lat": 24.95452,
+      "new_lng": 121.25121,
+      "dir": null,
+      "note": "GSV 2025-06 & 2026-11 verified 222m dead-end alley drift; striped pole+white radar box on W sidewalk ~15m N of 普忠路×770巷, dual 警52 signs both approaches, keep bidirectional (L=50)"
+    },
+    "3b69a77145e6": {
+      "lat": 25.13,
+      "lng": 121.78361,
+      "new_lat": 25.127006,
+      "new_lng": 121.783268,
+      "dir": 89.4,
+      "note": "GSV 2024-05 dual-angle verified 335m truncated-lat drift (25.130000); striped pole+double-lens white box on S curb of 深澳坑路, rear-shooting 89.4° E (西向東, L=50)"
+    },
+    "aae6550017cc": {
+      "lat": 24.087242,
+      "lng": 120.65812,
+      "new_lat": 24.08696,
+      "new_lng": 120.657015,
+      "dir": 313.2,
+      "note": "GSV 2025-11 & 2025-12 dual-angle verified (gsv-pole-hunter v1.0, 16 calls) 116.5m drift; central median nose pole opposite 方茂工業(環河路一段702號), rear-shooting 313.2° NW (東向西, +43.2° fix), 60+警52 verified 195m SE"
+    },
+    "bb2f03f96ad9": {
+      "lat": 24.989258,
+      "lng": 121.262245,
+      "new_lat": 24.990205,
+      "new_lng": 121.261664,
+      "dir": null,
+      "note": "GSV 2024-08 & 2026-06 4-pano triangulated (<1.2m err, gsv-pole-hunter v1.1, 19 calls) 120m alley-interior drift; center-median swivel pole ~25m WSW of 文中路一段265巷, Taoyuan Police PDF upgraded to 雙向, keep bidirectional (L=50)"
+    },
+    "77a5f6a8ad2b": {
+      "lat": 25.13194,
+      "lng": 121.7445,
+      "new_lat": 25.1321,
+      "new_lng": 121.745032,
+      "dir": 211.0,
+      "note": "GSV dual-angle verified (gsv-pole-hunter v1.2, 13 calls, 4-ray RMS 1.35m) 56.5m drift; NW curb of 義一路 43.3m NE of 信二×義一, fixed non-swivel L-arm facing 211.0° SW (+31° fix from coarse 180°, L=50)"
+    },
+    "2881fb96a924": {
+      "lat": 24.275433,
+      "lng": 120.78272,
+      "new_lat": 24.274677,
+      "new_lng": 120.783689,
+      "dir": 275.8,
+      "note": "GSV dual-angle verified (gsv-pole-hunter v1.2, 15 calls, 5-ray RMS 0.3-2.1m) 130m residential-alley drift; center median ~25m E of 豐勢路×廣華街, strictly one-way WB 275.8° (台3線 legal 北向南 runs E->W here; fixed non-swivel 2-lens housing + 70+警52 140m E, zero EB sign)"
+    },
+    "1f28b82906e0": {
+      "lat": 25.021631,
+      "lng": 121.362755,
+      "new_lat": 25.020522,
+      "new_lng": 121.362608,
+      "dir": null,
+      "note": "GSV 2025-10/11 5-ray triangulated (gsv-pole-hunter v1.2, 17 calls, 0.72m RMS) 124.1m lane-interior drift (geocoded to 829巷11之1號); center median of 振興路 opposite 欣聲貨柜屋, perpendicular shot proved rotatable swivel turret matching 2026 Taoyuan Police 雙向 (L=50)"
+    },
+    "c8c42c07dfb1": {
+      "lat": 24.911953,
+      "lng": 121.259544,
+      "new_lat": 24.909279,
+      "new_lng": 121.257026,
+      "dir": null,
+      "note": "GSV 2026-11 3-ray triangulated (RMS 0.56m, user-assisted + dual-angle verified) 391m farmland drift; SW curb concrete pedestal at 早月橋 18.7m SE of 仁和路二段×517巷, curved L-arm + cylindrical swivel turret (currently aimed SE 129.5°, Taoyuan Police 雙向, L=50)"
+    },
+    "6fbe6cd584c0": {
+      "lat": 24.961102,
+      "lng": 121.31854,
+      "new_lat": 24.96068,
+      "new_lng": 121.318233,
+      "dir": 111.0,
+      "note": "GSV 2024-07 & 2026-07 5-ray triangulated (RMS 0.07m, gsv-pole-hunter v1.4) 56.3m drift; intact raised median WNW of 八德轉運站 crosswalk opposite 權億汽車(和強路58號), fixed eastward L-arm 3-lens face ESE 111.0° (official 西往東, L=50)"
+    },
+    "11766ccd541b": {
+      "lat": 24.960634,
+      "lng": 121.318436,
+      "new_lat": 24.96138,
+      "new_lng": 121.316079,
+      "dir": 290.1,
+      "note": "GSV 2026-08 5-ray triangulated (RMS 0.87m, gsv-pole-hunter v1.4) 251.7m police-PDF copy-paste drift (was placed on 58號); raised center median opposite 金陽保修廠(和強路127號), fixed westward L-arm facing WNW 290.1° (official 往桃園方向, L=50)"
+    },
+    "9cd5652b750b": {
+      "lat": 24.990446,
+      "lng": 121.1744,
+      "new_lat": 24.990927,
+      "new_lng": 121.175515,
+      "dir": 116.8,
+      "note": "GSV 2026-05 4-ray triangulated (RMS 0.80m, gsv-pole-hunter v1.4, 14 calls) 124.7m factory parcel-centroid drift; SW curb at SE corner of 中福廠 wall(中正路四段353號), fixed non-swivel L-arm facing ESE 116.8° (official 往中壢方向, 50+警52 94m WNW, L=50)"
+    },
+    "6b4044edc88a": {
+      "lat": 24.958342,
+      "lng": 121.18032,
+      "new_lat": 24.960021,
+      "new_lng": 121.186524,
+      "dir": 266.0,
+      "note": "GSV 2026-10 4-ray triangulated (RMS 1.58m, user-assisted + dual-angle verified) 652.7m drift; N curb in front of 源益汽車/日芯車坊(民族路雙連一段168/174號), front lens+sloped visor facing W 266.0° / smooth rear facing E (official 往新屋方向, L=50)"
+    },
+    "4144878b6481": {
+      "lat": 22.485254,
+      "lng": 120.49082,
+      "new_lat": 22.488218,
+      "new_lng": 120.491238,
+      "dir": null,
+      "note": "GSV 2024-05 3-ray triangulated (RMS 0.18m, user-assisted + dual-angle verified) 332.3m 11-arcsec PDF-typo drift; S sidewalk of 187乙線 ~18m E of 屏69/新光路 beside 溪洲埤後期幹線 railing, curved L-arm + cylindrical swivel turret on undivided road (official 雙向, 60+警52 145m E, L=60)"
+    },
+    "69a61e24808b": {
+      "lat": 23.667603,
+      "lng": 120.47478,
+      "new_lat": 23.667827,
+      "new_lng": 120.475466,
+      "dir": 191.3,
+      "note": "User-accepted OSM community speed_camera node 13521130994 (74.1m fix out of 僑真國小 campus onto 台1線/延平路二段 center median, axis 191.3° SB matching Yunlin Police 北向南 L=50); GSV frozen at 2022-11 pre-install & 2026-03 CAoS active median roadwork"
+    },
+    "d737d645f0c5": {
+      "lat": 24.89299,
+      "lng": 121.184975,
+      "dir": null,
+      "note": "User-accepted bidirectional safety fix: 2026-10 GSV confirmed 40+警52 sign at 龍園三路×梅獅路二段 Y-junction (24.89485,121.18438) facing N to warn SB traffic entering 龍園三路 curve (190m upstream of SIPA twin gantry / gov coord), while gov.tw:7320 listed dir=0.0 (NB); widen to dir=null so SB curve drivers get L=40 alert"
+    },
+    "a8464725360e": {
+      "lat": 25.099508,
+      "lng": 121.45219,
+      "new_lat": 25.099508,
+      "new_lng": 121.452209,
+      "dir": 34.2,
+      "note": "GSV 2025-04 4-ray triangulated (RMS 0.12m, gsv-pole-hunter v1.6.1, 16 calls); 台64線 9.5K 西向 ramp bullnose pole physically runs SW->NE 34.2° (fixes coarse 45°, 80+9.4K verified)"
+    },
+    "4d953ee4e47f": {
+      "lat": 23.67495,
+      "lng": 120.449963,
+      "new_lat": 23.675062,
+      "new_lng": 120.449967,
+      "dir": 138.0,
+      "note": "GSV 2022-11 & 2025-07 5-ray triangulated (RMS 0.98m, gsv-pole-hunter v1.6.1, 19 calls); 台78線 29.4K EB pole on SW median edge (separate from WB 580035a542bc 3.4m away), fixed SE 138.0° (L=100)"
+    },
+    "580035a542bc": {
+      "lat": 23.674978,
+      "lng": 120.450134,
+      "new_lat": 23.675089,
+      "new_lng": 120.449984,
+      "dir": 318.0,
+      "note": "GSV 2022-11 & 2025-07 4-ray triangulated (RMS 0.91m); 台78線 29.4K WB pole on NE median edge, tightened 19.6m NW, fixed NW 318.0° (L=100)"
+    },
+    "10a6d9e1c3dc": {
+      "lat": 23.673025,
+      "lng": 120.45189,
+      "exclude": true,
+      "note": "GSV 2022-11 verified ghost duplicate of 4d953ee4e47f (台78線 29.4K 西向東); sits 299.4m SE on empty viaduct bridge with zero physical pole"
+    },
+    "829541ef3e94": {
+      "lat": 23.68504,
+      "lng": 120.300733,
+      "new_lat": 23.684953,
+      "new_lng": 120.300853,
+      "dir": 289.3,
+      "note": "GSV 2025-07 4-ray triangulated (RMS 0.52m, gsv-pole-hunter v1.6.1, 16 calls); 台78線 13K WB pole on N median edge (separate from EB 8a33803e4af2 8.4m away), fixed WNW 289.3° (100+警52 verified)"
+    },
+    "8a33803e4af2": {
+      "lat": 23.684896,
+      "lng": 120.30063,
+      "new_lat": 23.684942,
+      "new_lng": 120.300772,
+      "dir": 109.3,
+      "note": "GSV 2025-07 3-ray triangulated (RMS 0.24m); 台78線 13K EB pole on S median edge, tightened 16.7m NE + aligned coarse 90° -> 109.3° (L=100)"
+    },
+    "5185e0bc043f": {
+      "lat": 23.685007,
+      "lng": 120.3066,
+      "exclude": true,
+      "note": "GSV 2025-07 verified ghost duplicate of 829541ef3e94 (台78線 13K 東向西); sits 586m E at the 100+警52 upstream warning sign with zero physical pole"
+    },
+    "e8e6353e5245": {
+      "lat": 24.637379,
+      "lng": 120.78327,
+      "new_lat": 24.637478,
+      "new_lng": 120.78331,
+      "dir": 44.4,
+      "note": "GSV 2026-07/08 4-ray triangulated (RMS 0.91m, gsv-pole-hunter v1.6.1, 19 calls); 台61線×苗11 NB fast/slow divider pole, fixed NE 44.4° (+44.4° fix from coarse 0°, 80+警52 290m SW)"
+    },
+    "239d8768dfa1": {
+      "lat": 23.702805,
+      "lng": 120.55346,
+      "new_lat": 23.7029,
+      "new_lng": 120.553497,
+      "dir": 48.1,
+      "limit": 60,
+      "note": "GSV 2024-07 4-ray triangulated (RMS 0.76m, gsv-pole-hunter v1.6.1, 18 calls); 台3線(大學路一段)×成功路 central median pole, fixed NE 48.1° (+48.1° fix from coarse 0°), posted sign above 警52 129m SW is 60 (fixes stale L=70)"
+    },
+    "6dea607cf665": {
+      "lat": 24.108591,
+      "lng": 120.60754,
+      "new_lat": 24.108376,
+      "new_lng": 120.60737,
+      "dir": 290.3,
+      "note": "GSV 2024-10 & 2025-09 4-ray triangulated (RMS 0.75m, gsv-pole-hunter v1.6.1, 20 calls); 台1乙線(中山路三段)×學田路 E median pole, legal 北向南 runs WNW 290.3° (+110.3° critical fix from 180°, L=70)"
+    },
+    "5bab4622727e": {
+      "lat": 24.10859,
+      "lng": 120.60711,
+      "new_lat": 24.108376,
+      "new_lng": 120.60737,
+      "dir": 290.3,
+      "note": "GSV 2024-10 & 2025-09 verified co-located red_light+speed pole with 6dea607cf665 at 烏日中山路三段×學田路; fixes 180°-reversed upstream dir 90° -> 290.3° WNW"
+    },
+    "cb609f110169": {
+      "lat": 24.294132,
+      "lng": 120.55248,
+      "new_lat": 24.29349,
+      "new_lng": 120.551816,
+      "dir": 74.5,
+      "note": "GSV 2026-02 & 2026-07 triangulated (RMS 1.33m, gsv-pole-hunter v1.6.1) 98m SW bridge-drift fix; SW corner 4-cam pole at 臨港路六段×港埠路五段, fixed EB 74.5° (70+警52 150m WSW)"
+    },
+    "0204cae5a9fc": {
+      "lat": 24.13864,
+      "lng": 120.44376,
+      "dir": 212.1,
+      "note": "GSV+OSM verified real-axis bearing adjustment 180° -> 212.1° (CONFIRMED_POLE_SEEN_BEARING_ADJUST:180->212.1;tai61_170.11K_S)"
+    },
+    "0a68960e052f": {
+      "lat": 24.7936,
+      "lng": 121.03848,
+      "dir": 115.1,
+      "note": "GSV+OSM verified real-axis bearing adjustment 90° -> 115.1° (CONFIRMED_BEARING_ADJUST:90->115.1;tai68_12.3K_E)"
+    },
+    "0c265fd98166": {
+      "lat": 24.24623,
+      "lng": 120.60923,
+      "dir": 296.1,
+      "note": "GSV+OSM verified real-axis bearing adjustment 270° -> 296.1° (CONFIRMED_BEARING_ADJUST:270->296.1;shalu_zhongqing6_W)"
+    },
+    "167f0ed42fa6": {
+      "lat": 25.10187,
+      "lng": 121.75308,
+      "dir": 244.0,
+      "note": "GSV+OSM verified real-axis bearing adjustment 270° -> 244.0° (CONFIRMED_BEARING_ADJUST:270->244.0;tai62_11.28K_W)"
+    },
+    "1d9439df1c9b": {
+      "lat": 23.910095,
+      "lng": 120.54227,
+      "dir": 207.8,
+      "note": "GSV+OSM verified real-axis bearing adjustment 180° -> 207.8° (CONFIRMED_BEARING_ADJUST:180->207.8;yongjing_tai1_S)"
+    },
+    "1ed9a61b470b": {
+      "lat": 23.858393,
+      "lng": 120.50349,
+      "dir": 35.5,
+      "note": "GSV+OSM verified real-axis bearing adjustment 0° -> 35.5° (CONFIRMED_BEARING_ADJUST:0->35.5;xizhou_tai1_N)"
+    },
+    "20990c162ca9": {
+      "lat": 24.197182,
+      "lng": 120.650085,
+      "dir": 65.3,
+      "note": "GSV 2025-10 4-ray triangulated (RMS 0.33m, gsv-pole-hunter v1.6.1); 台74線 literal 13.30K (98.6m NE of green 13.2 km post), center median fixed NE 65.3° (往中清路, L=80); excluded 693m SW dup 86fd6fb52c8f",
+      "new_lat": 24.197312,
+      "new_lng": 120.65002
+    },
+    "22b5196689f7": {
+      "lat": 23.896322,
+      "lng": 120.53388,
+      "dir": 208.5,
+      "note": "GSV+OSM verified real-axis bearing adjustment 180° -> 208.5° (CONFIRMED_BEARING_ADJUST:180->208.5;tianwei_tai1_S)"
+    },
+    "28698503fb84": {
+      "lat": 24.267813,
+      "lng": 120.566574,
+      "dir": 29.1,
+      "note": "GSV+OSM verified real-axis bearing adjustment 0° -> 29.1° (CONFIRMED_BEARING_ADJUST:0->29.1;qingshui_zhonghua_N)"
+    },
+    "3de32ac489c6": {
+      "lat": 25.102283,
+      "lng": 121.754326,
+      "dir": 64.0,
+      "note": "GSV+OSM verified real-axis bearing adjustment 90° -> 64.0° (CONFIRMED_POLE_SEEN_BEARING_ADJUST:90->64.0;tai62_11.47K_E)"
+    },
+    "5ff9c8072c82": {
+      "lat": 23.89537,
+      "lng": 120.533394,
+      "dir": 27.5,
+      "note": "GSV+OSM verified real-axis bearing adjustment 0° -> 27.5° (CONFIRMED_BEARING_ADJUST:0->27.5;tianwei_tai1_N)"
+    },
+    "6f9d8598bcd4": {
+      "lat": 24.79509,
+      "lng": 121.0357,
+      "dir": 295.7,
+      "note": "GSV+OSM verified real-axis bearing adjustment 270° -> 295.7° (CONFIRMED_POLE_SEEN_BEARING_ADJUST:270->295.7;tai68_12K_W)"
+    },
+    "77250dd515ed": {
+      "lat": 24.991371,
+      "lng": 121.193,
+      "dir": 41.9,
+      "note": "GSV+OSM verified real-axis bearing adjustment 0° -> 41.9° (CONFIRMED_BEARING_ADJUST:0->41.9;tai31_N)"
+    },
+    "80c807114c7b": {
+      "lat": 24.365833,
+      "lng": 120.64162,
+      "dir": 214.6,
+      "note": "GSV+OSM verified real-axis bearing adjustment 180° -> 214.6° (CONFIRMED_BEARING_ADJUST:180->214.6;tai1_jingguo_S)"
+    },
+    "90d5df5d8f6b": {
+      "lat": 25.044872,
+      "lng": 121.07834,
+      "dir": 223.3,
+      "note": "GSV+OSM verified real-axis bearing adjustment 180° -> 223.3° (CONFIRMED_BEARING_ADJUST:180->223.3;tai61_39.6K_S)"
+    },
+    "b172963f395e": {
+      "lat": 23.142836,
+      "lng": 120.19251,
+      "dir": 325.0,
+      "note": "GSV+OSM verified real-axis bearing adjustment 0° -> 325.0° (CONFIRMED_BEARING_ADJUST:0->325.0;tai19_houying_N)"
+    },
+    "bbb6ad9a3749": {
+      "lat": 23.082523,
+      "lng": 120.231125,
+      "dir": 115.2,
+      "note": "GSV+OSM verified real-axis bearing adjustment 90° -> 115.2° (CONFIRMED_BEARING_ADJUST:90->115.2;fwy8_4.2K_E)"
+    },
+    "d0c651f1c80d": {
+      "lat": 24.291664,
+      "lng": 120.58764,
+      "dir": 207.0,
+      "note": "GSV+OSM verified real-axis bearing adjustment 180° -> 207.0° (CONFIRMED_BEARING_ADJUST:180->207.0;qingshui_zhongshan_S)"
+    },
+    "d7900f9848f8": {
+      "lat": 25.059874,
+      "lng": 121.586334,
+      "dir": 240.5,
+      "note": "GSV+OSM verified real-axis bearing adjustment 270° -> 240.5° (CONFIRMED_POLE_SEEN_BEARING_ADJUST:270->240.5;huandong_elevated_SW)"
+    },
+    "db52f4c52719": {
+      "lat": 24.232218,
+      "lng": 120.63916,
+      "dir": 137.1,
+      "note": "GSV+OSM verified real-axis bearing adjustment 180° -> 137.1° (CONFIRMED_BEARING_ADJUST:180->137.1;zhongqing4_SE)"
+    },
+    "e13bcdb05f31": {
+      "lat": 24.194983,
+      "lng": 120.644775,
+      "dir": 235.9,
+      "note": "GSV+OSM verified real-axis bearing adjustment 270° -> 235.9° (CONFIRMED_BEARING_ADJUST:270->235.9;tai74_12.7K_SW)"
+    },
+    "fd91e26d9f12": {
+      "lat": 23.388468,
+      "lng": 120.37534,
+      "dir": 33.0,
+      "note": "GSV+OSM verified real-axis bearing adjustment 0° -> 33.0° (CONFIRMED_BEARING_ADJUST:0->33.0;tai1_N)"
+    },
+    "86fd6fb52c8f": {
+      "lat": 24.19432,
+      "lng": 120.64403,
+      "exclude": true,
+      "note": "GSV 2025-10 elevated-deck verified ghost duplicate of 20990c162ca9 (台74線 13.3K 往中清路); gov.tw:83881 drifted 692.7m SW to empty ~12.6K deck"
+    },
+    "1a714b56a962": {
+      "lat": 24.200447,
+      "lng": 120.70982,
+      "new_lat": 24.200449,
+      "new_lng": 120.709841,
+      "dir": 90.3,
+      "note": "GSV 2025-11 3-ray triangulated (RMS 0.15m, gsv-pole-hunter v1.6.1); 台74線 19.4K EB on-ramp merge gore nose pole, fixed EB 90.3° (往太平, L=80)"
+    },
+    "246035a89c52": {
+      "lat": 24.20075,
+      "lng": 120.70975,
+      "new_lat": 24.200677,
+      "new_lng": 120.709843,
+      "dir": 270.3,
+      "note": "GSV 2024-11 & 2025-12 4-ray triangulated (RMS 0.79m, gsv-pole-hunter v1.6.1); 台74線 19.4K WB Exit 18 gore nose pole, fixed WB 270.3° (往烏日/快官, L=80); excluded 124m E dup 07ece76e34b9"
+    },
+    "07ece76e34b9": {
+      "lat": 24.2006,
+      "lng": 120.71106,
+      "exclude": true,
+      "note": "GSV 2024-11 elevated-deck verified ghost duplicate of 246035a89c52 (台74線 19.4K 往快官/烏日); gov.tw:83881 drifted 123.7m E to empty overhead VD sign gantry"
+    },
+    "4dbb5ff13e5d": {
+      "lat": 24.149885,
+      "lng": 120.71485,
+      "new_lat": 24.149885,
+      "new_lng": 120.714799,
+      "dir": 19.5,
+      "note": "GSV 2025-12 3-ray triangulated (RMS 0.04m, gsv-pole-hunter v1.6.1, 20 calls); 台74線 25.9K NB gore nose pole, elevated real axis 19.5° (fixes coarse 0° & under-viaduct 13.1°, 80+警52 450m upstream)"
+    },
+    "b7ea986b8e08": {
+      "lat": 24.100637,
+      "lng": 120.69191,
+      "new_lat": 24.076239,
+      "new_lng": 120.684001,
+      "dir": 317.0,
+      "note": "GSV 2025-04 & 2025-11 4-ray triangulated (RMS 0.54m, gsv-pole-hunter v1.6.1, 24 calls) 2,829.2m SSW relocation! Real 台74線 35K (green 35 km post right beside pole at Exit 34 草湖 NB gore), fixed NW 317.0° (fixes coarse 0°, L=80); excluded 1.3km SSE dup ea179b9b68c0"
+    },
+    "ea179b9b68c0": {
+      "lat": 24.06599,
+      "lng": 120.69011,
+      "exclude": true,
+      "note": "GSV 2025-11/12 elevated-deck verified ghost duplicate of b7ea986b8e08 (台74線 35K 往太平); gov.tw:83881 drifted 1,297.5m SSE to empty ~36.3K deck"
+    },
+    "ceaa21d23f9b": {
+      "lat": 23.55806,
+      "lng": 120.505014,
+      "new_lat": 23.558153,
+      "new_lng": 120.505202,
+      "dir": 359.4,
+      "note": "GSV 2025-03 4-ray triangulated (RMS 0.17m, gsv-pole-hunter v1.6.1); 國道三號北向 284.07K E shoulder pole 5-6m N of ETC 284.0K gantry, fixed NB 359.4° (警52 verified at 284.85K, L=110)"
+    },
+    "4ad243c4b657": {
+      "lat": 23.788769,
+      "lng": 120.271,
+      "new_lat": 23.788727,
+      "new_lng": 120.270857,
+      "dir": 21.4,
+      "note": "GSV dual-angle L3 locked (3-ray RMS 1.71m): 麥寮台17線中央分隔島南向北單向桿 axis 21.4° (L=60); excluded 1.16km dup ce82a8ec9c92"
+    },
+    "5f1e154b4be4": {
+      "lat": 23.789198,
+      "lng": 120.27038,
+      "new_lat": 23.789155,
+      "new_lng": 120.270636,
+      "dir": 106.0,
+      "note": "GSV dual-angle L3 locked (4-pano RMS 1.55m): 麥寮工業路中央分隔島西向東單向桿 axis 106.0° (L=70); fixes trailing-space 西向東 null dir bug"
+    },
+    "ce82a8ec9c92": {
+      "lat": 23.796311,
+      "lng": 120.278653,
+      "exclude": true,
+      "note": "GSV verified ghost duplicate of 4ad243c4b657 (台17×工業路); gov.tw:178358 pasted 橋頭 台17×154 coords 1,158m NE (zero NB pole)"
+    },
+    "eee540cd1b19": {
+      "lat": 24.176645,
+      "lng": 120.57916,
+      "new_lat": 24.176675,
+      "new_lng": 120.579154,
+      "dir": 285.7,
+      "note": "GSV 2025-12 dual-angle L3 locked (4-ray RMS 0.57m, 3.4m from raw): 龍井向上路六段10.2K 中央分隔島固定東向西單向桿 axis 285.7° (fixes cardinal 270°, L=60)"
+    },
+    "29a0137a960b": {
+      "lat": 24.20065,
+      "lng": 120.57022,
+      "exclude": true,
+      "note": "GSV 2026-01 verified ghost duplicate of eee540cd1b19 (向上路六段10.2K); gov.tw:83881 drifted 2,816m NW into 沙鹿區 50km/h section zone (zero pole)"
+    },
+    "c05790b0b232": {
+      "lat": 24.277452,
+      "lng": 120.71295,
+      "new_lat": 24.277422,
+      "new_lng": 120.712953,
+      "dir": 78.2,
+      "note": "GSV 2025-10 dual-angle L3 locked (5-ray RMS 0.18m, 3.4m from raw): 豐原國豐路一段501號(拖吊場前)單行道西向東固定桿 axis 78.2° (fixes cardinal 90°, L=50)"
+    },
+    "111cbd6968af": {
+      "lat": 24.27778,
+      "lng": 120.72178,
+      "exclude": true,
+      "note": "GSV 2024-08/2025-12 verified ghost duplicate of c05790b0b232 (國豐路一段501號); gov.tw:83881 drifted 897m E to 三豐路口 (zero pole)"
+    },
+    "52356d39c7b8": {
+      "lat": 24.09387,
+      "lng": 120.6401,
+      "new_lat": 24.093886,
+      "new_lng": 120.639287,
+      "dir": null,
+      "note": "GSV 2025-12 dual-angle L3 locked (3-ray RMS 0.04m, 82.6m W of raw): 烏日環河路二段春源鋼鐵中央分隔島手動轉向桿; official 東西雙向 keep dir=null (L=60)"
+    },
+    "7e41d6fdd655": {
+      "lat": 24.09453,
+      "lng": 120.637,
+      "exclude": true,
+      "note": "GSV 2025-12 verified ghost duplicate of 52356d39c7b8 (烏日環河路二段春源鋼鐵); gov.tw:7320 drifted 243m WNW (zero pole)"
+    },
+    "3f848db490a8": {
+      "lat": 24.12745,
+      "lng": 120.62967,
+      "new_lat": 24.127427,
+      "new_lng": 120.629701,
+      "dir": 137.8,
+      "note": "GSV 2025-09/2022-07 dual-angle L3 locked (4-ray RMS 0.07m, 4.1m from raw): 南屯環中路四段643號(近永春東五路)中央分隔島固定北向南桿 axis 137.8° (fixes cardinal 180° by -42.2°, L=60)"
+    },
+    "7ec7020b898c": {
+      "lat": 24.13112,
+      "lng": 120.62593,
+      "exclude": true,
+      "note": "GSV 2025-09 verified ghost duplicate of 3f848db490a8 (環中路四段643號); gov.tw:83881 drifted 560m NW (zero pole)"
+    },
+    "3b40db9d8682": {
+      "lat": 24.13171,
+      "lng": 120.70705,
+      "new_lat": 24.131544,
+      "new_lng": 120.70707,
+      "dir": 22.7,
+      "note": "GSV 2025-11 dual-angle L3 locked (4-ray RMS 0.25m, 18.6m S of raw): 東區環中東路四段近東義街口(台74橋下)往北固定桿 axis 22.7° (L=50); distinct from 53d9359b0cf4"
+    },
+    "53d9359b0cf4": {
+      "lat": 24.14412,
+      "lng": 120.712036,
+      "new_lat": 24.1441,
+      "new_lng": 120.712076,
+      "dir": 25.2,
+      "note": "GSV 2025-12 dual-angle L3 locked (4.6m from raw): real NB pole at 太平區環中東路四段×十甲路口 axis 25.2° (L=50); 7320 text mislabeled 東義街口, NOT dup of 3b40db9d8682"
+    },
+    "4a250882ec9f": {
+      "lat": 24.215734,
+      "lng": 120.67085,
+      "new_lat": 24.216178,
+      "new_lng": 120.673857,
+      "dir": 239.1,
+      "note": "GSV 2024-12 dual-angle L3 locked (4-ray RMS 1.35m, 309m ENE of raw): 大雅雅潭橋中央分隔島固定東向西桿 axis 239.1° (fixes 270°, L=50)"
+    },
+    "9fd26685230f": {
+      "lat": 24.21614,
+      "lng": 120.6757,
+      "exclude": true,
+      "note": "GSV 2024-12 verified ghost duplicate of 4a250882ec9f (雅潭橋); gov.tw:83881 sits 187m E at upstream 50+警52 sign (zero pole)"
+    },
+    "1ea2f2f6fecd": {
+      "lat": 24.19009,
+      "lng": 120.60586,
+      "new_lat": 24.189411,
+      "new_lng": 120.605734,
+      "dir": 13.4,
+      "note": "GSV 2024-09/2025-12 dual-angle L3 locked (5-ray RMS 0.21m, 76.6m SSW of raw): 西屯東大路一段450號(榮總北院站旁)往西屯路三段固定桿 axis 13.4° (L=50)"
+    },
+    "98b9edf50340": {
+      "lat": 24.18653,
+      "lng": 120.60414,
+      "exclude": true,
+      "note": "GSV 2025-12 verified ghost duplicate of 1ea2f2f6fecd (東大路一段450號); gov.tw:7320 drifted 359m SSW (zero pole)"
+    },
+    "b13f2b7c255d": {
+      "lat": 24.10813,
+      "lng": 120.78156,
+      "new_lat": 24.108116,
+      "new_lng": 120.781613,
+      "dir": null,
+      "note": "GSV 2025-10 dual-angle L3 locked (4-ray RMS 0.45m, 5.6m from raw): 太平長龍路四段25巷口(市道136)轉向桿實拍面向NW ~326° vs 官方西往東, 保留雙向 dir=null (L=40)"
+    },
+    "116dfba2408c": {
+      "lat": 24.107172,
+      "lng": 120.78538,
+      "exclude": true,
+      "note": "GSV 2025-10 verified ghost duplicate of b13f2b7c255d (長龍路四段25巷口); gov.tw:7320 geocoded 396m ESE deep inside 1-lane alley (zero pole)"
+    },
+    "5ce2c6a957a7": {
+      "lat": 24.928421,
+      "lng": 121.213455,
+      "new_lat": 24.928425,
+      "new_lng": 121.213541,
+      "dir": 197.3,
+      "note": "GSV 2026-11 dual-angle L3 locked (3-ray RMS 0.04m, 8.7m from raw): 平鎮中豐路一段166號中央分隔島固定往龍潭(南向)桿 axis 197.3° (L=50)"
+    },
+    "87d2c3adb2da": {
+      "lat": 24.925009,
+      "lng": 121.212327,
+      "exclude": true,
+      "note": "GSV 2026-11 verified ghost duplicate of 5ce2c6a957a7 (中豐路一段166號); gov.tw:178168 copy-pasted 3d1d10408e1f (342巷口) coords 399m S"
+    },
+    "f4e19c980c0b": {
+      "lat": 24.544379,
+      "lng": 120.922968,
+      "new_lat": 24.544486,
+      "new_lng": 120.922982,
+      "dir": 214.9,
+      "note": "GSV 2026-05 dual-angle L3 locked (3-ray RMS 0.05m, 11.9m from raw): 獅潭國中旁台3線113.1K 北向南固定桿 axis 214.9° (fixes 180°, L=60)"
+    },
+    "1e7b77e4c08b": {
+      "lat": 24.5422,
+      "lng": 120.921745,
+      "exclude": true,
+      "note": "GSV 2026-05 verified ghost duplicate of f4e19c980c0b (台3線113.1K獅潭國中); gov.tw:7320 pasted 113.5K coords 284m SSW at 義民廟 (zero pole)"
+    },
+    "e1a0487b2197": {
+      "lat": 23.700327,
+      "lng": 120.548546,
+      "new_lat": 23.700402,
+      "new_lng": 120.548482,
+      "dir": null,
+      "note": "GSV 2024-07 dual-angle L3 locked (3-ray RMS 0.12m, 10.7m from raw): 斗六台3線252k+65m大學路中央分隔島手動轉向桿, 雲警公告南北雙向 keep dir=null (L=60)"
+    },
+    "56799fa3a462": {
+      "lat": 23.699762,
+      "lng": 120.54649,
+      "exclude": true,
+      "note": "GSV 2024-07 verified ghost duplicate of e1a0487b2197 (台3線252k+65m); gov.tw:178358 drifted 215m WSW near upstream warning sign (zero pole)"
+    },
+    "077ee3bf2b67": {
+      "lat": 24.29377,
+      "lng": 120.55207,
+      "exclude": true,
+      "note": "GSV verified duplicate of L3-locked cb609f110169 (清水臨港路×港埠路 single fixed pole EB 74.5°, L=70)"
+    },
+    "bda5b1cff6e7": {
+      "lat": 24.749827,
+      "lng": 121.080171,
+      "exclude": true,
+      "note": "GSV verified duplicate of L3-locked 000c81c4642e (台68線竹東匝道口×北興路三段 one-way ramp 134.6°; 173211 had 90° vs 7320 180°, 7.2m apart)"
+    },
+    "dc9016f87437": {
+      "lat": 23.55051,
+      "lng": 119.6143,
+      "new_lat": 23.550547,
+      "new_lng": 119.614329,
+      "dir": 303.7,
+      "note": "GSV 2026-05 dual-angle L3 locked (4-ray RMS 0.62m): 澎湖縣道204線興仁段4K 固定東南向西北桿 axis 303.7° (L=50)"
+    },
+    "14aa774f12bf": {
+      "lat": 23.55051,
+      "lng": 119.6143,
+      "exclude": true,
+      "note": "GSV 2026-05 verified 0m duplicate of dc9016f87437 (澎湖204線4K); gov.tw:156415 had corrupted tag 180 snapped to 180°-flipped 124°"
+    },
+    "2308626a9624": {
+      "lat": 22.998642,
+      "lng": 120.24956,
+      "new_lat": 22.998584,
+      "new_lng": 120.249401,
+      "dir": 89.9,
+      "note": "GSV 2025-07 dual-angle L3 locked (5-ray RMS 0.47m): 永康復興路×26巷中央分隔島固定東向桿 axis 89.9° (L=50)"
+    },
+    "0d899af6a38f": {
+      "lat": 22.998642,
+      "lng": 120.24956,
+      "exclude": true,
+      "note": "GSV 2025-07 verified 0m duplicate of 2308626a9624 (永康復興×26巷); gov.tw:7320 had 90°-off 南向 typo nulled to dir=None"
+    },
+    "63e44b102c42": {
+      "lat": 23.697744,
+      "lng": 120.542336,
+      "new_lat": 23.697837,
+      "new_lng": 120.542618,
+      "dir": 258.4,
+      "note": "GSV 2024-07 dual-angle L3 locked (3-ray RMS 0.90m, 30.6m ENE of raw): 斗六大學路×鎮南路中央分隔島固定東向西桿 axis 258.4° (L=60)"
+    },
+    "a72a7b63e059": {
+      "lat": 23.697744,
+      "lng": 120.542336,
+      "exclude": true,
+      "note": "GSV 2024-07 verified 0m duplicate of 63e44b102c42 (斗六大學×鎮南); gov.tw:7320 had 180°-inverted 西向東 (90°) label"
+    },
+    "bc3ededf04d2": {
+      "lat": 23.695944,
+      "lng": 120.53308,
+      "new_lat": 23.696114,
+      "new_lng": 120.53367,
+      "dir": 80.0,
+      "note": "GSV 2024-07 dual-angle L3 locked (4-ray RMS 1.00m, 63m ENE of raw): 斗六大學路×雲科大中央分隔島固定西向東(台3南向北)桿 axis 80.0° (L=60)"
+    },
+    "c04411b75dff": {
+      "lat": 23.695943,
+      "lng": 120.53308,
+      "exclude": true,
+      "note": "GSV 2024-07 verified 0.1m duplicate of bc3ededf04d2 (大學路×雲科大); gov.tw:178358 legal 南向北 rejected as 80° off compass 80° and nulled"
+    },
+    "805cd6936557": {
+      "lat": 25.074657,
+      "lng": 121.58999,
+      "new_lat": 25.074606,
+      "new_lng": 121.589989,
+      "dir": null,
+      "note": "GSV 2025-04 dual-angle L3 locked (4-ray RMS 0.18m): 台北成功路二段373號中央分隔島手動轉向雙頭怪 + 雙向永久50+警52, 設雙向 dir=null (L=50)"
+    },
+    "a0fe27a9d800": {
+      "lat": 25.074657,
+      "lng": 121.589992,
+      "exclude": true,
+      "note": "GSV 2025-04 verified 0.2m duplicate of 805cd6936557 (成功路二段373號 single swivel-turret pole with dual 警52; merged as dir=null)"
+    },
+    "1c8506b05e87": {
+      "lat": 24.619045,
+      "lng": 120.949905,
+      "new_lat": 24.618964,
+      "new_lng": 120.949716,
+      "dir": null,
+      "note": "GSV 2026-09 dual-angle L3 locked (3-ray RMS 0.38m): 三灣台3線101.5K大河老街口無分隔島路側雙頭怪, 苗警1150727公告雙向 keep dir=null (L=60)"
+    },
+    "3d21ca14bb04": {
+      "lat": 24.619045,
+      "lng": 120.949903,
+      "exclude": true,
+      "note": "GSV 2026-09 verified 0.2m duplicate of 1c8506b05e87 (台3線101.5K single no-median bidirectional pole; merged as dir=null)"
+    },
+    "678c7727b756": {
+      "lat": 24.83135,
+      "lng": 121.08766,
+      "new_lat": 24.831364,
+      "new_lng": 121.087688,
+      "dir": 255.3,
+      "note": "GSV 2026-09 dual-angle L3 locked (5-ray RMS 0.16m): 新埔楊新路一段322號固定拍車頭東往西單向桿 axis 255.3° (僅西向上游260m有50+警52, L=50)"
+    },
+    "a48988e87384": {
+      "lat": 24.831332,
+      "lng": 121.087676,
+      "exclude": true,
+      "note": "GSV 2026-09 verified 2.6m duplicate of 678c7727b756 (楊新路一段322號 single fixed 東往西 pole; gov.tw:173211 PDF omits dir column)"
+    },
+    "41b92de61ee1": {
+      "lat": 24.694756,
+      "lng": 120.978784,
+      "new_lat": 24.694739,
+      "new_lng": 120.978826,
+      "dir": null,
+      "note": "GSV 2026-05/06 dual-angle L3 locked (4-ray RMS 0.26m): 峨眉台3線91.2K無分隔島雙頭怪 + 西向上游220m門架60+警52, 保留雙向 dir=null (L=60)"
+    },
+    "bffd47e8e264": {
+      "lat": 24.69473,
+      "lng": 120.9788,
+      "exclude": true,
+      "note": "GSV 2026-05/06 verified 3.3m duplicate of 41b92de61ee1 (峨眉台3線91.2K); gov.tw:7320 stale single-dir 90° misses enforced westbound traffic"
+    },
+    "3374504b151c": {
+      "lat": 24.275217,
+      "lng": 120.72201,
+      "new_lat": 24.275189,
+      "new_lng": 120.721993,
+      "dir": 4.4,
+      "note": "GSV 2025-10 dual-angle L3 locked (6-ray RMS 1.03m): 豐原三豐路二段510號中央分隔島固定南往北桿 axis 4.4° (僅北上150m有50+警52, L=50)"
+    },
+    "b87645b4395d": {
+      "lat": 24.27519,
+      "lng": 120.72198,
+      "exclude": true,
+      "note": "GSV 2025-10 verified 4.3m duplicate of 3374504b151c (三豐路二段510號 single fixed 南往北 pole; gov.tw:83881 omitted dir)"
+    },
+    "a725360904be": {
+      "lat": 24.80531,
+      "lng": 121.14964,
+      "new_lat": 24.805344,
+      "new_lng": 121.149642,
+      "dir": 260.5,
+      "note": "GSV 2026-04/09 dual-angle L3 locked (3-ray RMS 0.73m): 關西竹118線22.7K(大同茅仔埔5鄰35號)紐澤西護欄分隔固定東向西桿 axis 260.5° (L=50)"
+    },
+    "f004cbc9748f": {
+      "lat": 24.805318,
+      "lng": 121.149698,
+      "exclude": true,
+      "note": "GSV 2026-04/09 verified 5.9m duplicate of a725360904be (大同茅仔埔5鄰35號); gov.tw:173211 had 180°-flipped dir=90°"
+    },
+    "0eb8bbe6fe9f": {
+      "lat": 24.853813,
+      "lng": 121.356186,
+      "new_lat": 24.853739,
+      "new_lng": 121.355673,
+      "dir": null,
+      "note": "GSV 2025-07 dual-angle L3 locked (4-ray RMS 0.38m, 52.4m WSW of raw): 大溪台7乙線8.3K無分隔島雙向固定桿+旁2m科技執法門架, keep dir=null (L=40)"
+    },
+    "31b8c9924223": {
+      "lat": 24.853831,
+      "lng": 121.355489,
+      "exclude": true,
+      "note": "GSV 2025-07 verified duplicate of 0eb8bbe6fe9f (台7乙線8.3K co-located 2m beside fixed pole, same L=40 雙向)"
+    },
+    "262a99897382": {
+      "lat": 24.990383,
+      "lng": 121.31265,
+      "new_lat": 24.990271,
+      "new_lng": 121.312505,
+      "dir": 69.4,
+      "note": "GSV 2026-07 dual-angle L3 locked (4-ray RMS 0.33m): 桃園復興路129號(MOS前)台1線固定往北(ENE)桿 axis 69.4° (L=50)"
+    },
+    "c5236af89d9d": {
+      "lat": 24.990523,
+      "lng": 121.313011,
+      "exclude": true,
+      "note": "GSV 2026-07 verified duplicate of 262a99897382 (復興路129號前 single fixed pole; gov.tw:178168 geocoded to 中正路口 58m ENE)"
+    },
+    "7a593c027eae": {
+      "lat": 25.02502,
+      "lng": 121.369056,
+      "exclude": true,
+      "note": "Verified duplicate of faff949863ad (龜山振興路1051之1號前, 2026-05-25 tender 115traffic025); gov.tw:178168 drifted 48.8m W onto canal bridge"
+    },
+    "996d50dd9360": {
+      "lat": 25.005877,
+      "lng": 121.29077,
+      "new_lat": 25.005888,
+      "new_lng": 121.290925,
+      "dir": 226.8,
+      "note": "GSV 2026-06 dual-angle L3 locked (4-ray RMS 0.38m): 桃園大興西路三段×正光路 NW快慢分隔島固定往南桃園交流道(SW)桿 axis 226.8° (L=50); distinct from 25935-5"
+    },
+    "25935-5": {
+      "lat": 25.005362,
+      "lng": 121.2906,
+      "new_lat": 25.005167,
+      "new_lng": 121.290469,
+      "dir": 46.5,
+      "note": "GSV 2026-01 dual-angle L3 locked (3-ray RMS 0.03m): 桃園大興西路三段×正光路 SE快慢分隔島固定往永安路(NE)桿 axis 46.5° (L=50); distinct from 996d50dd9360"
+    },
+    "e03d6e5fb2cd": {
+      "lat": 25.049377,
+      "lng": 121.29094,
+      "new_lat": 25.049325,
+      "new_lng": 121.291051,
+      "dir": 152.9,
+      "note": "GSV 2026-01/08 dual-angle L3 locked (RMS 0.54m): 蘆竹中正路369號中央分隔島固定往桃園交流道(SE)桿 axis 152.9° (僅SE上游有50+警52, L=50)"
+    },
+    "cccb18069e9f": {
+      "lat": 25.048837,
+      "lng": 121.291327,
+      "exclude": true,
+      "note": "GSV 2026-01/08 verified duplicate of e03d6e5fb2cd (中正路369號前 single fixed pole; gov.tw:178168 geocoded 61m SE to 南山路口, tech covered by ebef326d0979)"
+    },
+    "8371083353db": {
+      "lat": 25.02534,
+      "lng": 121.08704,
+      "new_lat": 25.025501,
+      "new_lng": 121.087376,
+      "dir": null,
+      "note": "GSV 2026-08 dual-angle L3 locked (3-ray RMS 0.25m): 觀音濱海路廣興段845號前中央分隔島手動轉向雙向桿 dir=null (L=70); distinct from 7ed513f40497"
+    },
+    "892991385f91": {
+      "lat": 23.623583,
+      "lng": 120.54913,
+      "new_lat": 23.623532,
+      "new_lng": 120.549015,
+      "dir": null,
+      "note": "GSV 2024-08 dual-angle L3 locked (3-ray RMS 0.04m): 古坑台3線261k+850m無分隔島路側雙向固定桿 A68 dir=null (L=50); distinct from 555e0c5c8ea9"
+    },
+    "555e0c5c8ea9": {
+      "lat": 23.624138,
+      "lng": 120.549875,
+      "new_lat": 23.624107,
+      "new_lng": 120.549892,
+      "dir": null,
+      "note": "GSV 2024-08 dual-angle L3 locked: 古坑台3線光興路×永興路 2024-10-01 雙向路口科技執法 C15 dir=null (L=50); distinct from 892991385f91 110m SW"
+    },
+    "268bfbc3b98c": {
+      "lat": 24.955585,
+      "lng": 121.235538,
+      "new_lat": 24.955488,
+      "new_lng": 121.23553,
+      "dir": null,
+      "note": "GSV 2026-05/11 dual-angle L3 locked (3-ray RMS 0.23m): 中壢中山東×中北路 2025-01-01 雙向路口科技執法 SW角主桿 dir=null (L=50)"
+    },
+    "f93757e904b8": {
+      "lat": 24.955116,
+      "lng": 121.234436,
+      "exclude": true,
+      "note": "GSV 2026-05/11 verified duplicate of 268bfbc3b98c (中北路二段468號×中山東路); gov.tw:7320 geocoded 123m SW onto 大全聯 parcel frontage (zero pole)"
+    },
+    "ebfa44dfa3c6": {
+      "lat": 24.376858,
+      "lng": 120.689186,
+      "new_lat": 24.376901,
+      "new_lng": 120.689168,
+      "dir": 314.9,
+      "note": "GSV 2026-04 dual-angle L3 locked (4-ray RMS 0.04m): 苗栗縣道140線8.6K 固定東向西桿 axis 314.9° (resolves 44.9° flip boundary from 270°, L=60)"
+    },
+    "7a289fa8bf64": {
+      "lat": 23.655493,
+      "lng": 120.24059,
+      "new_lat": 23.655605,
+      "new_lng": 120.240598,
+      "dir": 225.7,
+      "note": "GSV 2025-07 dual-angle L3 locked (4-ray RMS 1.53m): 雲林東勢雲113線2.45K 固定東往西桿 axis 225.7° (僅東向西上游有60+警52, 雲警1150817東向西, L=60)"
+    },
+    "429daa9c13a3": {
+      "lat": 24.639002,
+      "lng": 120.980835,
+      "new_lat": 24.63892,
+      "new_lng": 120.980931,
+      "dir": null,
+      "note": "GSV 2026-09 dual-angle L3 locked (3-ray RMS 0.15m): 苗栗縣道124乙線2.9K 無分隔島轉向桿 + 雙向上游均立永久警52(SE 210m & NW 185m), 改雙向 dir=null (L=60)"
+    },
+    "272d51c50302": {
+      "lat": 24.594868,
+      "lng": 120.78955,
+      "new_lat": 24.594742,
+      "new_lng": 120.789586,
+      "dir": 130.6,
+      "note": "GSV 2026-08/10 dual-angle L3 locked (4-ray RMS 0.82m): 苗栗台6線3.7K 固定西向東桿 axis 130.6° (fixes 90° by +40.6°, 60+警52 verified, L=60)"
+    },
+    "77a4620b5432": {
+      "lat": 22.9808,
+      "lng": 120.229164,
+      "new_lat": 22.980815,
+      "new_lng": 120.229159,
+      "dir": 39.0,
+      "note": "GSV 2024-12/2025-01 dual-angle L3 locked (RMS 0.20m): 臺南中華東路×東門路 中央分隔島固定北向桿 axis 39.0° (fixes 0° by +39°, L=60)"
+    },
+    "2de0d7085680": {
+      "lat": 24.76567,
+      "lng": 121.08224,
+      "new_lat": 24.765656,
+      "new_lng": 121.082171,
+      "dir": 300.2,
+      "note": "GSV 2026-08 dual-angle L3 locked (5-ray RMS 0.29m): 新竹竹120線11.5K竹林交流道北上匝道口 中央分隔島固定東往西桿 axis 300.2° (fixes 270° & ramp snap, L=60)"
+    },
+    "4971a620b057": {
+      "lat": 24.818996,
+      "lng": 120.9245,
+      "new_lat": 24.819067,
+      "new_lng": 120.924696,
+      "dir": 229.8,
+      "note": "GSV 2026-05 dual-angle L3 locked (4-ray RMS 0.35m, 21.3m NE): 新竹西濱路×海埔路 中央分隔島固定南下桿 axis 229.8° (fixes 180° by +49.8°, L=60)"
+    },
+    "49008f0ad0c1": {
+      "lat": 24.085323,
+      "lng": 120.65899,
+      "new_lat": 24.085113,
+      "new_lng": 120.659297,
+      "dir": 309.9,
+      "note": "GSV 2023-03/2025-11 dual-angle L3 locked (3-ray RMS 0.38m, 39m SE): 霧峰環河路一段638號 中央分隔島拍車頭東往西桿 axis 309.9° (僅SE有60+警52, fixes 270°, L=60)"
+    },
+    "b9668b47183b": {
+      "lat": 23.918741,
+      "lng": 120.58451,
+      "dir": 140.0,
+      "note": "STUCK_OLD_IMAGERY (2025-03-01 Changhua 19-site tech batch vs 2024-04 GSV); official 彰警#44 南向 aligned to local straight intersection axis 140.0° (L2, L=60)"
+    },
+    "7cc0dab8496f": {
+      "lat": 24.136038,
+      "lng": 120.50987,
+      "new_lat": 24.135962,
+      "new_lng": 120.509689,
+      "dir": 53.5,
+      "note": "GSV 2026-11 dual-angle L3 locked (3-ray RMS 0.45m, 20.3m SW): 和美彰新路5段×嘉卿路 中央分隔島固定東向桿 axis 53.5° (fixes 90° by -36.5°, L=60)"
+    },
+    "c93e67d25a55": {
+      "lat": 22.561941,
+      "lng": 120.33221,
+      "new_lat": 22.561607,
+      "new_lng": 120.332466,
+      "dir": 322.9,
+      "note": "GSV 2026-06/10 dual-angle L3 locked (4-ray RMS 0.64m, 45.6m SE): 高雄東亞南路×平和7路 隔音牆凹槽固定南向北桿 axis 322.9° (fixes 0°, L=60)"
+    },
+    "a6228a4b0e6a": {
+      "lat": 24.60738,
+      "lng": 120.7674,
+      "new_lat": 24.607354,
+      "new_lng": 120.767325,
+      "dir": 124.0,
+      "note": "GSV 2026-07 dual-angle L3 locked (4-ray RMS 0.09m): 苗栗台6線0.992K(1K牌西北8m)固定西向東桿 axis 124.0° (僅西向東有60+警52, fixes 90°, L=60)"
+    },
+    "8658594a874e": {
+      "lat": 22.878002,
+      "lng": 120.57057,
+      "new_lat": 22.878016,
+      "new_lng": 120.570545,
+      "dir": 308.4,
+      "note": "GSV 2025-04 dual-angle L3 locked (5-ray RMS 0.16m): 美濃台28線中華路×獅山街固定東向西桿 axis 308.4° (僅東向西270m有60+警52, fixes 270°, L=60)"
+    },
+    "46c0379b9154": {
+      "lat": 24.198784,
+      "lng": 120.51382,
+      "new_lat": 24.198934,
+      "new_lng": 120.514187,
+      "dir": 201.6,
+      "note": "GSV 2026-01 dual-angle L3 locked (3-ray RMS 0.53m, 40.8m ENE off 台61 viaduct onto surface 西濱路二段): 龍井西濱×臨港東橋下固定南下桿 axis 201.6° (L=60)"
+    },
+    "e18638382602": {
+      "lat": 24.621752,
+      "lng": 120.95179,
+      "new_lat": 24.621687,
+      "new_lng": 120.951935,
+      "dir": 36.9,
+      "note": "GSV 2026-09 dual-angle L3 locked (5-ray RMS 0.57m): 三灣台3線101.2K固定南向北桿 axis 36.9° (苗警1150727單向南向北+僅SW有60+警52, fixes 0°, L=60)"
+    },
+    "e2e485282ef4": {
+      "lat": 24.19317,
+      "lng": 120.64267,
+      "new_lat": 24.193178,
+      "new_lng": 120.642638,
+      "dir": 44.2,
+      "note": "GSV 2025-10 cross-track dual-angle L3 locked (3-ray RMS 0.44m): 西屯環中路二段766號(台74橋下分隔島)固定南向北桿 axis 44.2° (fixes 0° 44.2° boundary, L=60)"
+    },
+    "253205d75ac6": {
+      "lat": 24.842299,
+      "lng": 120.93412,
+      "new_lat": 24.842196,
+      "new_lng": 120.933901,
+      "dir": 46.8,
+      "note": "GSV 2026-03/04 dual-angle L3 locked (4-ray RMS 0.07m, 24.9m SW): 新竹西濱×東大四 中央分隔島固定北上桿 axis 46.8° (fixes 0° by +46.8°, L=60)"
+    },
+    "3f76d3344aa7": {
+      "lat": 24.842539,
+      "lng": 120.9342,
+      "new_lat": 24.842668,
+      "new_lng": 120.934288,
+      "dir": 218.4,
+      "note": "GSV 2024-05 historical pole / 2026-04 empty pad+cone (3-ray RMS 0.48m, 16.9m NE): 新竹西濱×東大四 南下基座(HCCP 2026-12仍列有效待重裝) axis 218.4° (L=60)"
+    },
+    "a40d4eadf11b": {
+      "lat": 23.717178,
+      "lng": 120.44133,
+      "new_lat": 23.717186,
+      "new_lng": 120.441251,
+      "dir": 309.1,
+      "note": "GSV 2024-02 dual-angle L3 locked (4-ray RMS 0.18m): 虎尾158縣道×林森路一段 中央分隔島固定東向西桿 axis 309.1° (僅SE有60+警52, fixes 270°, L=60)"
+    },
+    "2cee0adfcc85": {
+      "lat": 24.690813,
+      "lng": 120.9131,
+      "new_lat": 24.690743,
+      "new_lng": 120.913164,
+      "dir": 214.1,
+      "note": "GSV 2026-09 dual-angle L3 locked (5-ray RMS 0.85m): 頭份中華路×自強路 中央分隔島固定北向南桿 axis 214.1° (fixes 180°, L=60)"
+    },
+    "6d1b09c8f027": {
+      "lat": 24.690542,
+      "lng": 120.91287,
+      "dir": 33.2,
+      "note": "GSV 2026-05/09 verified overhead 2022-09 tech-enforcement gantry + 3 前方路口科技執法 signs (no 2nd fixed pole); aligned NB dir 0°->33.2° (L=60)"
+    },
+    "a2376f1576c6": {
+      "lat": 22.55905,
+      "lng": 120.33443,
+      "new_lat": 22.559043,
+      "new_lng": 120.334431,
+      "dir": 142.4,
+      "note": "GSV 2022-05/2026-10 dual-angle L3 locked (5-ray RMS 0.62m): 高雄東亞南路×平和2路 懸臂雙機門架北向南 axis 142.4° (fixes 180° by -37.6°, L=60)"
+    },
+    "4745070e2af9": {
+      "lat": 22.9106,
+      "lng": 120.46642,
+      "new_lat": 22.91063,
+      "new_lng": 120.466449,
+      "dir": 143.7,
+      "note": "GSV 2025-03/04 dual-angle L3 locked (3-ray RMS 0.08m): 高雄內門旗文路(台3線401.88K)中央分隔島固定北向南桿 axis 143.7° (僅NW有60+警52, fixes 180°, L=60)"
+    },
+    "833c503e1558": {
+      "lat": 23.717049,
+      "lng": 120.42356,
+      "new_lat": 23.716988,
+      "new_lng": 120.423627,
+      "dir": 77.7,
+      "note": "GSV 2024-02 dual-angle L3 locked (5-ray RMS 0.56m): 虎尾文科路×廉使路 中央分隔島固定西向東桿 axis 77.7° (僅西向上游200m有60+警52, L=60)"
+    },
+    "b645ba33f164": {
+      "lat": 24.16781,
+      "lng": 120.64096,
+      "new_lat": 24.168032,
+      "new_lng": 120.640613,
+      "dir": 129.8,
+      "note": "GSV 2024-10/2025-04 dual-angle L3 locked (6-ray RMS 0.71m, 43m NW): 西屯臺灣大道三段×河南路三段 中央分隔島固定往市區桿 axis 129.8° (fixes 90° by +39.8°, L=60)"
+    },
+    "129830d877e9": {
+      "lat": 22.595959,
+      "lng": 120.316284,
+      "new_lat": 22.595999,
+      "new_lng": 120.316357,
+      "dir": 323.6,
+      "note": "GSV 2026-07/10 dual-angle L3 locked (3-ray RMS 0.18m): 高雄中山三路×凱旋四路 快慢分隔島固定南向北桿 axis 323.6° (fixes 0° & Stage1 150° skew, L=60)"
+    },
+    "12df9335ea1f": {
+      "new_lat": 24.691673,
+      "new_lng": 121.031621,
+      "dir": 213.7,
+      "note": "GSV L3 Phase2 B3: 台3線84.4K"
+    },
+    "c059928fff7d": {
+      "new_lat": 24.068636,
+      "new_lng": 120.517962,
+      "dir": 3.7,
+      "note": "GSV L3 Phase2 B3: 線東橋 activated 2025-03-01"
+    },
+    "5a40ba627904": {
+      "new_lat": 23.766773,
+      "new_lng": 120.506372,
+      "dir": 210.3,
+      "note": "GSV L3 Phase2 B3: 莿桐156縣道"
+    },
+    "cf45c0422e36": {
+      "new_lat": 24.784479,
+      "new_lng": 120.920265,
+      "dir": null,
+      "note": "GSV L3 Phase2 B3: lens NE vs official 北向南; keep 雙向"
+    },
+    "e0908169d3cd": {
+      "new_lat": 24.26462,
+      "new_lng": 120.725755,
+      "dir": 259.1,
+      "note": "GSV L3 Phase2 B3: 豐原大道六段516"
+    },
+    "6861c29c61d5": {
+      "new_lat": 24.7879,
+      "new_lng": 121.030225,
+      "dir": 301.1,
+      "note": "GSV L3 Phase2 B3: 竹東公道路616"
+    },
+    "88af6fac307e": {
+      "new_lat": 24.086219,
+      "new_lng": 120.676942,
+      "dir": 245.0,
+      "note": "Phase2 B3b: 環河路一段188 GSV L3 single-face SW"
+    },
+    "5bceb882a3cd": {
+      "new_lat": 24.158435,
+      "new_lng": 120.640034,
+      "dir": 120.3,
+      "note": "GSV 2024-11/12 & 2025-10 dual-angle L3 locked (RMS 1.5m): 西屯市政路123號 中央分隔島南側懸臂固定單向西向東 axis 120.3° (fixes 90°, L=60; 110-115年警局皆單向、西行側無警52)"
+    },
+    "7c1584e4bf97": {
+      "new_lat": 25.00612,
+      "new_lng": 121.63134,
+      "dir": 205.9,
+      "note": "GSV 2025-10/11 dual-angle L3 locked (RMS 0.43m): 深坑文山路1段×北深路1段229巷 中央分隔島固定單向往臺北 axis 205.9° (fixes 180°, L=60)"
+    },
+    "9c0189921ee1": {
+      "new_lat": 24.151886,
+      "new_lng": 120.604403,
+      "dir": 120.1,
+      "note": "GSV 2024-10/2025-10 dual-angle L3 locked (RMS 1.29m): 南屯向上路五段 快慢分隔島固定單向西向東 axis 120.1° (fixes 90°, L=60)"
+    },
+    "b5f2d9ec56ac": {
+      "new_lat": 24.244945,
+      "new_lng": 120.730966,
+      "dir": 29.6,
+      "note": "GSV 2025-12 dual-angle L3 locked (<1m): 豐原大道四段51號 中央分隔島單向南往北 axis 29.6° (fixes 0°, L=60)"
+    },
+    "a230356ffc9a": {
+      "new_lat": 25.041319,
+      "new_lng": 121.244496,
+      "dir": 45.0,
+      "note": "GSV 2026-02/07 dual-angle L3 locked (RMS 1.32m, 32.9m SW): 桃園南青路×大華北街口 快慢分隔島固定單向往南崁(東北) axis 45.0° (L=60)"
+    },
+    "58c2ff66c214": {
+      "new_lat": 22.715569,
+      "new_lng": 120.390002,
+      "dir": 208.5,
+      "note": "GSV 2026-01 dual-angle L3 locked (RMS 0.83m): 高雄義大二路×公館1巷3號 西側分隔島固定單向北向南拍車尾 axis 208.5° (fixes 180°, L=60)"
+    },
+    "bb775109eff5": {
+      "new_lat": 24.205248,
+      "new_lng": 120.63213,
+      "dir": 288.1,
+      "note": "GSV 2024-09/2025-12 dual-angle + OSM oneway L3 locked (RMS 0.43m): 大雅中科路1088號 北側快慢分隔島固定單向東往西(往永和路)拍車尾 axis 288.1° (fixes 270°, L=60)"
+    },
+    "aca09c3469de": {
+      "new_lat": 24.216989,
+      "new_lng": 120.623321,
+      "dir": null,
+      "note": "GSV 2025-12 dual-angle L3 locked (<0.5m): 大雅科雅路段和大公司旁 中央分隔島圓柱可轉桿且南北雙向皆有60+警52; 依鐵則設dir=null (L=60)"
+    },
+    "d5aca65afedb": {
+      "new_lat": 23.940925,
+      "new_lng": 121.579846,
+      "dir": null,
+      "note": "GSV 2025-10 dual-angle L3 locked (RMS 0.31m, 26.1m WNW): 吉安知卡宣大道×永華二街 無分隔島路邊雙向雷達且雙向皆有60+警52; 依鐵則設dir=null (L=60)"
+    }
   }
- }
 }
