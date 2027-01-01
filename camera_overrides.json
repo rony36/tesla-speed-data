@@ -729,6 +729,12 @@
       "new_lng": 120.475466,
       "dir": 191.3,
       "note": "User-accepted OSM community speed_camera node 13521130994 (74.1m fix out of 僑真國小 campus onto 台1線/延平路二段 center median, axis 191.3° SB matching Yunlin Police 北向南 L=50); GSV frozen at 2022-11 pre-install & 2026-03 CAoS active median roadwork"
+    },
+    "d737d645f0c5": {
+      "lat": 24.89299,
+      "lng": 121.184975,
+      "dir": null,
+      "note": "User-accepted bidirectional safety fix: 2026-10 GSV confirmed 40+警52 sign at 龍園三路×梅獅路二段 Y-junction (24.89485,121.18438) facing N to warn SB traffic entering 龍園三路 curve (190m upstream of SIPA twin gantry / gov coord), while gov.tw:7320 listed dir=0.0 (NB); widen to dir=null so SB curve drivers get L=40 alert"
     }
   }
 }
