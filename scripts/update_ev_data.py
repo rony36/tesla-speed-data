@@ -127,7 +127,7 @@ def get_tdx_token(client_id, client_secret):
         return json.loads(resp.read().decode("utf-8"))["access_token"]
 
 
-def fetch_json_with_retry(url, headers, retries=4, base_wait=4.0):
+def fetch_json_with_retry(url, headers, retries=6, wait_schedule=(20, 30, 45, 60, 60)):
     for attempt in range(retries):
         try:
             req = urllib.request.Request(url, headers=headers)
@@ -138,8 +138,16 @@ def fetch_json_with_retry(url, headers, retries=4, base_wait=4.0):
                 return json.loads(raw.decode("utf-8-sig"))
         except urllib.error.HTTPError as e:
             if e.code == 429 and attempt < retries - 1:
-                wait = base_wait * (attempt + 1)
-                print(f"  429 rate-limited, sleeping {wait:.0f}s before retry...", flush=True)
+                retry_after = e.headers.get("Retry-After") if e.headers else None
+                wait = None
+                if retry_after:
+                    try:
+                        wait = max(float(retry_after) + 2.0, 10.0)
+                    except ValueError:
+                        wait = None
+                if wait is None:
+                    wait = float(wait_schedule[min(attempt, len(wait_schedule) - 1)])
+                print(f"  429 rate-limited (attempt {attempt + 1}/{retries}), sleeping {wait:.0f}s before retry...", flush=True)
                 time.sleep(wait)
             else:
                 print(f"  HTTP {e.code} on {url}", flush=True)
@@ -147,8 +155,29 @@ def fetch_json_with_retry(url, headers, retries=4, base_wait=4.0):
         except Exception as e:
             print(f"  Error on {url}: {e}", flush=True)
             if attempt < retries - 1:
-                time.sleep(base_wait)
+                wait = float(wait_schedule[min(attempt, len(wait_schedule) - 1)])
+                time.sleep(wait)
     return None
+
+
+def pace_tdx_request(recent_timestamps, max_per_window=5, window_sec=63.0, min_gap_sec=2.0):
+    now = time.monotonic()
+    if recent_timestamps:
+        since_last = now - recent_timestamps[-1]
+        if since_last < min_gap_sec:
+            time.sleep(min_gap_sec - since_last)
+            now = time.monotonic()
+    while recent_timestamps and (now - recent_timestamps[0]) >= window_sec:
+        recent_timestamps.pop(0)
+    if len(recent_timestamps) >= max_per_window:
+        sleep_for = window_sec - (now - recent_timestamps[0])
+        if sleep_for > 0:
+            print(f"  Pacing TDX rate limit ({max_per_window} req/{window_sec:.0f}s): sleeping {sleep_for:.1f}s...", flush=True)
+            time.sleep(sleep_for)
+            now = time.monotonic()
+            while recent_timestamps and (now - recent_timestamps[0]) >= window_sec:
+                recent_timestamps.pop(0)
+    recent_timestamps.append(time.monotonic())
 
 
 def load_tcmsv_entrances():
@@ -180,6 +209,9 @@ def load_tcmsv_entrances():
     return result
 
 
+MAJOR_CITIES = {"Taipei", "NewTaipei", "Taoyuan", "Taichung", "Tainan", "Kaohsiung"}
+
+
 def main():
     client_id = os.environ.get("TDX_CLIENT_ID", "").strip()
     client_secret = os.environ.get("TDX_CLIENT_SECRET", "").strip()
@@ -191,20 +223,47 @@ def main():
     headers = {"Authorization": f"Bearer {token}", "Accept": "application/json"}
 
     sources = []
+    failed_sources = []
+    recent_tdx_ts = []
+
     for city in CITIES:
         url = f"https://tdx.transportdata.tw/api/basic/v1/EV/Station/City/{city}?%24format=JSON"
+        pace_tdx_request(recent_tdx_ts)
         obj = fetch_json_with_retry(url, headers)
-        stations = (obj or {}).get("Stations") or []
+        if obj is None:
+            failed_sources.append(f"City/{city}")
+            stations = []
+        else:
+            stations = obj.get("Stations") or []
         print(f"City/{city:16s}: {len(stations)}", flush=True)
         sources.append((city, stations))
-        time.sleep(1.5)
 
     for key, url in EXTRA_ENDPOINTS:
+        pace_tdx_request(recent_tdx_ts)
         obj = fetch_json_with_retry(url, headers)
-        stations = (obj or {}).get("Stations") or []
+        if obj is None:
+            failed_sources.append(key)
+            stations = []
+        else:
+            stations = obj.get("Stations") or []
         print(f"{key:21s}: {len(stations)}", flush=True)
         sources.append((key, stations))
-        time.sleep(1.5)
+
+    if failed_sources:
+        print(
+            f"ERROR: Failed to fetch {len(failed_sources)} TDX source(s): {', '.join(failed_sources)}. "
+            "Aborting to avoid silently dropping cities/regions.",
+            file=sys.stderr,
+        )
+        sys.exit(1)
+
+    empty_major = [k for k, st in sources if k in MAJOR_CITIES and len(st) == 0]
+    if empty_major:
+        print(
+            f"ERROR: Major city returned 0 stations ({', '.join(empty_major)}), aborting to protect existing dataset.",
+            file=sys.stderr,
+        )
+        sys.exit(1)
 
     raw_total = sum(len(st) for _, st in sources)
     if raw_total < 2000:
