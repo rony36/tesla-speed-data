@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T11:04:55Z",
+  "updated_at": "2027-01-01T01:30:31Z",
   "source_repo": "gde-pass/tw-speed-trap",
   "source_license": "MIT",
   "total": 3214,
@@ -11,7 +11,7 @@
   "dir_backfilled_npa": 146,
   "dir_backfilled_osm_sc_tag": 4,
   "dir_backfilled_osm_oneway": 82,
-  "sha256": "2635ed4052d3b51e802e231d2e58b755701406988d2f1f9d9cb492cceb20522b",
+  "sha256": "86477497d4e398a582c94b670178a815cf76f1cc6cce2617889d84d8d8a58990",
   "data_url": "https://raw.githubusercontent.com/rony36/tesla-speed-data/main/tw_speed_cameras.json",
-  "overrides_applied": 11
+  "overrides_applied": 12
 }
