@@ -1119,6 +1119,102 @@
       "new_lng": 120.712076,
       "dir": 25.2,
       "note": "GSV 2025-12 dual-angle L3 locked (4.6m from raw): real NB pole at 太平區環中東路四段×十甲路口 axis 25.2° (L=50); 7320 text mislabeled 東義街口, NOT dup of 3b40db9d8682"
+    },
+    "4a250882ec9f": {
+      "lat": 24.215734,
+      "lng": 120.67085,
+      "new_lat": 24.216178,
+      "new_lng": 120.673857,
+      "dir": 239.1,
+      "note": "GSV 2024-12 dual-angle L3 locked (4-ray RMS 1.35m, 309m ENE of raw): 大雅雅潭橋中央分隔島固定東向西桿 axis 239.1° (fixes 270°, L=50)"
+    },
+    "9fd26685230f": {
+      "lat": 24.21614,
+      "lng": 120.6757,
+      "exclude": true,
+      "note": "GSV 2024-12 verified ghost duplicate of 4a250882ec9f (雅潭橋); gov.tw:83881 sits 187m E at upstream 50+警52 sign (zero pole)"
+    },
+    "1ea2f2f6fecd": {
+      "lat": 24.19009,
+      "lng": 120.60586,
+      "new_lat": 24.189411,
+      "new_lng": 120.605734,
+      "dir": 13.4,
+      "note": "GSV 2024-09/2025-12 dual-angle L3 locked (5-ray RMS 0.21m, 76.6m SSW of raw): 西屯東大路一段450號(榮總北院站旁)往西屯路三段固定桿 axis 13.4° (L=50)"
+    },
+    "98b9edf50340": {
+      "lat": 24.18653,
+      "lng": 120.60414,
+      "exclude": true,
+      "note": "GSV 2025-12 verified ghost duplicate of 1ea2f2f6fecd (東大路一段450號); gov.tw:7320 drifted 359m SSW (zero pole)"
+    },
+    "b13f2b7c255d": {
+      "lat": 24.10813,
+      "lng": 120.78156,
+      "new_lat": 24.108116,
+      "new_lng": 120.781613,
+      "dir": null,
+      "note": "GSV 2025-10 dual-angle L3 locked (4-ray RMS 0.45m, 5.6m from raw): 太平長龍路四段25巷口(市道136)轉向桿實拍面向NW ~326° vs 官方西往東, 保留雙向 dir=null (L=40)"
+    },
+    "116dfba2408c": {
+      "lat": 24.107172,
+      "lng": 120.78538,
+      "exclude": true,
+      "note": "GSV 2025-10 verified ghost duplicate of b13f2b7c255d (長龍路四段25巷口); gov.tw:7320 geocoded 396m ESE deep inside 1-lane alley (zero pole)"
+    },
+    "5ce2c6a957a7": {
+      "lat": 24.928421,
+      "lng": 121.213455,
+      "new_lat": 24.928425,
+      "new_lng": 121.213541,
+      "dir": 197.3,
+      "note": "GSV 2026-11 dual-angle L3 locked (3-ray RMS 0.04m, 8.7m from raw): 平鎮中豐路一段166號中央分隔島固定往龍潭(南向)桿 axis 197.3° (L=50)"
+    },
+    "87d2c3adb2da": {
+      "lat": 24.925009,
+      "lng": 121.212327,
+      "exclude": true,
+      "note": "GSV 2026-11 verified ghost duplicate of 5ce2c6a957a7 (中豐路一段166號); gov.tw:178168 copy-pasted 3d1d10408e1f (342巷口) coords 399m S"
+    },
+    "f4e19c980c0b": {
+      "lat": 24.544379,
+      "lng": 120.922968,
+      "new_lat": 24.544486,
+      "new_lng": 120.922982,
+      "dir": 214.9,
+      "note": "GSV 2026-05 dual-angle L3 locked (3-ray RMS 0.05m, 11.9m from raw): 獅潭國中旁台3線113.1K 北向南固定桿 axis 214.9° (fixes 180°, L=60)"
+    },
+    "1e7b77e4c08b": {
+      "lat": 24.5422,
+      "lng": 120.921745,
+      "exclude": true,
+      "note": "GSV 2026-05 verified ghost duplicate of f4e19c980c0b (台3線113.1K獅潭國中); gov.tw:7320 pasted 113.5K coords 284m SSW at 義民廟 (zero pole)"
+    },
+    "e1a0487b2197": {
+      "lat": 23.700327,
+      "lng": 120.548546,
+      "new_lat": 23.700402,
+      "new_lng": 120.548482,
+      "dir": null,
+      "note": "GSV 2024-07 dual-angle L3 locked (3-ray RMS 0.12m, 10.7m from raw): 斗六台3線252k+65m大學路中央分隔島手動轉向桿, 雲警公告南北雙向 keep dir=null (L=60)"
+    },
+    "56799fa3a462": {
+      "lat": 23.699762,
+      "lng": 120.54649,
+      "exclude": true,
+      "note": "GSV 2024-07 verified ghost duplicate of e1a0487b2197 (台3線252k+65m); gov.tw:178358 drifted 215m WSW near upstream warning sign (zero pole)"
+    },
+    "077ee3bf2b67": {
+      "lat": 24.29377,
+      "lng": 120.55207,
+      "exclude": true,
+      "note": "GSV verified duplicate of L3-locked cb609f110169 (清水臨港路×港埠路 single fixed pole EB 74.5°, L=70)"
+    },
+    "bda5b1cff6e7": {
+      "lat": 24.749827,
+      "lng": 121.080171,
+      "exclude": true,
+      "note": "GSV verified duplicate of L3-locked 000c81c4642e (台68線竹東匝道口×北興路三段 one-way ramp 134.6°; 173211 had 90° vs 7320 180°, 7.2m apart)"
     }
   }
 }
