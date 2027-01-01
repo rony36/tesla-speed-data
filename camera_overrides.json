@@ -577,6 +577,30 @@
       "lng": 120.94983,
       "dir": 307.8,
       "note": "GSV verified one-way gantry; align coarse 0° -> OSM axis 307.8° (jingguan_blvd_70_gantry)"
+    },
+    "c557a16584f9": {
+      "lat": 25.114391,
+      "lng": 121.68534,
+      "new_lat": 25.08044,
+      "new_lng": 121.69844,
+      "dir": 251.2,
+      "note": "GSV 2024-01 dual-angle verified 4.0km drift; median pole E of 明德二路(台5)×福三街, rear-shooting 251.2° WSW (北向南)"
+    },
+    "a556e8f8e154": {
+      "lat": 25.08034,
+      "lng": 121.69804,
+      "new_lat": 25.08025,
+      "new_lng": 121.6979,
+      "dir": 71.1,
+      "note": "GSV 2024-01 dual-angle verified median pole W of 明德二路(台5)×福三街, rear-shooting 71.1° ENE (南向北, fixes 71° offset)"
+    },
+    "5e356db2f0e9": {
+      "lat": 24.30896,
+      "lng": 120.52357,
+      "new_lat": 24.28869,
+      "new_lng": 120.53976,
+      "dir": 32.7,
+      "note": "GSV 2026-01 dual-angle verified 2.78km sea-drift; median 3-lens pole ~100m SW of 臨港路五段×北堤路×漁港路, rear-shooting 32.7° NNE (南往北, L=70)"
     }
   }
 }
