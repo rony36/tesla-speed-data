@@ -491,6 +491,46 @@
       "lat": 24.063442,
       "lng": 120.59272,
       "note": "彰化市台74甲線3.4K 主線限速70"
+    },
+    "b23bbddbf512": {
+      "lat": 24.22963,
+      "lng": 120.64325,
+      "new_lat": 24.228365,
+      "new_lng": 120.630979,
+      "dir": 25.2,
+      "note": "GSV 2025-12 verified 1.25km drift (2024-09 absent); median pole+white box SSW of 科雅×平和 facing 25.2° NNE"
+    },
+    "e42115f68d80": {
+      "lat": 24.16392,
+      "lng": 120.68831,
+      "new_lat": 24.163264,
+      "new_lng": 120.685069,
+      "dir": 179.1,
+      "note": "GSV 2025-12 verified 337m drift (2024-11 construction absent); 50+警52+「前方路口設有科技執法」+gantry facing 179.1° S"
+    },
+    "b064ab97838c": {
+      "lat": 24.13952,
+      "lng": 120.64006,
+      "new_lat": 24.145026,
+      "new_lng": 120.633089,
+      "dir": 125.9,
+      "note": "GSV 2025-09/12 verified 936m drift (2024-12 absent); median pole+white box & overhead dual-lens gantry both facing 125.9° SE"
+    },
+    "9bbafe69093d": {
+      "lat": 24.14563,
+      "lng": 120.68389,
+      "new_lat": 24.144897,
+      "new_lng": 120.681923,
+      "dir": 222.2,
+      "note": "GSV 2025-12 verified 216m drift; median pole+white box on SW-bound 三民路三段1號 facing 222.2° SW"
+    },
+    "1788be074583": {
+      "lat": 24.15549,
+      "lng": 120.66273,
+      "new_lat": 24.161968,
+      "new_lng": 120.663901,
+      "dir": null,
+      "note": "GSV 2025-10 verified 730m drift (2024-12 absent); junction red-light/multi-func cameras (median striped pole + mast-arm pair), keep bidirectional"
     }
   }
 }
