@@ -63,7 +63,10 @@
       "is_highway": true,
       "lat": 22.583641,
       "lng": 120.30965,
-      "note": "高雄新生高架道路0.82K 國一末端高架主線限速60"
+      "note": "GSV 2024-08 elevated-deck dual-angle L3 locked (5-ray RMS 0.39m, 35.8m NW from surface): 高雄新生高架道路0.82K 南向北固定桿 axis 321.8° (fixes 0°, L=60)",
+      "new_lat": 22.583833,
+      "new_lng": 120.309371,
+      "dir": 321.8
     },
     "1a6cbae163a7": {
       "dir": null,
@@ -278,7 +281,10 @@
       "is_highway": true,
       "lat": 25.02822,
       "lng": 121.46512,
-      "note": "新北台64線快速公路20.24K(往東) 主線限速60"
+      "note": "GSV 2025-05 elevated-deck dual-angle L3 locked (4-ray RMS 0.16m): 台64線20.24K往東(Exit 20板橋槽化島)固定桿 axis 150.3° (fixes 180°, 大漢橋彎道 L=60)",
+      "new_lat": 25.028268,
+      "new_lng": 121.465075,
+      "dir": 150.3
     },
     "9b6c407ba4ed": {
       "is_highway": true,
@@ -1461,6 +1467,84 @@
       "lng": 121.234436,
       "exclude": true,
       "note": "GSV 2026-05/11 verified duplicate of 268bfbc3b98c (中北路二段468號×中山東路); gov.tw:7320 geocoded 123m SW onto 大全聯 parcel frontage (zero pole)"
+    },
+    "ebfa44dfa3c6": {
+      "lat": 24.376858,
+      "lng": 120.689186,
+      "new_lat": 24.376901,
+      "new_lng": 120.689168,
+      "dir": 314.9,
+      "note": "GSV 2026-04 dual-angle L3 locked (4-ray RMS 0.04m): 苗栗縣道140線8.6K 固定東向西桿 axis 314.9° (resolves 44.9° flip boundary from 270°, L=60)"
+    },
+    "7a289fa8bf64": {
+      "lat": 23.655493,
+      "lng": 120.24059,
+      "new_lat": 23.655605,
+      "new_lng": 120.240598,
+      "dir": 225.7,
+      "note": "GSV 2025-07 dual-angle L3 locked (4-ray RMS 1.53m): 雲林東勢雲113線2.45K 固定東往西桿 axis 225.7° (僅東向西上游有60+警52, 雲警1150817東向西, L=60)"
+    },
+    "429daa9c13a3": {
+      "lat": 24.639002,
+      "lng": 120.980835,
+      "new_lat": 24.63892,
+      "new_lng": 120.980931,
+      "dir": null,
+      "note": "GSV 2026-09 dual-angle L3 locked (3-ray RMS 0.15m): 苗栗縣道124乙線2.9K 無分隔島轉向桿 + 雙向上游均立永久警52(SE 210m & NW 185m), 改雙向 dir=null (L=60)"
+    },
+    "272d51c50302": {
+      "lat": 24.594868,
+      "lng": 120.78955,
+      "new_lat": 24.594742,
+      "new_lng": 120.789586,
+      "dir": 130.6,
+      "note": "GSV 2026-08/10 dual-angle L3 locked (4-ray RMS 0.82m): 苗栗台6線3.7K 固定西向東桿 axis 130.6° (fixes 90° by +40.6°, 60+警52 verified, L=60)"
+    },
+    "77a4620b5432": {
+      "lat": 22.9808,
+      "lng": 120.229164,
+      "new_lat": 22.980815,
+      "new_lng": 120.229159,
+      "dir": 39.0,
+      "note": "GSV 2024-12/2025-01 dual-angle L3 locked (RMS 0.20m): 臺南中華東路×東門路 中央分隔島固定北向桿 axis 39.0° (fixes 0° by +39°, L=60)"
+    },
+    "2de0d7085680": {
+      "lat": 24.76567,
+      "lng": 121.08224,
+      "new_lat": 24.765656,
+      "new_lng": 121.082171,
+      "dir": 300.2,
+      "note": "GSV 2026-08 dual-angle L3 locked (5-ray RMS 0.29m): 新竹竹120線11.5K竹林交流道北上匝道口 中央分隔島固定東往西桿 axis 300.2° (fixes 270° & ramp snap, L=60)"
+    },
+    "4971a620b057": {
+      "lat": 24.818996,
+      "lng": 120.9245,
+      "new_lat": 24.819067,
+      "new_lng": 120.924696,
+      "dir": 229.8,
+      "note": "GSV 2026-05 dual-angle L3 locked (4-ray RMS 0.35m, 21.3m NE): 新竹西濱路×海埔路 中央分隔島固定南下桿 axis 229.8° (fixes 180° by +49.8°, L=60)"
+    },
+    "49008f0ad0c1": {
+      "lat": 24.085323,
+      "lng": 120.65899,
+      "new_lat": 24.085113,
+      "new_lng": 120.659297,
+      "dir": 309.9,
+      "note": "GSV 2023-03/2025-11 dual-angle L3 locked (3-ray RMS 0.38m, 39m SE): 霧峰環河路一段638號 中央分隔島拍車頭東往西桿 axis 309.9° (僅SE有60+警52, fixes 270°, L=60)"
+    },
+    "b9668b47183b": {
+      "lat": 23.918741,
+      "lng": 120.58451,
+      "dir": 140.0,
+      "note": "STUCK_OLD_IMAGERY (2025-03-01 Changhua 19-site tech batch vs 2024-04 GSV); official 彰警#44 南向 aligned to local straight intersection axis 140.0° (L2, L=60)"
+    },
+    "7cc0dab8496f": {
+      "lat": 24.136038,
+      "lng": 120.50987,
+      "new_lat": 24.135962,
+      "new_lng": 120.509689,
+      "dir": 53.5,
+      "note": "GSV 2026-11 dual-angle L3 locked (3-ray RMS 0.45m, 20.3m SW): 和美彰新路5段×嘉卿路 中央分隔島固定東向桿 axis 53.5° (fixes 90° by -36.5°, L=60)"
     }
   }
 }
