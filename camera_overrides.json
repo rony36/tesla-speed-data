@@ -101,7 +101,8 @@
       "is_highway": true,
       "lat": 23.122286,
       "lng": 120.45354,
-      "note": "臺南臺84線40.8K 快速公路主線限速70"
+      "note": "臺南臺84線40.8K 快速公路主線限速70; GSV+OSM verified real-axis bearing 270° -> 308.9°",
+      "dir": 308.9
     },
     "27e3298dc7a4": {
       "is_highway": false,
@@ -186,7 +187,8 @@
       "is_highway": true,
       "lat": 24.036856,
       "lng": 120.68279,
-      "note": "臺中霧峰區中投公路(台63)11.5K北上 高架主線限速70"
+      "note": "臺中霧峰區中投公路(台63)11.5K北上 高架主線限速70; GSV+OSM verified real-axis bearing 0° -> 325.1°",
+      "dir": 325.1
     },
     "6254e1868ae7": {
       "is_highway": true,
@@ -735,6 +737,231 @@
       "lng": 121.184975,
       "dir": null,
       "note": "User-accepted bidirectional safety fix: 2026-10 GSV confirmed 40+警52 sign at 龍園三路×梅獅路二段 Y-junction (24.89485,121.18438) facing N to warn SB traffic entering 龍園三路 curve (190m upstream of SIPA twin gantry / gov coord), while gov.tw:7320 listed dir=0.0 (NB); widen to dir=null so SB curve drivers get L=40 alert"
+    },
+    "a8464725360e": {
+      "lat": 25.099508,
+      "lng": 121.45219,
+      "new_lat": 25.099508,
+      "new_lng": 121.452209,
+      "dir": 34.2,
+      "note": "GSV 2025-04 4-ray triangulated (RMS 0.12m, gsv-pole-hunter v1.6.1, 16 calls); 台64線 9.5K 西向 ramp bullnose pole physically runs SW->NE 34.2° (fixes coarse 45°, 80+9.4K verified)"
+    },
+    "4d953ee4e47f": {
+      "lat": 23.67495,
+      "lng": 120.449963,
+      "new_lat": 23.675062,
+      "new_lng": 120.449967,
+      "dir": 138.0,
+      "note": "GSV 2022-11 & 2025-07 5-ray triangulated (RMS 0.98m, gsv-pole-hunter v1.6.1, 19 calls); 台78線 29.4K EB pole on SW median edge (separate from WB 580035a542bc 3.4m away), fixed SE 138.0° (L=100)"
+    },
+    "580035a542bc": {
+      "lat": 23.674978,
+      "lng": 120.450134,
+      "new_lat": 23.675089,
+      "new_lng": 120.449984,
+      "dir": 318.0,
+      "note": "GSV 2022-11 & 2025-07 4-ray triangulated (RMS 0.91m); 台78線 29.4K WB pole on NE median edge, tightened 19.6m NW, fixed NW 318.0° (L=100)"
+    },
+    "10a6d9e1c3dc": {
+      "lat": 23.673025,
+      "lng": 120.45189,
+      "exclude": true,
+      "note": "GSV 2022-11 verified ghost duplicate of 4d953ee4e47f (台78線 29.4K 西向東); sits 299.4m SE on empty viaduct bridge with zero physical pole"
+    },
+    "829541ef3e94": {
+      "lat": 23.68504,
+      "lng": 120.300733,
+      "new_lat": 23.684953,
+      "new_lng": 120.300853,
+      "dir": 289.3,
+      "note": "GSV 2025-07 4-ray triangulated (RMS 0.52m, gsv-pole-hunter v1.6.1, 16 calls); 台78線 13K WB pole on N median edge (separate from EB 8a33803e4af2 8.4m away), fixed WNW 289.3° (100+警52 verified)"
+    },
+    "8a33803e4af2": {
+      "lat": 23.684896,
+      "lng": 120.30063,
+      "new_lat": 23.684942,
+      "new_lng": 120.300772,
+      "dir": 109.3,
+      "note": "GSV 2025-07 3-ray triangulated (RMS 0.24m); 台78線 13K EB pole on S median edge, tightened 16.7m NE + aligned coarse 90° -> 109.3° (L=100)"
+    },
+    "5185e0bc043f": {
+      "lat": 23.685007,
+      "lng": 120.3066,
+      "exclude": true,
+      "note": "GSV 2025-07 verified ghost duplicate of 829541ef3e94 (台78線 13K 東向西); sits 586m E at the 100+警52 upstream warning sign with zero physical pole"
+    },
+    "e8e6353e5245": {
+      "lat": 24.637379,
+      "lng": 120.78327,
+      "new_lat": 24.637478,
+      "new_lng": 120.78331,
+      "dir": 44.4,
+      "note": "GSV 2026-07/08 4-ray triangulated (RMS 0.91m, gsv-pole-hunter v1.6.1, 19 calls); 台61線×苗11 NB fast/slow divider pole, fixed NE 44.4° (+44.4° fix from coarse 0°, 80+警52 290m SW)"
+    },
+    "239d8768dfa1": {
+      "lat": 23.702805,
+      "lng": 120.55346,
+      "new_lat": 23.7029,
+      "new_lng": 120.553497,
+      "dir": 48.1,
+      "limit": 60,
+      "note": "GSV 2024-07 4-ray triangulated (RMS 0.76m, gsv-pole-hunter v1.6.1, 18 calls); 台3線(大學路一段)×成功路 central median pole, fixed NE 48.1° (+48.1° fix from coarse 0°), posted sign above 警52 129m SW is 60 (fixes stale L=70)"
+    },
+    "6dea607cf665": {
+      "lat": 24.108591,
+      "lng": 120.60754,
+      "new_lat": 24.108376,
+      "new_lng": 120.60737,
+      "dir": 290.3,
+      "note": "GSV 2024-10 & 2025-09 4-ray triangulated (RMS 0.75m, gsv-pole-hunter v1.6.1, 20 calls); 台1乙線(中山路三段)×學田路 E median pole, legal 北向南 runs WNW 290.3° (+110.3° critical fix from 180°, L=70)"
+    },
+    "5bab4622727e": {
+      "lat": 24.10859,
+      "lng": 120.60711,
+      "new_lat": 24.108376,
+      "new_lng": 120.60737,
+      "dir": 290.3,
+      "note": "GSV 2024-10 & 2025-09 verified co-located red_light+speed pole with 6dea607cf665 at 烏日中山路三段×學田路; fixes 180°-reversed upstream dir 90° -> 290.3° WNW"
+    },
+    "cb609f110169": {
+      "lat": 24.294132,
+      "lng": 120.55248,
+      "new_lat": 24.29349,
+      "new_lng": 120.551816,
+      "dir": 74.5,
+      "note": "GSV 2026-02 & 2026-07 triangulated (RMS 1.33m, gsv-pole-hunter v1.6.1) 98m SW bridge-drift fix; SW corner 4-cam pole at 臨港路六段×港埠路五段, fixed EB 74.5° (70+警52 150m WSW)"
+    },
+    "0204cae5a9fc": {
+      "lat": 24.13864,
+      "lng": 120.44376,
+      "dir": 212.1,
+      "note": "GSV+OSM verified real-axis bearing adjustment 180° -> 212.1° (CONFIRMED_POLE_SEEN_BEARING_ADJUST:180->212.1;tai61_170.11K_S)"
+    },
+    "0a68960e052f": {
+      "lat": 24.7936,
+      "lng": 121.03848,
+      "dir": 115.1,
+      "note": "GSV+OSM verified real-axis bearing adjustment 90° -> 115.1° (CONFIRMED_BEARING_ADJUST:90->115.1;tai68_12.3K_E)"
+    },
+    "0c265fd98166": {
+      "lat": 24.24623,
+      "lng": 120.60923,
+      "dir": 296.1,
+      "note": "GSV+OSM verified real-axis bearing adjustment 270° -> 296.1° (CONFIRMED_BEARING_ADJUST:270->296.1;shalu_zhongqing6_W)"
+    },
+    "167f0ed42fa6": {
+      "lat": 25.10187,
+      "lng": 121.75308,
+      "dir": 244.0,
+      "note": "GSV+OSM verified real-axis bearing adjustment 270° -> 244.0° (CONFIRMED_BEARING_ADJUST:270->244.0;tai62_11.28K_W)"
+    },
+    "1d9439df1c9b": {
+      "lat": 23.910095,
+      "lng": 120.54227,
+      "dir": 207.8,
+      "note": "GSV+OSM verified real-axis bearing adjustment 180° -> 207.8° (CONFIRMED_BEARING_ADJUST:180->207.8;yongjing_tai1_S)"
+    },
+    "1ed9a61b470b": {
+      "lat": 23.858393,
+      "lng": 120.50349,
+      "dir": 35.5,
+      "note": "GSV+OSM verified real-axis bearing adjustment 0° -> 35.5° (CONFIRMED_BEARING_ADJUST:0->35.5;xizhou_tai1_N)"
+    },
+    "20990c162ca9": {
+      "lat": 24.197182,
+      "lng": 120.650085,
+      "dir": 65.1,
+      "note": "GSV+OSM verified real-axis bearing adjustment 90° -> 65.1° (CONFIRMED_BEARING_ADJUST:90->65.1;tai74_13.3K_NE)"
+    },
+    "22b5196689f7": {
+      "lat": 23.896322,
+      "lng": 120.53388,
+      "dir": 208.5,
+      "note": "GSV+OSM verified real-axis bearing adjustment 180° -> 208.5° (CONFIRMED_BEARING_ADJUST:180->208.5;tianwei_tai1_S)"
+    },
+    "28698503fb84": {
+      "lat": 24.267813,
+      "lng": 120.566574,
+      "dir": 29.1,
+      "note": "GSV+OSM verified real-axis bearing adjustment 0° -> 29.1° (CONFIRMED_BEARING_ADJUST:0->29.1;qingshui_zhonghua_N)"
+    },
+    "3de32ac489c6": {
+      "lat": 25.102283,
+      "lng": 121.754326,
+      "dir": 64.0,
+      "note": "GSV+OSM verified real-axis bearing adjustment 90° -> 64.0° (CONFIRMED_POLE_SEEN_BEARING_ADJUST:90->64.0;tai62_11.47K_E)"
+    },
+    "5ff9c8072c82": {
+      "lat": 23.89537,
+      "lng": 120.533394,
+      "dir": 27.5,
+      "note": "GSV+OSM verified real-axis bearing adjustment 0° -> 27.5° (CONFIRMED_BEARING_ADJUST:0->27.5;tianwei_tai1_N)"
+    },
+    "6f9d8598bcd4": {
+      "lat": 24.79509,
+      "lng": 121.0357,
+      "dir": 295.7,
+      "note": "GSV+OSM verified real-axis bearing adjustment 270° -> 295.7° (CONFIRMED_POLE_SEEN_BEARING_ADJUST:270->295.7;tai68_12K_W)"
+    },
+    "77250dd515ed": {
+      "lat": 24.991371,
+      "lng": 121.193,
+      "dir": 41.9,
+      "note": "GSV+OSM verified real-axis bearing adjustment 0° -> 41.9° (CONFIRMED_BEARING_ADJUST:0->41.9;tai31_N)"
+    },
+    "80c807114c7b": {
+      "lat": 24.365833,
+      "lng": 120.64162,
+      "dir": 214.6,
+      "note": "GSV+OSM verified real-axis bearing adjustment 180° -> 214.6° (CONFIRMED_BEARING_ADJUST:180->214.6;tai1_jingguo_S)"
+    },
+    "90d5df5d8f6b": {
+      "lat": 25.044872,
+      "lng": 121.07834,
+      "dir": 223.3,
+      "note": "GSV+OSM verified real-axis bearing adjustment 180° -> 223.3° (CONFIRMED_BEARING_ADJUST:180->223.3;tai61_39.6K_S)"
+    },
+    "b172963f395e": {
+      "lat": 23.142836,
+      "lng": 120.19251,
+      "dir": 325.0,
+      "note": "GSV+OSM verified real-axis bearing adjustment 0° -> 325.0° (CONFIRMED_BEARING_ADJUST:0->325.0;tai19_houying_N)"
+    },
+    "bbb6ad9a3749": {
+      "lat": 23.082523,
+      "lng": 120.231125,
+      "dir": 115.2,
+      "note": "GSV+OSM verified real-axis bearing adjustment 90° -> 115.2° (CONFIRMED_BEARING_ADJUST:90->115.2;fwy8_4.2K_E)"
+    },
+    "d0c651f1c80d": {
+      "lat": 24.291664,
+      "lng": 120.58764,
+      "dir": 207.0,
+      "note": "GSV+OSM verified real-axis bearing adjustment 180° -> 207.0° (CONFIRMED_BEARING_ADJUST:180->207.0;qingshui_zhongshan_S)"
+    },
+    "d7900f9848f8": {
+      "lat": 25.059874,
+      "lng": 121.586334,
+      "dir": 240.5,
+      "note": "GSV+OSM verified real-axis bearing adjustment 270° -> 240.5° (CONFIRMED_POLE_SEEN_BEARING_ADJUST:270->240.5;huandong_elevated_SW)"
+    },
+    "db52f4c52719": {
+      "lat": 24.232218,
+      "lng": 120.63916,
+      "dir": 137.1,
+      "note": "GSV+OSM verified real-axis bearing adjustment 180° -> 137.1° (CONFIRMED_BEARING_ADJUST:180->137.1;zhongqing4_SE)"
+    },
+    "e13bcdb05f31": {
+      "lat": 24.194983,
+      "lng": 120.644775,
+      "dir": 235.9,
+      "note": "GSV+OSM verified real-axis bearing adjustment 270° -> 235.9° (CONFIRMED_BEARING_ADJUST:270->235.9;tai74_12.7K_SW)"
+    },
+    "fd91e26d9f12": {
+      "lat": 23.388468,
+      "lng": 120.37534,
+      "dir": 33.0,
+      "note": "GSV+OSM verified real-axis bearing adjustment 0° -> 33.0° (CONFIRMED_BEARING_ADJUST:0->33.0;tai1_N)"
     }
   }
 }
