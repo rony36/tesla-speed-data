@@ -1707,6 +1707,18 @@
    "new_lng": 121.030225,
    "dir": 301.1,
    "note": "GSV L3 Phase2 B3: 竹東公道路616"
+  },
+  "88af6fac307e": {
+   "new_lat": 24.086219,
+   "new_lng": 120.676942,
+   "dir": 245.0,
+   "note": "Phase2 B3b: 環河路一段188 GSV L3 single-face SW"
+  },
+  "5bceb882a3cd": {
+   "new_lat": 24.158456,
+   "new_lng": 120.640042,
+   "dir": 90.0,
+   "note": "Phase2 B3b: 市政路123 pole pos ~L2; dir unproven (median, possible 雙頭怪), kept gov dir"
   }
  }
 }
