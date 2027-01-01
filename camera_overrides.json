@@ -633,6 +633,14 @@
       "new_lng": 121.783268,
       "dir": 89.4,
       "note": "GSV 2024-05 dual-angle verified 335m truncated-lat drift (25.130000); striped pole+double-lens white box on S curb of 深澳坑路, rear-shooting 89.4° E (西向東, L=50)"
+    },
+    "aae6550017cc": {
+      "lat": 24.087242,
+      "lng": 120.65812,
+      "new_lat": 24.08696,
+      "new_lng": 120.657015,
+      "dir": 313.2,
+      "note": "GSV 2025-11 & 2025-12 dual-angle verified (gsv-pole-hunter v1.0, 16 calls) 116.5m drift; central median nose pole opposite 方茂工業(環河路一段702號), rear-shooting 313.2° NW (東向西, +43.2° fix), 60+警52 verified 195m SE"
     }
   }
 }

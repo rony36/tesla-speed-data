@@ -1,0 +1,515 @@
+#!/usr/bin/env python3
+"""Interactive, parallel-safe Google Street View pole-hunting CLI for subagents (v1.1).
+
+Subcommands:
+  - `osm-lookup` : Fast C++-filtered offline lookup in local Geofabrik Taiwan PBF for
+                   MOI house-number nodes (`addr:housenumber`), existing OSM
+                   `highway=speed_camera` nodes, and main-road/lane junctions.
+  - `probe`      : FREE Metadata API corridor scan (flags Google official `[G]` vs
+                   contributor `[CAoS]` panos with GPS-drift risk, newest dates, and
+                   main-lane vs slow-lane lateral offsets).
+  - `sweep`      : Fetches 2x2 contact sheet across offsets (handles negative offsets
+                   like `--offsets -90,-30,30,90` seamlessly).
+  - `chase`      : Given a warning sign (`警 52`) location & facing heading, chases
+                   downstream +60/+120/+180/+240m in the enforced direction.
+  - `zoom`       : Dual-angle `fov=30..35` front + back close-up around a candidate pole
+                   to enforce the Anti-Flip 3-Step Geometry Gate.
+  - `cleanup`    : Deletes temporary JPEGs for a camera ID (or `--all`) for ToS hygiene.
+
+Concurrency & ToS safety:
+  - Uses `fcntl.flock` on `review/local_cache/.gsv_usage.lock` so parallel subagents
+    never corrupt `gsv_usage_YYYY-MM.json` or exceed the 9,000/mo hard cap.
+  - Writes sheets ONLY under gitignored `review/local_cache/gsv_hunt/<cid>/`.
+  - Never prints or logs API keys.
+"""
+
+from __future__ import annotations
+
+import argparse
+import fcntl
+import io
+import json
+import math
+import shutil
+import subprocess
+import sys
+import time
+import urllib.parse
+import urllib.request
+from datetime import datetime, timezone
+from pathlib import Path
+
+from PIL import Image, ImageDraw
+
+ROOT = Path(__file__).resolve().parent.parent
+CACHE_DIR = ROOT / "review/local_cache"
+ENV_FILE = CACHE_DIR / "gmaps.env"
+HUNT_DIR = CACHE_DIR / "gsv_hunt"
+LOCK_FILE = CACHE_DIR / ".gsv_usage.lock"
+PBF_FILE = CACHE_DIR / "taiwan-latest.osm.pbf"
+MONTHLY_HARD_CAP = 9000
+
+
+def load_api_key() -> str:
+    if not ENV_FILE.exists():
+        raise RuntimeError(f"Missing {ENV_FILE}")
+    for line in ENV_FILE.read_text(encoding="utf-8").splitlines():
+        if "=" in line:
+            k, v = line.split("=", 1)
+            if k.strip() in {"GOOGLE_MAPS_API_KEY", "GOOGLE_MAP_API_KEY"} and v.strip():
+                return v.strip()
+    raise RuntimeError(f"No GOOGLE_MAPS_API_KEY found in {ENV_FILE}")
+
+
+def usage_file() -> Path:
+    ym = datetime.now(timezone.utc).strftime("%Y-%m")
+    return CACHE_DIR / f"gsv_usage_{ym}.json"
+
+
+def bump_usage(meta_delta: int = 0, static_delta: int = 0) -> dict:
+    CACHE_DIR.mkdir(parents=True, exist_ok=True)
+    with open(LOCK_FILE, "a+", encoding="utf-8") as lf:
+        fcntl.flock(lf.fileno(), fcntl.LOCK_EX)
+        p = usage_file()
+        if p.exists():
+            u = json.loads(p.read_text(encoding="utf-8"))
+        else:
+            u = {"metadata_calls": 0, "static_calls": 0}
+        if u["static_calls"] + static_delta > MONTHLY_HARD_CAP:
+            raise RuntimeError(
+                f"Monthly hard cap ({MONTHLY_HARD_CAP}) reached ({u['static_calls']})."
+            )
+        u["metadata_calls"] += meta_delta
+        u["static_calls"] += static_delta
+        p.write_text(json.dumps(u, indent=2), encoding="utf-8")
+        fcntl.flock(lf.fileno(), fcntl.LOCK_UN)
+        return u
+
+
+def offset_latlng(lat: float, lng: float, bearing_deg: float, dist_m: float) -> tuple[float, float]:
+    rad = math.radians(bearing_deg)
+    dlat = (dist_m * math.cos(rad)) / 110540.0
+    dlng = (dist_m * math.sin(rad)) / (111320.0 * math.cos(math.radians(lat)))
+    return lat + dlat, lng + dlng
+
+
+def haversine_m(lat1: float, lng1: float, lat2: float, lng2: float) -> float:
+    r = 6371000.0
+    p1, p2 = math.radians(lat1), math.radians(lat2)
+    dp, dl = math.radians(lat2 - lat1), math.radians(lng2 - lng1)
+    a = math.sin(dp / 2) ** 2 + math.cos(p1) * math.cos(p2) * math.sin(dl / 2) ** 2
+    return 2.0 * r * math.asin(min(1.0, math.sqrt(a)))
+
+
+def pano_source_tag(pano_id: str) -> str:
+    return "CAoS" if pano_id.startswith("CAoS") or len(pano_id) > 26 else "G"
+
+
+def fetch_metadata(key: str, lat: float, lng: float, radius: int) -> dict:
+    params = urllib.parse.urlencode(
+        {
+            "location": f"{lat:.6f},{lng:.6f}",
+            "radius": str(radius),
+            "source": "outdoor",
+            "key": key,
+        }
+    )
+    url = f"https://maps.googleapis.com/maps/api/streetview/metadata?{params}"
+    meta = {}
+    for attempt in range(2):
+        bump_usage(meta_delta=1)
+        with urllib.request.urlopen(url, timeout=15) as resp:
+            meta = json.loads(resp.read().decode("utf-8"))
+        if meta.get("status") != "REQUEST_DENIED" or attempt == 1:
+            return meta
+        time.sleep(0.5)
+    return meta
+
+
+def fetch_static(key: str, pano_id: str, heading: float, fov: int, pitch: int) -> Image.Image:
+    bump_usage(static_delta=1)
+    params = urllib.parse.urlencode(
+        {
+            "size": "640x640",
+            "pano": pano_id,
+            "heading": f"{heading:.1f}",
+            "fov": str(fov),
+            "pitch": str(pitch),
+            "return_error_code": "true",
+            "key": key,
+        }
+    )
+    url = f"https://maps.googleapis.com/maps/api/streetview?{params}"
+    time.sleep(0.12)
+    with urllib.request.urlopen(url, timeout=20) as resp:
+        raw = resp.read()
+    return Image.open(io.BytesIO(raw)).convert("RGB")
+
+
+def render_tile(
+    key: str,
+    tag: str,
+    lat: float,
+    lng: float,
+    hdg: float,
+    fov: int,
+    pitch: int,
+    radius: int = 25,
+    pano_override: dict | None = None,
+) -> tuple[Image.Image, dict]:
+    meta = pano_override or fetch_metadata(key, lat, lng, radius)
+    if meta.get("status") != "OK":
+        im = Image.new("RGB", (640, 640), (40, 40, 40))
+        ImageDraw.Draw(im).text((20, 300), f"{tag}: {meta.get('status')}", fill=(255, 120, 120))
+        return im, {"tag": tag, "status": meta.get("status")}
+    pid = meta["pano_id"]
+    src_tag = pano_source_tag(pid)
+    plat = meta["location"]["lat"]
+    plng = meta["location"]["lng"]
+    dt = meta.get("date", "?")
+    im = fetch_static(key, pid, hdg, fov, pitch)
+    d = ImageDraw.Draw(im)
+    d.rectangle([(0, 0), (640, 26)], fill=(0, 0, 0))
+    banner_color = (255, 180, 100) if src_tag == "CAoS" else (255, 255, 100)
+    d.text(
+        (8, 6),
+        f"{tag} | [{src_tag}] hdg={hdg:.0f} fov={fov} | {dt} | {plat:.6f},{plng:.6f}",
+        fill=banner_color,
+    )
+    return im, {
+        "tag": tag,
+        "status": "OK",
+        "src": src_tag,
+        "date": dt,
+        "pano_id": pid,
+        "lat": round(plat, 6),
+        "lng": round(plng, 6),
+        "hdg": round(hdg, 1),
+        "fov": fov,
+    }
+
+
+def save_grid(tiles: list[Image.Image], out_path: Path) -> None:
+    out_path.parent.mkdir(parents=True, exist_ok=True)
+    if len(tiles) <= 2:
+        grid = Image.new("RGB", (640 * len(tiles), 640))
+        for i, im in enumerate(tiles):
+            grid.paste(im, (640 * i, 0))
+    else:
+        rows = math.ceil(len(tiles) / 2)
+        grid = Image.new("RGB", (1280, 640 * rows), (25, 25, 25))
+        for i, im in enumerate(tiles):
+            grid.paste(im, ((i % 2) * 640, (i // 2) * 640))
+    grid.save(out_path, quality=91)
+
+
+def cmd_osm_lookup(args: argparse.Namespace) -> None:
+    """Fast C++-filtered lookup for MOI house numbers & OSM speed_camera nodes."""
+    code = f"""
+import json, math, osmium
+pbf = {str(PBF_FILE)!r}
+clat, clng = {args.lat}, {args.lng}
+rad_m = {args.radius_m}
+street = {args.street!r}
+houseno = {args.houseno!r}
+
+def dist_m(lat1, lng1, lat2, lng2):
+    R = 6371000.0
+    p1, p2 = math.radians(lat1), math.radians(lat2)
+    dp, dl = math.radians(lat2-lat1), math.radians(lng2-lng1)
+    a = math.sin(dp/2)**2 + math.cos(p1)*math.cos(p2)*math.sin(dl/2)**2
+    return 2*R*math.asin(min(1.0, math.sqrt(a)))
+
+dlat = (rad_m / 110540.0) * 1.2
+dlng = (rad_m / (111320.0 * math.cos(math.radians(clat)))) * 1.2
+
+cams = []
+addrs = []
+# 1. Fast C++ TagFilter for highway=speed_camera
+for obj in osmium.FileProcessor(pbf).with_filter(osmium.filter.EntityFilter(osmium.osm.NODE)).with_filter(osmium.filter.TagFilter(("highway", "speed_camera"))):
+    if not obj.location.valid():
+        continue
+    la, lo = obj.location.lat, obj.location.lon
+    if abs(la - clat) <= dlat and abs(lo - clng) <= dlng:
+        d = dist_m(clat, clng, la, lo)
+        if d <= rad_m:
+            cams.append({{"node_id": obj.id, "lat": round(la,6), "lng": round(lo,6), "dist_m": round(d,1), "tags": dict(obj.tags)}})
+
+# 2. Fast C++ KeyFilter for addr:housenumber (if requested)
+if houseno or street:
+    for obj in osmium.FileProcessor(pbf).with_filter(osmium.filter.EntityFilter(osmium.osm.NODE)).with_filter(osmium.filter.KeyFilter("addr:housenumber")):
+        if not obj.location.valid():
+            continue
+        la, lo = obj.location.lat, obj.location.lon
+        if abs(la - clat) > dlat or abs(lo - clng) > dlng:
+            continue
+        st = obj.tags.get("addr:street") or ""
+        hn = obj.tags.get("addr:housenumber") or ""
+        full = obj.tags.get("addr:full") or ""
+        if street and (street not in st and street not in full):
+            continue
+        if houseno and (houseno != hn and f"{{houseno}}號" not in hn and houseno not in full):
+            continue
+        d = dist_m(clat, clng, la, lo)
+        if d <= rad_m:
+            addrs.append({{"node_id": obj.id, "lat": round(la,6), "lng": round(lo,6), "dist_m": round(d,1), "street": st, "housenumber": hn, "name": obj.tags.get("name",""), "full": full}})
+
+cams.sort(key=lambda x: x["dist_m"])
+addrs.sort(key=lambda x: x["dist_m"])
+print(json.dumps({{"osm_speed_cameras": cams[:10], "osm_addresses": addrs[:10]}}, ensure_ascii=False, indent=2))
+"""
+    cmd = [
+        "uv",
+        "run",
+        "--project",
+        "/home/antigravity/tw-speed-trap/pipeline",
+        "--with",
+        "osmium",
+        "python3",
+        "-c",
+        code,
+    ]
+    res = subprocess.run(cmd, check=True, text=True, capture_output=True)
+    print(res.stdout.strip())
+
+
+def cmd_probe(args: argparse.Namespace) -> None:
+    key = load_api_key()
+    laterals = [float(x) for x in args.lateral.split(",")]
+    perp = (args.axis + 90.0) % 360.0
+    found: dict[str, dict] = {}
+    for d in range(-args.range, args.range + 1, args.step):
+        c_lat, c_lng = offset_latlng(args.lat, args.lng, args.axis, d)
+        for lat_off in laterals:
+            la, lo = (
+                offset_latlng(c_lat, c_lng, perp, lat_off)
+                if lat_off != 0
+                else (c_lat, c_lng)
+            )
+            m = fetch_metadata(key, la, lo, args.radius)
+            if m.get("status") != "OK":
+                continue
+            pid = m["pano_id"]
+            if pid not in found:
+                found[pid] = {
+                    "pano_id": pid,
+                    "src": pano_source_tag(pid),
+                    "date": m.get("date", "0000-00"),
+                    "along_m": d,
+                    "lat_off_m": lat_off,
+                    "lat": round(m["location"]["lat"], 6),
+                    "lng": round(m["location"]["lng"], 6),
+                    "dist_from_anchor_m": round(
+                        haversine_m(args.lat, args.lng, m["location"]["lat"], m["location"]["lng"]),
+                        1,
+                    ),
+                }
+    rows = sorted(found.values(), key=lambda r: (r["along_m"], r["lat_off_m"]))
+    dates = sorted({f"{r['date']}[{r['src']}]" for r in rows}, reverse=True)
+    caos_cnt = sum(1 for r in rows if r["src"] == "CAoS")
+    print(
+        f"PROBE found {len(rows)} unique panos (CAoS_contributor={caos_cnt}) | dates={dates[:8]}"
+    )
+    if caos_cnt:
+        print("  NOTE: [CAoS] contributor 360 panos often have 40-60m GPS drift vs official [G]!")
+    for r in rows:
+        print(
+            f"  along={r['along_m']:+4d}m lat={r['lat_off_m']:+5.1f}m | {r['date']} [{r['src']:4s}] | "
+            f"{r['lat']:.6f},{r['lng']:.6f} | dist={r['dist_from_anchor_m']}m | {r['pano_id']}"
+        )
+
+
+def cmd_sweep(args: argparse.Namespace) -> None:
+    key = load_api_key()
+    offsets = [float(x) for x in args.offsets.split(",")]
+    perp = (args.axis + 90.0) % 360.0
+    opp = (args.axis + 180.0) % 360.0
+    out_dir = HUNT_DIR / args.cid
+    tiles: list[Image.Image] = []
+    meta_rows: list[dict] = []
+
+    for d in offsets:
+        la, lo = offset_latlng(args.lat, args.lng, args.axis, d)
+        if args.lateral != 0:
+            la, lo = offset_latlng(la, lo, perp, args.lateral)
+        if args.direction == "fwd":
+            hdg = args.axis
+        elif args.direction == "opp":
+            hdg = opp
+        elif args.direction == "inward":
+            hdg = args.axis if d <= 0 else opp
+        elif args.direction == "outward":
+            hdg = opp if d <= 0 else args.axis
+        else:
+            hdg = args.axis
+        tag = f"d{int(d):+d}m_{args.direction}"
+        im, info = render_tile(key, tag, la, lo, hdg, args.fov, args.pitch, args.radius)
+        tiles.append(im)
+        meta_rows.append(info)
+
+    out_path = out_dir / f"{args.tag}.jpg"
+    save_grid(tiles, out_path)
+    print(json.dumps({"out": str(out_path), "tiles": meta_rows}, ensure_ascii=False, indent=2))
+
+
+def cmd_chase(args: argparse.Namespace) -> None:
+    """Chase downstream from a warning sign facing `sign_faces`."""
+    key = load_api_key()
+    travel_hdg = (args.sign_faces + 180.0) % 360.0
+    opp_hdg = args.sign_faces % 360.0
+    dists = [float(x) for x in args.dists.split(",")]
+    perp = (travel_hdg + 90.0) % 360.0
+    out_dir = HUNT_DIR / args.cid
+
+    for view_name, hdg in [("fwd", travel_hdg), ("back", opp_hdg)]:
+        tiles: list[Image.Image] = []
+        meta_rows: list[dict] = []
+        for d in dists:
+            la, lo = offset_latlng(args.lat, args.lng, travel_hdg, d)
+            if args.lateral != 0:
+                la, lo = offset_latlng(la, lo, perp, args.lateral)
+            im, info = render_tile(
+                key, f"+{int(d)}m_{view_name}", la, lo, hdg, args.fov, args.pitch, args.radius
+            )
+            tiles.append(im)
+            meta_rows.append(info)
+        out_path = out_dir / f"{args.tag}_{view_name}.jpg"
+        save_grid(tiles, out_path)
+        print(json.dumps({"out": str(out_path), "tiles": meta_rows}, ensure_ascii=False))
+
+
+def cmd_zoom(args: argparse.Namespace) -> None:
+    """Dual-angle front+back close-up around a candidate pole for Anti-Flip verification."""
+    key = load_api_key()
+    axis = args.axis % 360.0
+    opp = (axis + 180.0) % 360.0
+    perp = (axis + 90.0) % 360.0
+    out_dir = HUNT_DIR / args.cid
+
+    lat_shift = args.lateral
+    specs = [
+        (f"up{int(args.dist)}m_look{int(axis)}", *offset_latlng(args.lat, args.lng, opp, args.dist), axis),
+        (f"dn{int(args.dist)}m_look{int(opp)}",  *offset_latlng(args.lat, args.lng, axis, args.dist), opp),
+        (
+            f"up{int(args.dist)}m_oppLane_look{int(axis)}",
+            *offset_latlng(*offset_latlng(args.lat, args.lng, opp, args.dist), perp, lat_shift),
+            axis,
+        ),
+        (
+            f"dn{int(args.dist)}m_oppLane_look{int(opp)}",
+            *offset_latlng(*offset_latlng(args.lat, args.lng, axis, args.dist), perp, -lat_shift),
+            opp,
+        ),
+    ]
+    tiles: list[Image.Image] = []
+    meta_rows: list[dict] = []
+    for tag, la, lo, hdg in specs:
+        im, info = render_tile(key, tag, la, lo, hdg, args.fov, args.pitch, args.radius)
+        tiles.append(im)
+        meta_rows.append(info)
+    out_path = out_dir / f"{args.tag}.jpg"
+    save_grid(tiles, out_path)
+    print(json.dumps({"out": str(out_path), "tiles": meta_rows}, ensure_ascii=False, indent=2))
+
+
+def cmd_cleanup(args: argparse.Namespace) -> None:
+    if args.all:
+        if HUNT_DIR.exists():
+            shutil.rmtree(HUNT_DIR)
+            print(f"Deleted {HUNT_DIR}")
+        return
+    target = HUNT_DIR / args.cid
+    if target.exists():
+        shutil.rmtree(target)
+        print(f"Deleted {target}")
+
+
+def normalize_negative_flag_values(argv: list[str]) -> list[str]:
+    """Allow `--offsets -90,-30,30,90` and `--lateral -9` without argparse error."""
+    value_flags = {"--offsets", "--lateral", "--dists", "--pitch"}
+    out: list[str] = []
+    i = 0
+    while i < len(argv):
+        tok = argv[i]
+        if tok in value_flags and i + 1 < len(argv) and argv[i + 1].startswith("-"):
+            out.append(f"{tok}={argv[i + 1]}")
+            i += 2
+            continue
+        out.append(tok)
+        i += 1
+    return out
+
+
+def main() -> None:
+    ap = argparse.ArgumentParser(description="Interactive GSV pole-hunting CLI (v1.1)")
+    sub = ap.add_subparsers(dest="cmd", required=True)
+
+    ol = sub.add_parser("osm-lookup", help="Fast C++-filtered OSM address & speed_camera lookup")
+    ol.add_argument("--lat", type=float, required=True)
+    ol.add_argument("--lng", type=float, required=True)
+    ol.add_argument("--radius-m", type=int, default=800)
+    ol.add_argument("--street", default="")
+    ol.add_argument("--houseno", default="")
+    ol.set_defaults(func=cmd_osm_lookup)
+
+    p = sub.add_parser("probe", help="FREE Metadata API corridor scan")
+    p.add_argument("--lat", type=float, required=True)
+    p.add_argument("--lng", type=float, required=True)
+    p.add_argument("--axis", type=float, required=True)
+    p.add_argument("--range", type=int, default=150)
+    p.add_argument("--step", type=int, default=25)
+    p.add_argument("--lateral", type=str, default="0,12,-12")
+    p.add_argument("--radius", type=int, default=20)
+    p.set_defaults(func=cmd_probe)
+
+    s = sub.add_parser("sweep", help="Fetch 2x2 contact sheet across offsets")
+    s.add_argument("--cid", required=True)
+    s.add_argument("--tag", default="sweep")
+    s.add_argument("--lat", type=float, required=True)
+    s.add_argument("--lng", type=float, required=True)
+    s.add_argument("--axis", type=float, required=True)
+    s.add_argument("--offsets", default="-90,-30,30,90")
+    s.add_argument("--direction", choices=["inward", "outward", "fwd", "opp"], default="inward")
+    s.add_argument("--lateral", type=float, default=0.0)
+    s.add_argument("--fov", type=int, default=50)
+    s.add_argument("--pitch", type=int, default=3)
+    s.add_argument("--radius", type=int, default=25)
+    s.set_defaults(func=cmd_sweep)
+
+    c = sub.add_parser("chase", help="Chase downstream from a spotted 警 52 warning sign")
+    c.add_argument("--cid", required=True)
+    c.add_argument("--tag", default="chase")
+    c.add_argument("--lat", type=float, required=True)
+    c.add_argument("--lng", type=float, required=True)
+    c.add_argument("--sign-faces", type=float, required=True, help="Direction the sign front faces")
+    c.add_argument("--dists", default="60,120,180,240")
+    c.add_argument("--lateral", type=float, default=0.0)
+    c.add_argument("--fov", type=int, default=45)
+    c.add_argument("--pitch", type=int, default=3)
+    c.add_argument("--radius", type=int, default=25)
+    c.set_defaults(func=cmd_chase)
+
+    z = sub.add_parser("zoom", help="Dual-angle fov=30..35 close-up around candidate pole")
+    z.add_argument("--cid", required=True)
+    z.add_argument("--tag", default="zoom")
+    z.add_argument("--lat", type=float, required=True)
+    z.add_argument("--lng", type=float, required=True)
+    z.add_argument("--axis", type=float, required=True)
+    z.add_argument("--dist", type=float, default=35.0)
+    z.add_argument("--lateral", type=float, default=12.0)
+    z.add_argument("--fov", type=int, default=35)
+    z.add_argument("--pitch", type=int, default=4)
+    z.add_argument("--radius", type=int, default=20)
+    z.set_defaults(func=cmd_zoom)
+
+    cl = sub.add_parser("cleanup", help="Delete temporary hunt JPEGs")
+    cl.add_argument("--cid", default="")
+    cl.add_argument("--all", action="store_true")
+    cl.set_defaults(func=cmd_cleanup)
+
+    args = ap.parse_args(normalize_negative_flag_values(sys.argv[1:]))
+    args.func(args)
+
+
+if __name__ == "__main__":
+    main()
