@@ -601,6 +601,22 @@
       "new_lng": 120.53976,
       "dir": 32.7,
       "note": "GSV 2026-01 dual-angle verified 2.78km sea-drift; median 3-lens pole ~100m SW of 臨港路五段×北堤路×漁港路, rear-shooting 32.7° NNE (南往北, L=70)"
+    },
+    "3a87bf495abd": {
+      "lat": 24.93786,
+      "lng": 121.20095,
+      "new_lat": 24.93748,
+      "new_lng": 121.20158,
+      "dir": null,
+      "note": "GSV 2026-11 fov=25 verified 75m farmland drift; median striped pole+white box opposite SUM 安穩汽車 at 延平路三段×260巷, keep bidirectional (L=50)"
+    },
+    "e10274c44064": {
+      "lat": 25.104843,
+      "lng": 121.73496,
+      "new_lat": 25.08874,
+      "new_lng": 121.742555,
+      "dir": null,
+      "note": "GSV 2025-05 verified 1.95km drift from 台62 viaduct to 東勢街47-3號 (基福公路 台2丙); swivel-mount pole+white box on E sidewalk beside blue truck, official bidirectional (L=50)"
     }
   }
 }
