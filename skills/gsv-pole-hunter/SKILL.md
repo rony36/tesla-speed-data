@@ -2,7 +2,7 @@
 name: gsv-pole-hunter
 description: Autonomous, iterative Google Street View speed-camera pole hunting protocol for Taiwan (`rony36/tesla-speed-data`). Use whenever dispatching or running a hunter subagent to locate an exact physical speed-camera pole, compute its true OSM road axis, and prove its enforced direction with dual-angle Street View verification (`L3`) using `scripts/gsv_hunter.py`.
 ---
-# GSV Pole Hunter (v1.8 — Tunable Subagent Skill)
+# GSV Pole Hunter (v1.9 — Tunable Subagent Skill)
 
 Autonomous Street View hunting SOP for locating Taiwan speed-camera poles (`fixed`, `red_light`, `tech`) accurately in ONE pass with zero guesswork.
 
@@ -47,16 +47,19 @@ Run `gsv_hunter.py probe` along the resolved road axis (`--range 150 --step 25 -
   - Never extend straight-line `probe`/`sweep` > 150 m along a single bearing on curved roads — re-anchor onto the local bend coordinates before extending.
 
 ### Phase 2 — Iterative Visual Hunt (`sweep` → `shot` → `chase`)
-1. **Scout (`sweep` at `fov=70` + Perpendicular Anchor-Curb Check + Stop-Line Reverse Look)**:
+1. **Scout (`sweep` at `fov=70` + First-Road-Name Axis + Mandatory Reverse-Sweep & Perpendicular Anchor Shots)**:
+   - **First-Road-Name Axis Priority (v1.9 — Don't Blindly Trust Official 0/90/180/270°)**: At junctions (`A路×B路`), follow **Road A's true local carriageway tangent** (fit via `gsv_hunter.py axis` from `[G]` panos on Road A), NOT official cardinal `dir` and NOT cross-street B! Official cardinal labels regularly differ by **45°–90°** from local bends (`76d6` 豐原大道 138°/323° vs 90°, `d6f9` 高鐵大道 330° vs 270°, `62c9` 台28線 136° vs 90°, `c9db` 永春南路 E–W vs 180°).
    - Start with `gsv_hunter.py sweep --cid <cid> --tag scout1 --offsets -90,-30,30,90 --direction inward --fov 70` (or explicit `[G]` `shot --pano-id` when `[CAoS]` clutter exists).
-   - **Perpendicular Anchor-Curb Shots (`axis ± 90°`)**: Along-road sweeps compress roadside poles into ~15 px behind parked cars, utility poles, chevron signs, billboards, and foliage (`8a65`, `0d98`, `6135`, `9baf`, `74d5`). Whenever `scout1` does not immediately reveal the pole, take **2 perpendicular curb shots (`axis + 90°` & `axis - 90°`, `fov=75`, only 2 calls!)** right at the anchor (and `-30 m` upstream for intersection cameras).
-   - **Intersection / Red-Light Camera Stop-Line Reverse-Look Rule (`0932`, `7e6b`)**: Taiwan `闖紅燈/測速` poles typically stand **20–45 m UPSTREAM of the stop line**, where forward-looking views are frequently eclipsed by parked cars, dark walls, buses, or streetlight banners! ALWAYS shoot **1 reverse-looking (`_back`, `fov=75`) shot FROM the intersection/stop-line looking back upstream**!
-   - **Nearest-Major-Junction `警 52` Shortcut**: If no pole is seen right at the anchor, check `100–300 m` upstream for `警 52`.
-2. **Inspect every tile via `view_file`** hunting for:
-   - Yellow-black striped pole + white/grey rectangular radar box — **watch for Taiwan camouflages**:
-     1. **Non-yellow / scenic-area painted housings & poles** (e.g. **tan/khaki-brown** `6135` 澎湖瓦硐, **pink-painted** `9baf` 澎湖林投),
-     2. **Curbside parked cars + dark retaining walls** (`7e6b` 實踐路294巷) or **double-sided truck + utility pole eclipse** (`8a65` 華中南373, `0932` 工建西),
-     3. **Bridge abutments / chevron signs / mirrors / sapling stakes / used-car lots** (`c8c4`, `0d98`, `4144`, `6b40`).
+   - **Mandatory Full-Corridor Reverse-Sweep (v1.9 — Utility-Pole & Sign-Board Eclipse Breaker)**: Taiwan poles are frequently installed **1–2 m downstream** of a yellow-black striped utility pole (`1695`, `694b`, `addb`), a streetlight sign board (`7874`), a streetlight (`76d6`), or an arcade pillar (`fe1b`), making them **100% invisible from the forward/upstream view**! Always inspect **reverse-looking (`opp_dir`) views** stepping along the corridor — including **1 reverse-looking (`_back`, `fov=75`) shot FROM the intersection/stop-line looking back upstream** (`0932`, `7e6b`)!
+   - **Mandatory Perpendicular Anchor-Curb Shots (`axis ± 90°`)**: Along-road sweeps compress roadside & narrow-median poles into ~15 px behind parked cars, utility poles, billboards, or foliage (`8a65`, `0d98`, `dba8` stood right on the median at raw!). Whenever `scout1` does not immediately reveal the pole, ALWAYS take **2 perpendicular curb shots (`axis + 90°` & `axis - 90°`, `fov=75`, only 2 calls!)** right at the anchor (and `-30 m` upstream for intersection cameras).
+   - **Nearest-Major-Junction `警 52` Shortcut**: If no pole is seen right at the anchor, check `100–300 m` upstream for `警 52` (and verify the named junction in BOTH directions if raw sits offset from the junction, e.g., `fe1b` was 127 m SW of raw).
+2. **Inspect every tile via `view_file` — High-Box-First Scan (v1.9)**:
+   - **Scan 2.5–3.5 m height FIRST for a rectangular white/grey/camouflaged camera housing** (even when the pole shaft is hidden behind a yellow-black utility pole, parked cars, or bushes, the high rectangular box pops out sharply against green foliage or dark walls — `1695`, `694b`, `addb`, `527c`), AND also check for **low-mount ~2.0–2.2 m boxes** (`ef13`, `6310`, `c2bf`)!
+   - **Watch for Taiwan camouflages**:
+     1. **Non-yellow / scenic-area painted housings & poles** (e.g. **tan/khaki-brown** `6135` 澎湖瓦硐, **dusty-pink/terracotta** `9baf` / `d791` / `c530` / `91ec` 澎湖),
+     2. **Co-located 30–50 cm beside a yellow-black striped utility pole or streetlight** (`1695`, `addb`, `694b`, `76d6`, `527c`) or **1–2 m behind a streetlight sign board** (`7874`),
+     3. **Curbside parked cars + dark retaining walls / arcade pillars** (`7e6b`, `fe1b`) or **double-sided truck eclipse** (`8a65`, `0932`),
+     4. **Bridge abutments / chevron signs / mirrors / sapling stakes / used-car lots** (`c8c4`, `0d98`, `4144`, `6b40`).
    - Watch out for false positives: non-speed `取締亂丟垃圾` signs, `駕照考驗路線` yellow signs, `路口監視器` white CCTV bullets, and symmetric twin-arm **Science Park LPR gantries** (`d737`, `96ab`, `6fe4`).
 3. **Rule: Verify Distant Sign with 1-Tile `shot` → Chase the FULL `100–300 m` Window (`03f0`)**:
    - Confirm distant triangular signs with 1-call `fov=30` zoom (`警 52` vs `警 1` crossroad / `警 42` `!` / `當心自行車`) BEFORE running `chase`.
@@ -84,3 +87,4 @@ Run `gsv_hunter.py probe` along the resolved road axis (`--range 150 --step 25 -
 - **v1.0–v1.6.1 (2027-01-01)**: 5-phase protocol, `osm-lookup`, `[G]`/`[CAoS]` tagging, `shot --pano-id`, Both-Curbs Gate, Perpendicular Anchor-Curb Shots, Nearest-Junction `警 52` Shortcut, Ironclad "雙頭怪" Rule.
 - **v1.7 (2027-01-02)**: Added `dist_m < 15 m` fast-start (`probe` before `osm-lookup` to avoid PBF contention), Stop-Line Reverse-Look + `[CAoS]` vehicle-occlusion breaker (`0932`, `7e6b`), Full `100–300 m` Chase Past Intersection (`03f0`), Non-Yellow Painted Camouflage (`6135` tan, `9baf` pink), Paired `< 80 m` Swivel-Twin Check (`58d4+7a2c` vs `497d/4c9d`), and Front-vs-Rear Conflict `dir=null` Safety Rule (`bfbe`, `e46a`, `17bc`).
 - **v1.8 (2027-01-02)**: Added `scripts/gsv_hunter.py triangulate` (2D ENU least-squares + pinhole pixel-to-bearing) and `axis` (2D PCA road-tangent fit over continuous same-carriageway `[G]` panos, replacing ad-hoc scripts and preventing single-frame heading or OSM cross-alley errors like `fd92`/`f0ac`), plus `uv run --offline` for `osm-lookup` and optical-ray sanity check.
+- **v1.9 (2027-01-02)**: Post-review hardening from 10 rescued misses: added **First-Road-Name Axis Priority** (`76d6`, `d6f9`, `62c9`, `c9db` 45°–90° off official cardinal), **Mandatory Full-Corridor Reverse-Sweep** (defeats utility-pole/sign-board/arcade-pillar eclipses `1695`, `7874`, `694b`, `fe1b`), **High-Box-First Scan (2.5–3.5 m) + Utility-Pole Co-Location Alert** (`1695`, `addb`, `527c`, `91ec`), and **Mandatory Anchor Perpendicular Shots** (`dba8`).
