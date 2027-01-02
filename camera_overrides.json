@@ -2578,6 +2578,48 @@
       "new_lng": 120.32704,
       "dir": null,
       "note": "[BIDIR_UPGRADE][CARDINAL] GSV L3 L50 W15 (0.35-0.69m RMS): 高雄岡山大莊路60巷90號對面 (7.6m SW of raw, axis 9.9°/189.9°); undivided 2-lane road with 50+警52 posted in BOTH directions -> bidirectional fail-safe (dir=null)"
+    },
+    "3e4e4d803094": {
+      "new_lat": 25.098838,
+      "new_lng": 121.754819,
+      "dir": 257.2,
+      "note": "[CARDINAL] GSV L3 L50 W16 (0.13m RMS): 基隆源遠路249巷口 north curb ~25m upstream of stop line (10.1m ENE of raw); fixed rear-shot WB 257.2° (50+警52 verified)"
+    },
+    "0b1f7083fb2c": {
+      "new_lat": 25.127996,
+      "new_lng": 121.755746,
+      "dir": 84.9,
+      "note": "[COORD_DRIFT] GSV L3 L50 W16 (0.75m RMS): 基隆仁一×月眉 south curb ~7m upstream of EB stop line (36.7m W of raw); fixed rear-shot EB 84.9° (50+警52 verified)"
+    },
+    "d23ba073b3e0": {
+      "new_lat": 25.161253,
+      "new_lng": 121.691128,
+      "dir": 97.0,
+      "note": "GSV L3 L50 W16 (0.066m RMS): 基隆基金三路下坡(路燈68419) raised median (5.7m NNW of raw); rear-shot EB downhill 97.0° (single-approach 50+警52 verified)"
+    },
+    "258e3ab63736": {
+      "new_lat": 25.123432,
+      "new_lng": 121.742893,
+      "dir": 174.8,
+      "note": "[COORD_DRIFT] GSV L3 L50 W16 (0.17m RMS): 基隆南榮路64巷口 raised median ~18m upstream of SB stop line (28.8m N of raw); fixed rear-shot SB 174.8° (50+警52 verified)"
+    },
+    "6f439d271347": {
+      "new_lat": 22.541072,
+      "new_lng": 120.518777,
+      "dir": 183.5,
+      "note": "[COORD_DRIFT] GSV L3 L50 W16 (1.16m RMS): 屏東屏75線3.8K崁頂南二高平面 (14.4m ENE of raw, separate pole 43.8m N of 9072); fixed rear-shot SB 183.5°"
+    },
+    "907292622c45": {
+      "new_lat": 22.540678,
+      "new_lng": 120.518825,
+      "dir": 3.5,
+      "note": "GSV L3 L50 W16 (0.33m RMS): 屏東屏75線3.9K崁頂南二高平面 (8.3m W of raw, separate pole 43.8m S of 6f43); fixed rear-shot NB 3.5°"
+    },
+    "fd9244633820": {
+      "new_lat": 25.127915,
+      "new_lng": 121.719682,
+      "dir": 21.0,
+      "note": "[CROSS_STREET_AXIS] GSV L3 L50 W16 (0.17m RMS): 基隆麥金×樂利三 east curb outside 562號; 111° S-bend fix (raw 270.0° corridor label -> true local NB rear-shot 21.0°)"
     }
   }
 }
