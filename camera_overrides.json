@@ -1827,6 +1827,46 @@
       "new_lng": 120.551452,
       "dir": null,
       "note": "GSV 2024-02/03/07 dual-angle L3 locked (RMS 1.34m, 87.4m ESE): 雲林斗六明德北路×育英北街 中央分隔島可轉式圓管座＋東西雙向皆有60+警52; 依鐵則設dir=null (L=60)"
+    },
+    "154f3ae71d8a": {
+      "new_lat": 23.778835,
+      "new_lng": 120.445094,
+      "dir": 14.9,
+      "note": "GSV 2024-01 dual-angle L3 locked (RMS 0.56m): 雲林西螺145縣道12k+600m 固定單向南往北拍車尾 axis 14.9° (fixes 0°, L=60; 南下無警52)"
+    },
+    "d3bfcb98da47": {
+      "new_lat": 23.073661,
+      "new_lng": 120.192139,
+      "dir": 14.4,
+      "note": "GSV 2025-05/06 dual-angle L3 locked (RMS 0.35m, 436.9m SSW): 臺南安吉路3段近安順庄大道 快慢分隔島固定單向北向拍車尾 axis 14.4° (fixes 0°, L=60; 僅北上有60+警52)"
+    },
+    "95cb6e5805be": {
+      "new_lat": 24.998925,
+      "new_lng": 121.616692,
+      "dir": 253.8,
+      "note": "GSV 2022-11/2025-11 dual-angle L3 locked (RMS 0.42m): 深坑文山路2段30巷口 中央分隔島固定J臂單向往臺北拍車尾 axis 253.8° (fixes 270°, L=60; 僅西行+300m有60+警52)"
+    },
+    "4df256db28dd": {
+      "new_lat": 24.762554,
+      "new_lng": 120.913101,
+      "dir": 203.8,
+      "note": "GSV 2022-08/2024-05/2026-04/05 dual-angle L3 locked (RMS 1.24m, 36.8m SSW): 新竹中華路五段832號(香山火車站) 中央分隔島單向北向南拍車尾 axis 203.8° (fixes 180°, L=60; 北上無警52)"
+    },
+    "617bd5eced73": {
+      "new_lat": 24.318715,
+      "new_lng": 120.709795,
+      "dir": null,
+      "note": "GSV 2026-06/07 dual-angle L3 locked (RMS 0.2m, 130.1m WSW via Taipower G6281BA14 decode): 后里后科路三段×二圳路 中央分隔島雙向皆有警52且鏡頭朝245°與官方西往東不符; 依鐵則設dir=null (L=60)"
+    },
+    "e4488fb0aadc": {
+      "new_lat": 24.767824,
+      "new_lng": 120.915956,
+      "dir": null,
+      "note": "GSV 2024-05/2026-03/05 dual-angle L3 locked (0.43m from OSM node, 26.7m NE): 新竹中華路五段644巷口 中央分隔島圓柱可轉座且鏡頭實朝220°南下與7320往北相反; 依鐵則設dir=null (L=60)"
+    },
+    "3d79afffe0bb": {
+      "dir": 156.9,
+      "note": "GSV 2025-06/08 verified overhead 2SPC #10 tech-enforcement cantilever gantry + inductive loops at 南科北路×南科七路口 (no traditional radar pole); aligned SB dir 180°->156.9° (L=60)"
     }
   }
 }
