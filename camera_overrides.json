@@ -2803,6 +2803,62 @@
       "new_lng": 120.48717,
       "dir": 101.3,
       "note": "GSV 2025-03 dual-angle L3 locked (RMS 1.27m, 20.1m W): 彰化埤頭斗苑東路313號前 南側固定懸臂單向東向拍車尾 axis 101.3° (fixes 90°, L=60; 彰化警局#49明列東向)"
+    },
+    "a8777e45e137": {
+      "new_lat": 24.197938,
+      "new_lng": 120.70289,
+      "dir": 189.8,
+      "note": "GSV 2025-12 dual-angle L3 locked: 潭子中山路一段261號前 中央分隔島固定L臂單向北向南拍車尾 axis 189.8° (fixes 180°, L=60; 僅南下有60+警52)"
+    },
+    "4960478a0381": {
+      "new_lat": 23.68032,
+      "new_lng": 120.480904,
+      "dir": 189.5,
+      "note": "GSV 2021-09/2022-10 dual-angle L3 locked (RMS 0.72m): 斗南台1線×文昌路口北向南 中央分隔島固定單向北向南拍車尾 axis 189.5° (fixes 180°, L=60; 僅南下有警52)"
+    },
+    "b26891cf0744": {
+      "new_lat": 25.07261,
+      "new_lng": 121.375229,
+      "dir": 49.8,
+      "note": "GSV 2025-12 dual-angle L3 locked (RMS 0.44m): 林口文化一路1段×麗園一街口 中央分隔島固定單向往林口拍車尾 axis 49.8° (fixes 45°, L=60; 與東北71.5m ed6b為雙獨立桿)"
+    },
+    "27d10f499caf": {
+      "new_lat": 24.653536,
+      "new_lng": 120.882922,
+      "dir": 350.1,
+      "note": "GSV 2026-05/08 dual-angle L3 locked (RMS 0.50m): 頭份台13線12.1K尖山國小前 東側路邊固定單向南向北拍車尾 axis 350.1° (fixes 0°, L=60; 僅北上有60+警52)"
+    },
+    "8807fa0ecb34": {
+      "new_lat": 23.021907,
+      "new_lng": 120.206112,
+      "dir": 260.7,
+      "note": "GSV 2025-02 dual-angle L3 locked (RMS 0.25m, 34.1m ENE): 臺南中華北路二段×北安路口 中央分隔島固定單向西向拍車尾 axis 260.7° (fixes 270°, L=60)"
+    },
+    "9863f6b12a7e": {
+      "new_lat": 23.757944,
+      "new_lng": 120.496653,
+      "dir": null,
+      "note": "GSV 2024-01 dual-angle L3 locked (RMS 0.53m): 雲林莿桐台1線×中正路口 中央分隔島僅單一圓柱可轉桿涵蓋雙向(雲林1151214表A89/A72同點雙向，南側40m b3f3無第二桿); 依鐵則設dir=null (L=60)"
+    },
+    "b3f3476047bc": {
+      "lat": 23.757647,
+      "lng": 120.496765,
+      "exclude": true,
+      "note": "GSV 2024-01 visual verified DUP_TWIN of 9863f6b12a7e (莿桐台1線×中正路口): only ONE cylindrical median pole exists at 23.757944,120.496653 (now dir=null); zero second pole at b3f3"
+    },
+    "f3ab02ad17fc": {
+      "new_lat": 22.723614,
+      "new_lng": 120.276924,
+      "dir": 146.7,
+      "note": "GSV 2024-07/2026-02 dual-angle L3 locked (RMS 1.56m): 高雄德中路×大學二十九路口 中央分隔島固定單向北向南拍車尾 axis 146.7° (fixes 180° & curved osm_axis 9.9°, L=60)"
+    },
+    "916bcaccd29c": {
+      "dir": 189.0,
+      "note": "GSV 2023-04/2024-05 surface hoarding + 2026-01 新庄路口 fresh 60+警52 SIGN_ONLY at 澄觀路1段; aligned oneway SB dir 180°->189.0° (L=60)"
+    },
+    "ea79330fc5a3": {
+      "dir": 9.4,
+      "note": "GSV 2026-04/12 verified 台15線鳳鼻隧道69.5K北向區間測速起點 (69.5K inside semi-tunnel); aligned NB dir 0°->9.4° (L=60)"
     }
   }
 }
