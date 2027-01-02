@@ -27,7 +27,10 @@
       "is_highway": true,
       "lat": 25.043743,
       "lng": 121.5004,
-      "note": "臺北環河南路快速道路中興橋匝道 快速道路主線限速60"
+      "note": "GSV 2025-01/05 dual-angle L3 locked (11m NNE): 臺北環河南路快速道路中興橋匝道 高架槽化島鼻端固定單向北向南拍車尾 axis 195.0° (fixes 180°, L=60)",
+      "new_lat": 25.04384,
+      "new_lng": 121.500446,
+      "dir": 195.0
     },
     "13940-121": {
       "is_highway": false,
@@ -2706,6 +2709,34 @@
     "1df4d59d6b57": {
       "dir": 165.6,
       "note": "GSV 2022-10 [G] pre-install & 2026-03 [CAoS] overhead tech-enforcement L-arm at 斗南延平路×光華路 (2022-12-01 雲林多功能科技執法啟用); aligned SB dir 180°->165.6° (L=60)"
+    },
+    "ac396b88ab5b": {
+      "new_lat": 25.037562,
+      "new_lng": 121.427479,
+      "dir": 215.3,
+      "note": "GSV 2025-12 dual-angle L3 locked (RMS 0.10m): 泰山新北大道6段85號 機捷橋下中央分隔島固定單向往台麗街拍車尾 axis 215.3° (fixes 225°, L=60; 僅西南行有60+警52)"
+    },
+    "67642691cfe3": {
+      "new_lat": 23.796247,
+      "new_lng": 120.278612,
+      "dir": 193.9,
+      "note": "GSV 2025-08 dual-angle L3 locked (RMS 0.32m, 10.6m SSW): 麥寮台17線×154縣道橋頭 台61橋下中央分隔島固定單向北向南拍車尾 axis 193.9° (fixes 180°, L=60)"
+    },
+    "5b46537b1432": {
+      "new_lat": 23.698219,
+      "new_lng": 120.25448,
+      "dir": null,
+      "note": "GSV 2025-07/08 dual-angle L3 locked (RMS 0.23m, 34.8m SSW): 東勢153縣道安南×昌南路口 中央分隔島圓柱可轉座＋南下對向設有60+警52(實軸17.8°); 依鐵則設dir=null (L=60)"
+    },
+    "845a2340a627": {
+      "new_lat": 24.999523,
+      "new_lng": 121.603404,
+      "dir": 124.8,
+      "note": "GSV 2025-11 dual-angle L3 locked (RMS 0.21m): 深坑106乙線0.5K 西南側路邊固定單向往深坑拍車尾 axis 124.8° (fixes 135°, L=60; 對向無警52)"
+    },
+    "631f32b39fe7": {
+      "dir": null,
+      "note": "GSV 2026-07 SIGN_ONLY: 后里三豐路五段中社花市前 OSM節點處為空水泥座+兩個交通錐(整地暫時拆除)，無分隔島四線道雙向皆有60+警52(110年表雙向); 依鐵則設dir=null (L=60)"
     }
   }
 }
