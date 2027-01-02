@@ -2620,6 +2620,60 @@
       "new_lng": 121.719682,
       "dir": 21.0,
       "note": "[CROSS_STREET_AXIS] GSV L3 L50 W16 (0.17m RMS): 基隆麥金×樂利三 east curb outside 562號; 111° S-bend fix (raw 270.0° corridor label -> true local NB rear-shot 21.0°)"
+    },
+    "f0acb6ebe4a0": {
+      "new_lat": 25.105282,
+      "new_lng": 121.737656,
+      "dir": 315.3,
+      "note": "[CROSS_STREET_AXIS] GSV L3 L50 W17 (Neon rescue, 0.48m RMS): 基隆過港×寧靜 NE curb beside 過港郵局; 45.3° fix (raw 270.0° -> true SE->NW 315.3° fixed rear-shot)"
+    },
+    "1dcf80127a00": {
+      "new_lat": 22.767514,
+      "new_lng": 120.478466,
+      "dir": 98.6,
+      "note": "[COORD_DRIFT] GSV L3 L50 W17 (Neon rescue, 0.14m RMS): 屏東台22線19.1K south curb (10.9m E of raw); fixed rear-shot EB 98.6° (50+警52 verified)"
+    },
+    "3f8ab787c3a3": {
+      "new_lat": 23.972292,
+      "new_lng": 120.570986,
+      "dir": 85.7,
+      "note": "GSV L3 L50 W17 (0.51m RMS): 員林大道5×中山2 raised median ~15m upstream of EB stop line (9.4m WNW of raw); fixed rear-shot EB 85.7°"
+    },
+    "6a3c7439f487": {
+      "new_lat": 24.070941,
+      "new_lng": 120.552797,
+      "dir": 266.2,
+      "note": "[COORD_DRIFT] GSV L3 L50 W17 (1.69m RMS): 彰化中興×介壽橋 north curb ~22m upstream of WB stop line (41.5m ENE of raw); fixed rear-shot WB 266.2°"
+    },
+    "fbc6c1b80807": {
+      "new_lat": 24.055926,
+      "new_lng": 120.46886,
+      "dir": null,
+      "note": "[BIDIR_UPGRADE] GSV L3 L50 W17 (0.44m RMS): 鹿港鹿東2×石碑巷 raised median (9.2m NW of raw, axis 92.0°/272.0°); east-facing lens + WB 50+警52 at +197m vs official 往東 -> bidirectional fail-safe"
+    },
+    "010ebb183631": {
+      "new_lat": 25.154765,
+      "new_lng": 121.459419,
+      "dir": 181.4,
+      "note": "GSV L3 L50 W17 (0.74m RMS): 淡水台2紅樹林站前 raised median (5.3m E of raw); fixed rear-shot SB 181.4° (50 pavement + 警52 verified)"
+    },
+    "789feebe92b5": {
+      "new_lat": 23.962519,
+      "new_lng": 120.573812,
+      "dir": 352.2,
+      "note": "GSV L3 L50 W17 (0.26m RMS): 員林萬年3×靜修 canal median (5.3m SSW of raw); fixed rear-shot NB 352.2° (50+警52 verified)"
+    },
+    "5b5ca25a317a": {
+      "new_lat": 24.093776,
+      "new_lng": 120.549855,
+      "dir": 346.7,
+      "note": "[CARDINAL] GSV L3 L50 W17 (0.05m RMS): 彰化建國北路 raised median (7.8m WSW of raw); rear-shot NB 346.7° (note: pavement/overhead 40 seen vs chpb official 50)"
+    },
+    "134d3b8c6b3a": {
+      "new_lat": 25.159312,
+      "new_lng": 121.425327,
+      "dir": 253.4,
+      "note": "[CARDINAL] GSV L3 L50 W17 (0.64m RMS): 八里龍米三48-51號 raised median (2.0m ESE of raw); rear-shot WB 253.4° (official 往中山路 L=50)"
     }
   }
 }
