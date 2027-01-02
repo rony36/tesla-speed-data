@@ -2674,6 +2674,73 @@
       "new_lng": 121.425327,
       "dir": 253.4,
       "note": "[CARDINAL] GSV L3 L50 W17 (0.64m RMS): 八里龍米三48-51號 raised median (2.0m ESE of raw); rear-shot WB 253.4° (official 往中山路 L=50)"
+    },
+    "489afafe92f2": {
+      "new_lat": 25.153027,
+      "new_lng": 121.459356,
+      "dir": 359.5,
+      "note": "GSV L3 L50 W18 (0.37m RMS): 淡水紅樹林八勢路 raised median ~18m upstream of NB stop line; fixed rear-shot NB 359.5°"
+    },
+    "74fc7b84a93f": {
+      "new_lat": 24.963921,
+      "new_lng": 121.338362,
+      "dir": 177.8,
+      "note": "GSV L3 L50 W18 (0.07m RMS): 鶯歌西湖街191號對面 west curb; fixed L-arm rear-shot SB 177.8° (50+警52 verified)"
+    },
+    "4f6205c01017": {
+      "new_lat": 25.051291,
+      "new_lng": 121.442359,
+      "dir": 359.2,
+      "note": "GSV L3 L50 W18 (0.41m RMS): 新莊中環三台65下 surface NB raised median; fixed rear-shot NB 359.2° (50+警52 verified)"
+    },
+    "1af8777c2f94": {
+      "new_lat": 25.017409,
+      "new_lng": 121.90791,
+      "dir": 166.0,
+      "note": "[CARDINAL] GSV L3 L50 W18 (0.26m RMS): 貢寮台2丙25.95K(泮宮路45號) west curb; fixed rear-shot SB 166.0° (50+警52 verified)"
+    },
+    "2bba303d28aa": {
+      "new_lat": 24.968618,
+      "new_lng": 121.391964,
+      "dir": 265.5,
+      "note": "GSV L3 L50 W18 (0.55m RMS): 樹林八德×堤外 north curb; fixed rear-shot WB 265.5° (50+警52 verified)"
+    },
+    "35891aa2a66c": {
+      "new_lat": 24.912396,
+      "new_lng": 121.365866,
+      "dir": 179.5,
+      "note": "GSV L3 L50 W18 (0.06m RMS): 三峽中正二264號前 west curb; fixed L-arm rear-shot SB 179.5° (50+警52 verified)"
+    },
+    "2c94fd2ef923": {
+      "new_lat": 24.969715,
+      "new_lng": 121.408377,
+      "dir": 81.3,
+      "limit": 40,
+      "note": "[LIMIT_CHANGE][CARDINAL] GSV L3 L50 W18 (0.03m RMS): 樹林八德街336號(往板橋) median island; fixed rear-shot EB 81.3°; upstream 40+警52 & 40 pavement markings verified (limit 50->40)"
+    },
+    "273b69de4e03": {
+      "new_lat": 25.132139,
+      "new_lng": 121.451504,
+      "dir": 177.6,
+      "note": "GSV L3 L50 W18 (0.12m RMS): 八里龍米一×龍形三 raised median; fixed L-arm rear-shot SB 177.6°"
+    },
+    "63100086dbaf": {
+      "new_lat": 24.953822,
+      "new_lng": 121.562929,
+      "dir": 287.4,
+      "note": "[CARDINAL] GSV L3 L50 W18 (0.31m RMS): 新店北宜二348號對面 north curb; fixed L-arm rear-shot WB 287.4°"
+    },
+    "8b54595d49be": {
+      "new_lat": 25.290813,
+      "new_lng": 121.560949,
+      "dir": 85.9,
+      "note": "GSV L3 L50 W18 (0.79m RMS): 石門台2線27.5K(石門加油站前) raised median; rear-shot EB 85.9° (EB-only 50+警52 verified)"
+    },
+    "300b84fc5f82": {
+      "new_lat": 25.224279,
+      "new_lng": 121.451891,
+      "dir": 182.9,
+      "note": "GSV L3 L50 W18 (0.23m RMS): 淡水台2正德國中賢孝校區前 west curb; fixed L-arm rear-shot SB 182.9° (50 pavement verified)"
     }
   }
 }
