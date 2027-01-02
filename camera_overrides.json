@@ -380,7 +380,10 @@
       "is_highway": true,
       "lat": 24.999609,
       "lng": 121.53528,
-      "note": "臺北水源快道路往南(景福匝道口) 快速道路主線限速60"
+      "note": "L3 GSV verified 2027-01-02: fixed pole on concrete gore island of 水源快上層南向景福匝道口 (RMS 0.14m, moved 27m S), rear-shooting S (180.0) on one-way southbound elevated deck.",
+      "new_lat": 24.999369,
+      "new_lng": 121.535292,
+      "dir": 180.0
     },
     "cddaed7095d4": {
       "lat": 24.13369,
@@ -2859,6 +2862,59 @@
     "ea79330fc5a3": {
       "dir": 9.4,
       "note": "GSV 2026-04/12 verified 台15線鳳鼻隧道69.5K北向區間測速起點 (69.5K inside semi-tunnel); aligned NB dir 0°->9.4° (L=60)"
+    },
+    "ed6bc0d48c76": {
+      "new_lat": 25.073013,
+      "new_lng": 121.375829,
+      "dir": 229.8,
+      "note": "L3 GSV verified 2027-01-02: fixed non-swivel L-arm pole on NE median of 文化一路1段×麗園一街口, rear-shooting SW (往龜山) along axis 49.8/229.8; distinct from b26891cf0744 75m SW."
+    },
+    "de826ab4ceba": {
+      "new_lat": 24.69277,
+      "new_lng": 120.877113,
+      "dir": 262.8,
+      "note": "L3 GSV verified 2027-01-02: fixed 3-lens pole on central median of 環市路×公教路口 (清寧橋前), rear-shooting W (東向西) along axis 82.8/262.8; Miaoli PDF single-dir, no EB 警52."
+    },
+    "341b1acaf972": {
+      "new_lat": 22.785074,
+      "new_lng": 120.304155,
+      "dir": 261.9,
+      "note": "L3 GSV verified 2027-01-02: fixed L-arm pole on central median of 介壽東路×和平路口 (RMS 0.43m), rear-shooting W (東向西) along axis 81.9/261.9; 60+警52 on WB approach only, KCPD single-dir."
+    },
+    "1ad8937047e1": {
+      "new_lat": 24.445585,
+      "new_lng": 120.873957,
+      "dir": 173.6,
+      "note": "L3 GSV verified 2027-01-02: fixed non-swivel pole on W curb of 台3線127.3K (RMS 0.24m), rear-shooting S (北向南) along axis 173.6; 60+警52 on SB approach only, Miaoli PDF single-dir."
+    },
+    "61cdb522559d": {
+      "new_lat": 25.122551,
+      "new_lng": 121.863527,
+      "dir": 122.0,
+      "note": "L3 GSV verified 2027-01-02: fixed pole on SW curb of 台2線78.4K×北34路口, rear-shooting SE (往貢寮) along local curve tangent 122.0; 警52 on NW approach only, NTPC PDF single-dir."
+    },
+    "cd98b3475fc6": {
+      "new_lat": 25.002412,
+      "new_lng": 121.627565,
+      "dir": 48.5,
+      "note": "L3 GSV verified 2027-01-02: fixed non-swivel L-arm pole on central median of 文山路1段×旺躭路45巷口, rear-shooting NE (往石碇) along axis 48.5; 60+警52 on NE approach only, NTPC PDF single-dir."
+    },
+    "3b2a38220329": {
+      "new_lat": 23.719194,
+      "new_lng": 120.436089,
+      "dir": 81.7,
+      "note": "L3 GSV verified 2027-01-02: median pole on 縣道158×博愛路口 (RMS 0.48m), rear-shooting E (西向東) along axis 81.7; Yunlin PDF single-dir 西向東, no WB 警52."
+    },
+    "cb3c30f672ce": {
+      "new_lat": 25.020927,
+      "new_lng": 121.81225,
+      "dir": null,
+      "limit": 50,
+      "note": "L3 GSV verified 2027-01-02: rotatable swivel pole on S curb of 台2丙14.95K×雙柑公路口 (moved 19.2m WSW); 50+警52 posted on BOTH EB & WB approaches on undivided road -> dir=null fail-safe & limit=50."
+    },
+    "1e5d6bbf8edc": {
+      "dir": 276.8,
+      "note": "GSV 2024-04 predates 2024-10-01 Changhua tech activation (STUCK_OLD_IMAGERY); aligned official 西向 to OSM axis 96.8/276.8."
     }
   }
 }
