@@ -2950,6 +2950,66 @@
     "9b89f4ac6721": {
       "exclude": true,
       "note": "[SWIVEL_DUP] DUP_TWIN of 527c430ebba3 (花蓮193線88.15K/89.12K same single bidirectional curbside pole at 23.491528,121.396753; covered bidir by 527c430ebba3)"
+    },
+    "dba68e57069d": {
+      "new_lat": 24.800108,
+      "new_lng": 120.989937,
+      "dir": 290.3,
+      "note": "L3 GSV 2026-04 [G] (Neon rescue #27, 9 calls, rms=0.165m): fixed L-arm rear-shot WB pole on 光復路二段×忠孝路, shifted 12.5m ESE, axis=290.3°."
+    },
+    "6ef8f9a39f5a": {
+      "new_lat": 23.569116,
+      "new_lng": 119.588517,
+      "dir": 266.5,
+      "note": "L3 GSV 2026-05 [G] (flash v1.9, 11 calls, rms=0.04m): Penghu dusty-pink fixed pole on 澎湖203西文97-2, shifted 7.5m W, axis=266.5° (50+警52 verified)."
+    },
+    "ef29b7db428e": {
+      "new_lat": 24.814735,
+      "new_lng": 120.98544,
+      "dir": 337.0,
+      "note": "L3 GSV 2026-02/09 [G] (Neon rescue #28, 13 calls, rms=0.597m): fixed pole on 公道五路三段×經國路一段, shifted 10.1m WSW, dir=337.0° (+67° fix from 270°; separate from 87cf tech)."
+    },
+    "4495c2019551": {
+      "new_lat": 23.553744,
+      "new_lng": 119.584366,
+      "dir": 77.3,
+      "note": "L3 GSV 2026-05 [G] (flash v1.9, 12 calls, rms=0.275m): Penghu dusty-pink fixed pole on 澎湖205前寮5.8K, shifted 4.5m SW, axis=77.3° (50+警52 verified)."
+    },
+    "84231435790e": {
+      "new_lat": 23.519924,
+      "new_lng": 119.57807,
+      "dir": 255.2,
+      "note": "L3 GSV 2026-05 [G] (flash v1.9, 13 calls, rms=0.111m): Penghu tan/khaki fixed pole on 澎湖201井垵5.6K, shifted 8.2m ENE, axis=255.2° (50+警52 verified)."
+    },
+    "9c0293028cbd": {
+      "new_lat": 24.740493,
+      "new_lng": 121.1624,
+      "dir": 176.0,
+      "note": "L3 GSV 2026-09 [G] (flash v1.9, 13 calls, rms=0.066m): low-mount fixed rear-shot SB pole on 新竹橫山中豐三139, shifted 5.1m WSW, axis=176.0°."
+    },
+    "28f37c8cb162": {
+      "new_lat": 23.598352,
+      "new_lng": 119.509073,
+      "dir": 198.9,
+      "note": "L3 GSV 2026-05 [G] (flash v1.9, 13 calls, rms=0.003m): Penghu tan/khaki fixed pole on 澎湖203池東30.4K, shifted 5.4m NNW, axis=198.9° (50 sign verified)."
+    },
+    "6377fcf5945d": {
+      "new_lat": 24.754828,
+      "new_lng": 120.956203,
+      "dir": 196.2,
+      "note": "L3 GSV 2026-04 [G] (Neon rescue #29, 15 calls, rms=0.908m): fixed L-arm rear-shot SB pole on 景觀大道 median near 五福路二段, shifted 315.4m ESE of raw, axis=196.2°."
+    },
+    "f19cbe04a678": {
+      "new_lat": 24.775747,
+      "new_lng": 121.016341,
+      "dir": 95.5,
+      "note": "L3 GSV 2026-05 [G] (Neon rescue #30, 12 calls, rms=0.67m): fixed L-arm rear-shot EB pole on 竹科園區一路 central median (~10m W of stop line), shifted 237.5m ESE of raw, axis=95.5°."
+    },
+    "de4617af905c": {
+      "new_lat": 24.926269,
+      "new_lng": 121.212793,
+      "dir": 18.0,
+      "note": "L3 GSV 2026-11 [G] (flash v1.9, 15 calls, rms=0.169m): fixed non-swivel rear-shot NB pole on 平鎮中豐路一段255號 central median, shifted 32.3m SW, axis=18.0°."
     }
   }
 }
