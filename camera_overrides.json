@@ -2898,6 +2898,18 @@
       "new_lng": 121.732402,
       "dir": 33.4,
       "note": "[COORD_DRIFT][CARDINAL] GSV L3 L50 User-guided Neon lock (0.48m RMS): 基隆安樂路一段167號(崇德街口) SE curb arcade edge ~22m SW of stop line (126.7m SW of raw); fixed L-arm rear-shot NE 33.4° (50+警52 at 280號 verified)"
+    },
+    "787497916683": {
+      "new_lat": 25.013711,
+      "new_lng": 121.036083,
+      "dir": 225.0,
+      "note": "[COORD_DRIFT][CROSS_STREET_AXIS] GSV L3 L50 User-guided Neon lock (0.038m RMS): 桃園台61南下平面50.8K west shoulder behind streetlight 0505313 sign (25.6m SW of raw, 45.0° fix 180->225.0°); fixed L-arm rear-shot SW 225.0°"
+    },
+    "694b9b9cc5cc": {
+      "new_lat": 24.751268,
+      "new_lng": 120.938058,
+      "dir": 196.9,
+      "note": "[COORD_DRIFT][CARDINAL] GSV L3 L50 User-guided Neon lock (0.36m RMS): 新竹香山五福路二段120巷口(112號) west curb behind twin utility poles (60.3m SSW of raw); fixed L-arm rear-shot SSW 196.9°"
     }
   }
 }
