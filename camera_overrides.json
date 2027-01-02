@@ -1921,6 +1921,663 @@
       "new_lng": 120.701941,
       "dir": 186.5,
       "note": "GSV 2025-12 dual-angle L3 locked (104.5m NNE): 北屯北屯路×松竹路口 中央分隔島固定單向往市區拍車尾 axis 186.5° (fixes 180°, L=60)"
+    },
+    "b438de536440": {
+      "new_lat": 22.894063,
+      "new_lng": 120.400461,
+      "dir": 300.9,
+      "note": "GSV L3 L50 W1: 高雄古亭路台28 18號 GSV L3 RMS 0.31m"
+    },
+    "e4b6413def79": {
+      "new_lat": 24.845277,
+      "new_lng": 120.933761,
+      "dir": 307.7,
+      "note": "GSV L3 L50 W1: 新竹台68榮濱匝道 GSV L3 RMS 0.77m"
+    },
+    "afe6e31eb5c5": {
+      "new_lat": 24.805811,
+      "new_lng": 120.973717,
+      "dir": 144.3,
+      "note": "GSV L3 L50 W1: 新竹東大高架民族路上方 GSV L3 RMS 0.10m (was 90 on underpass axis 56)"
+    },
+    "2278b6352e09": {
+      "new_lat": 22.755097,
+      "new_lng": 120.356308,
+      "dir": 229.4,
+      "note": "GSV L3 L50 W1: 高雄旗楠鳳旗路44-10 GSV L3 RMS 1.04m"
+    },
+    "0d98a0434476": {
+      "new_lat": 22.881891,
+      "new_lng": 120.616055,
+      "dir": 244.8,
+      "note": "GSV L3 L50 W1: 高雄三民路37台28 45.7K GSV L3 RMS 0.27m"
+    },
+    "46609b7b22f7": {
+      "new_lat": 25.009758,
+      "new_lng": 121.557353,
+      "dir": 137.7,
+      "note": "GSV L3 L50 W2: 台北辛亥隧道出口 GSV L3 RMS 0.79m"
+    },
+    "1a8b9d96cf07": {
+      "new_lat": 24.999131,
+      "new_lng": 121.591329,
+      "dir": 132.8,
+      "note": "GSV L3 L50 W2: 台北木柵五100-1 GSV L3 RMS 1.38m"
+    },
+    "bfbeff7b7689": {
+      "new_lat": 25.133288,
+      "new_lng": 121.720555,
+      "dir": null,
+      "note": "GSV L3 L50 W2: 基隆麥金路749 GSV L3 pos; undivided 2-lane, lens faces SSW ~215 vs official 西向東 45.1 -> keep bidir dir=null"
+    },
+    "90f84c3a43b0": {
+      "new_lat": 25.017218,
+      "new_lng": 121.548776,
+      "dir": 313.1,
+      "note": "GSV L3 L50 W2: 台北辛亥三157巷 GSV L3 1.1m from official PDF"
+    },
+    "0e08a6cc62a0": {
+      "new_lat": 24.676846,
+      "new_lng": 120.867761,
+      "dir": 223.2,
+      "limit": 60,
+      "note": "GSV L3 L50 W3 (Neon rescue): 苗栗全天×國祥 RMS 0.22m, 2026-06 sign shows limit raised 50->60"
+    },
+    "03f0747dc5a7": {
+      "new_lat": 25.142128,
+      "new_lng": 121.709524,
+      "dir": null,
+      "note": "GSV L3 L50 W3 (Neon rescue): 基隆基金一208巷/135巷 shared raised-median swivel turret pole, RMS 1.12m, keep bidir dir=null"
+    },
+    "d2cbc09f0384": {
+      "exclude": true,
+      "note": "DUP_TWIN of 03f0747dc5a7 (基隆基金一135巷口/208巷口 same physical raised-median swivel pole at 25.142128,121.709524; covered bidir by 03f0747dc5a7)"
+    },
+    "8a6544f2a46c": {
+      "new_lat": 22.558841,
+      "new_lng": 120.427302,
+      "dir": 42.6,
+      "note": "GSV L3 L50 W3 (Neon rescue): 高雄華中南路373 3-lens fixed pole"
+    },
+    "ef4ef93f688d": {
+      "new_lat": 24.743574,
+      "new_lng": 120.959242,
+      "dir": 138.8,
+      "note": "GSV L3 L50 W3: 新竹竹47-1 4.1K RMS 0.20m"
+    },
+    "5953a64c0897": {
+      "new_lat": 22.625723,
+      "new_lng": 120.424221,
+      "dir": 318.6,
+      "note": "GSV L3 L50 W3: 高雄台29 96.5K RMS 0.05m"
+    },
+    "5f75862890ff": {
+      "new_lat": 22.912974,
+      "new_lng": 120.536526,
+      "dir": 318.4,
+      "note": "GSV L3 L50 W3: 高雄美興街232月光山隧道 RMS 0.28m"
+    },
+    "07c501b7c014": {
+      "new_lat": 24.795801,
+      "new_lng": 120.998136,
+      "dir": 312.0,
+      "note": "GSV L3 L50 W3: 新竹光復二×建功 RMS 1.01m"
+    },
+    "0dcd620a94f9": {
+      "new_lat": 22.569059,
+      "new_lng": 120.350112,
+      "dir": 319.3,
+      "note": "GSV L3 L50 W3: 高雄沿海一×宏平"
+    },
+    "5851d69da002": {
+      "new_lat": 22.969333,
+      "new_lng": 120.210033,
+      "dir": 226.5,
+      "note": "GSV L3 L50 W3: 台南中華南×國民 RMS 0.39m"
+    },
+    "7ef1f597695a": {
+      "new_lat": 24.181881,
+      "new_lng": 120.674299,
+      "dir": 49.7,
+      "note": "GSV L3 L50 W4: 台中北屯四平路仁愛公園旁 RMS <0.1m"
+    },
+    "74953e6887ee": {
+      "new_lat": 25.061011,
+      "new_lng": 121.583305,
+      "dir": 50.6,
+      "note": "GSV L3 L50 W4: 台北行善路233 拍車頭 西向東 RMS 0.70m"
+    },
+    "b82ad63e6d47": {
+      "new_lat": 22.870423,
+      "new_lng": 120.54916,
+      "dir": 141.2,
+      "note": "GSV L3 L50 W4: 高雄美濃復興一480"
+    },
+    "e46a6e4001de": {
+      "new_lat": 24.812746,
+      "new_lng": 120.989458,
+      "dir": null,
+      "note": "GSV L3 L50 W4: 新竹中華一284巷 RMS 0.79m; median lens faces SW 232 vs official 西向東 52.3, no 警52 seen -> keep bidir dir=null"
+    },
+    "4c9d0197773a": {
+      "new_lat": 25.156669,
+      "new_lng": 121.695867,
+      "dir": 310.9,
+      "note": "GSV L3 L50 W4: 基隆基金三×武聖"
+    },
+    "17bc4eb2851f": {
+      "new_lat": 24.786411,
+      "new_lng": 121.00837,
+      "dir": null,
+      "note": "GSV L3 L50 W4: 竹科園區一慈雲橋下 RMS 1.03m; undivided 3-lane reversible ramp, lens SW 225 vs official 往東 52.6 -> keep bidir dir=null"
+    },
+    "61353cb71b0a": {
+      "new_lat": 23.655259,
+      "new_lng": 119.586417,
+      "dir": 322.2,
+      "note": "GSV L3 L50 W4: 澎湖澎8瓦硐段 RMS 0.07m"
+    },
+    "09328ea30cae": {
+      "new_lat": 25.0928,
+      "new_lng": 121.699597,
+      "dir": 224.0,
+      "note": "GSV L3 L50 W5 (Neon rescue): 基隆工建西×工建 RMS 0.10m"
+    },
+    "dd6ccfc404ad": {
+      "new_lat": 23.662867,
+      "new_lng": 120.876648,
+      "dir": 322.9,
+      "note": "GSV L3 L50 W5: 南投台21 93.1K×敦福 RMS 0.76m"
+    },
+    "58d4b1d08ebb": {
+      "new_lat": 25.082099,
+      "new_lng": 121.703315,
+      "dir": null,
+      "note": "GSV L3 L50 W5: 基隆明德二台5 20.5K shared raised-median swivel turret pole, RMS 1.25m, keep bidir dir=null"
+    },
+    "7a2c578a8b54": {
+      "exclude": true,
+      "note": "DUP_TWIN of 58d4b1d08ebb (基隆明德二台5 20.5K/20K+422 same physical raised-median swivel pole at 25.082099,121.703315; covered bidir by 58d4b1d08ebb)"
+    },
+    "ad4a03e42e3f": {
+      "new_lat": 24.812759,
+      "new_lng": 121.034924,
+      "dir": 126.6,
+      "note": "GSV L3 L50 W5: 竹北光明六東二×嘉豐南 RMS 0.73m"
+    },
+    "cab6601d9ccf": {
+      "new_lat": 22.887602,
+      "new_lng": 120.423301,
+      "dir": 127.4,
+      "note": "GSV L3 L50 W5: 高雄鹿埔路19 RMS 0.04m"
+    },
+    "c0819d937c33": {
+      "new_lat": 23.094608,
+      "new_lng": 120.22924,
+      "dir": 51.2,
+      "note": "GSV L3 L50 W5: 台南178 7.9K×南134"
+    },
+    "1d1f341c8d3b": {
+      "new_lat": 24.820744,
+      "new_lng": 120.968213,
+      "dir": 227.0,
+      "note": "GSV L3 L50 W5: 新竹武陵196巷/荷蘭村高架 RMS 1.45m"
+    },
+    "7e6bf5a5f415": {
+      "new_lat": 25.088032,
+      "new_lng": 121.695644,
+      "dir": 206.6,
+      "note": "GSV L3 L50 W6 (Neon rescue): 基隆實踐路294巷口 RMS 0.61m"
+    },
+    "44fdbcec5b76": {
+      "new_lat": 25.076153,
+      "new_lng": 121.691798,
+      "dir": 33.2,
+      "note": "GSV L3 L50 W6: 基隆新台五五堵橋頭 RMS 0.30m"
+    },
+    "90726f64c463": {
+      "new_lat": 24.0958,
+      "new_lng": 120.641511,
+      "dir": 305.5,
+      "note": "GSV L3 L50 W6: 台中烏日溪南一×復光二巷 RMS 1.42m"
+    },
+    "497d6e659c08": {
+      "new_lat": 25.157017,
+      "new_lng": 121.695366,
+      "dir": 125.3,
+      "note": "GSV L3 L50 W6: 基隆基金三×武隆 RMS 0.46m (separate pole 63.5m NW of 4c9d)"
+    },
+    "74d599ea4a35": {
+      "new_lat": 23.47952,
+      "new_lng": 120.424617,
+      "dir": 122.8,
+      "note": "GSV L3 L50 W6: 嘉義高鐵大道×四維 RMS 0.29m"
+    },
+    "9baf11600803": {
+      "new_lat": 23.563551,
+      "new_lng": 119.644442,
+      "dir": 55.7,
+      "note": "GSV L3 L50 W6: 澎湖204線林投7.8K RMS 0.31m"
+    },
+    "1bf3dfacbaef": {
+      "new_lat": 24.810872,
+      "new_lng": 120.982648,
+      "dir": 325.2,
+      "note": "GSV L3 L50 W6: 新竹自由×民族 55deg fix (was 270 on cross-street axis)"
+    },
+    "7b1cb058f071": {
+      "new_lat": 24.268844,
+      "new_lng": 120.74992,
+      "dir": 215.1,
+      "note": "GSV L3 L50 W7 (Neon rescue): 台中豐勢×國豐 RMS 0.79m"
+    },
+    "056578edb2b3": {
+      "new_lat": 25.129456,
+      "new_lng": 121.746714,
+      "dir": 301.3,
+      "note": "GSV L3 L50 W7: 基隆信一×義三 RMS 0.19m"
+    },
+    "ca0b11450e34": {
+      "new_lat": 23.582246,
+      "new_lng": 119.636718,
+      "dir": 147.7,
+      "note": "GSV L3 L50 W7: 澎湖202線西溪5K RMS 0.13m"
+    },
+    "65c8245f6d2b": {
+      "new_lat": 22.844992,
+      "new_lng": 120.322831,
+      "dir": 36.0,
+      "note": "GSV L3 L50 W7: 高雄復安×玉庫台19甲 RMS ~0.2m"
+    },
+    "08dc5ac9ea7b": {
+      "new_lat": 25.128165,
+      "new_lng": 121.768644,
+      "dir": 238.5,
+      "note": "GSV L3 L50 W7: 基隆培德路2巷 RMS 0.90m"
+    },
+    "2a5075c0bf57": {
+      "new_lat": 24.68202,
+      "new_lng": 120.95693,
+      "dir": 238.0,
+      "note": "GSV L3 L50 W7: 苗栗124線10.75K RMS 0.29m"
+    },
+    "7be9de34a330": {
+      "new_lat": 24.772131,
+      "new_lng": 121.009483,
+      "dir": null,
+      "note": "GSV L3 L50 W7: 竹科園區三辰鴻加油站對面 RMS <=0.22m; swivel collar + lens SW ~211 vs official 往北 31.3 -> keep bidir dir=null"
+    },
+    "f3eff47afd24": {
+      "new_lat": 24.191915,
+      "new_lng": 120.644293,
+      "dir": 237.8,
+      "note": "GSV L3 L50 W8 (Neon rescue): 台中黎明三×僑大五 RMS 0.51m"
+    },
+    "d7913544814a": {
+      "new_lat": 23.578231,
+      "new_lng": 119.603808,
+      "dir": 210.8,
+      "note": "GSV L3 L50 W8 (Neon rescue): 澎湖203線安宅5.3K pink box"
+    },
+    "5e944a0bb88a": {
+      "new_lat": 24.220842,
+      "new_lng": 120.497861,
+      "dir": null,
+      "note": "GSV L3 L50 W8: 台中中南一6K+222中龍鋼鐵旁 RMS 1.35m; 港務警察總隊官方南北雙向 + 旋轉底座 -> dir=null"
+    },
+    "bd772890e6c2": {
+      "new_lat": 22.590828,
+      "new_lng": 120.342781,
+      "dir": 133.5,
+      "note": "GSV L3 L50 W8: 高雄鳳南一×明學 46.5deg fix RMS 0.97m"
+    },
+    "456583e74850": {
+      "new_lat": 25.014292,
+      "new_lng": 121.39538,
+      "dir": 73.3,
+      "note": "GSV L3 L50 W8: 新北三興路61往樹林 RMS 0.10m"
+    },
+    "26907c05f2cb": {
+      "new_lat": 24.21057,
+      "new_lng": 120.72213,
+      "dir": 11.1,
+      "note": "GSV L3 L50 W8: 台中潭子豐興二3.96K北上 RMS 0.19m"
+    },
+    "996289f6385a": {
+      "new_lat": 23.856227,
+      "new_lng": 120.308719,
+      "dir": null,
+      "note": "GSV L3 L50 W8: 彰化大城南平×上和三 RMS 0.27m; undivided road with 50+警52 on BOTH sides -> keep bidir dir=null"
+    },
+    "d7593147f47e": {
+      "new_lat": 24.76351,
+      "new_lng": 121.1728,
+      "dir": 30.6,
+      "note": "GSV L3 L50 W8: 新竹台3 62.1K"
+    },
+    "8e5fcfd0f835": {
+      "new_lat": 23.008814,
+      "new_lng": 120.233728,
+      "dir": 149.6,
+      "note": "GSV L3 L50 W8: 台南中華×中華二"
+    },
+    "d15145883ba7": {
+      "new_lat": 25.139609,
+      "new_lng": 121.715879,
+      "dir": 301.2,
+      "note": "GSV L3 L50 W8: 基隆基金一5B匝道 shifted 121m ESE RMS 0.59m"
+    },
+    "561a929d6206": {
+      "new_lat": 25.134779,
+      "new_lng": 121.745857,
+      "dir": 30.6,
+      "note": "[CARDINAL] GSV L3 L50 W9 (Neon rescue): 基隆中正×信五 RMS 0.37m"
+    },
+    "9c4ad1feba8a": {
+      "new_lat": 22.829562,
+      "new_lng": 120.263251,
+      "dir": 240.4,
+      "note": "[CARDINAL] GSV L3 L50 W9: 高雄南科聯絡道0.25K RMS 0.15m"
+    },
+    "e2faf60ce04b": {
+      "new_lat": 23.730187,
+      "new_lng": 120.56419,
+      "dir": 119.7,
+      "note": "[CARDINAL] GSV L3 L50 W9: 雲林斗六雲科一×科班 RMS 0.26m"
+    },
+    "32ce2d1643e0": {
+      "new_lat": 25.136331,
+      "new_lng": 121.740943,
+      "dir": 209.8,
+      "note": "[CARDINAL] GSV L3 L50 W9: 基隆中山一×港西 RMS 0.11m"
+    },
+    "3761983286b6": {
+      "new_lat": 25.047706,
+      "new_lng": 121.56845,
+      "dir": 28.6,
+      "note": "[CARDINAL] GSV L3 L50 W9: 台北基隆路一段49 RMS <=0.21m"
+    },
+    "ede6451ebeaa": {
+      "new_lat": 23.214095,
+      "new_lng": 120.307369,
+      "dir": 330.6,
+      "note": "[CARDINAL] GSV L3 L50 W9: 台南台1 302K RMS 1.45m"
+    },
+    "7f1b0628a120": {
+      "new_lat": 22.881768,
+      "new_lng": 120.484697,
+      "dir": 26.4,
+      "note": "[CARDINAL] GSV L3 L50 W9: 高雄旗山中華×延平一 (176549) RMS 0.48m"
+    },
+    "727aa5f2dfd3": {
+      "new_lat": 25.043854,
+      "new_lng": 121.29412,
+      "dir": 332.6,
+      "note": "[CARDINAL][COORD_DRIFT] GSV L3 L50 W10 (Neon rescue): 桃園蘆竹中正路8號前 shifted 40.7m SSE RMS 0.90m"
+    },
+    "f2af9181fab9": {
+      "new_lat": 25.158117,
+      "new_lng": 121.434689,
+      "dir": 294.5,
+      "note": "[CARDINAL] GSV L3 L50 W10 (Neon rescue): 新北八里龍米二×渡船頭 RMS 0.55m"
+    },
+    "8f0c28ffbcd4": {
+      "new_lat": 24.181015,
+      "new_lng": 120.619459,
+      "dir": 118.0,
+      "note": "[CARDINAL][COORD_DRIFT] GSV L3 L50 W10 (Neon rescue): 台中台灣大道四×中工三 shifted 38.3m WNW RMS 0.02m"
+    },
+    "f2c881399d1e": {
+      "new_lat": 22.832971,
+      "new_lng": 120.315477,
+      "dir": 207.8,
+      "note": "[CARDINAL] GSV L3 L50 W10: 高雄嘉峰路高鐵橋下 RMS 0.08m"
+    },
+    "304d9bf70d39": {
+      "new_lat": 22.661689,
+      "new_lng": 120.35793,
+      "dir": 332.7,
+      "note": "[CARDINAL] GSV L3 L50 W10: 高雄鳥松環湖近文前 RMS 0.29m"
+    },
+    "386002368147": {
+      "new_lat": 25.029059,
+      "new_lng": 121.557324,
+      "dir": 26.8,
+      "note": "[CARDINAL] GSV L3 L50 W10: 台北基隆路二段109 RMS 1.26m"
+    },
+    "c5301e23665f": {
+      "new_lat": 23.612049,
+      "new_lng": 119.608845,
+      "dir": 153.8,
+      "note": "[CARDINAL] GSV L3 L50 W10: 澎湖203線中屯9.5K pink box RMS 0.42m"
+    },
+    "da0bd6d80319": {
+      "new_lat": 23.051449,
+      "new_lng": 120.225156,
+      "dir": 117.3,
+      "note": "[CARDINAL][COORD_DRIFT] GSV L3 L50 W11 (Neon rescue): 台南台江大道一×開安 shifted 42.5m WNW RMS 0.23m"
+    },
+    "c5339bb5821a": {
+      "new_lat": 25.103235,
+      "new_lng": 121.726089,
+      "dir": 26.4,
+      "note": "[CARDINAL] GSV L3 L50 W11: 基隆八堵路185巷北上 RMS 0.54m"
+    },
+    "3cacfc894556": {
+      "new_lat": 24.180942,
+      "new_lng": 120.724855,
+      "dir": 296.5,
+      "note": "[CARDINAL] GSV L3 L50 W11: 台中北屯松竹一360 RMS 0.24m"
+    },
+    "4ec636e9afd6": {
+      "new_lat": 22.5564,
+      "new_lng": 120.381251,
+      "dir": 243.3,
+      "note": "[CARDINAL] GSV L3 L50 W11: 高雄小港高坪22×高坪7 RMS 0.06m"
+    },
+    "80f1d3711ed4": {
+      "new_lat": 24.199292,
+      "new_lng": 120.655903,
+      "dir": 333.9,
+      "note": "[CARDINAL][COORD_DRIFT] GSV L3 L50 W11: 台中中清二×環中一 (83881) shifted 41.7m SSE RMS 0.01m"
+    },
+    "607c891cde50": {
+      "new_lat": 24.788194,
+      "new_lng": 120.982552,
+      "dir": 296.1,
+      "note": "[CARDINAL] GSV L3 L50 W11: 新竹寶山路317巷高峰植物園 RMS 0.80m"
+    },
+    "55b28bc15362": {
+      "new_lat": 25.086556,
+      "new_lng": 121.522923,
+      "dir": 334.2,
+      "note": "[CARDINAL] GSV L3 L50 W11: 台北承德四百齡高中 RMS 0.16m"
+    },
+    "c97f8e1b165a": {
+      "new_lat": 25.137728,
+      "new_lng": 121.741101,
+      "dir": 332.8,
+      "note": "[CARDINAL][COORD_DRIFT] GSV L3 L50 W12 (Neon rescue): 基隆中山二36巷 shifted 33.6m SSE"
+    },
+    "958b054bc84a": {
+      "new_lat": 25.138602,
+      "new_lng": 121.740345,
+      "dir": 152.8,
+      "note": "[CARDINAL] GSV L3 L50 W12 (Neon rescue): 基隆中山二65巷 separate pole on SB planted median"
+    },
+    "faaac3a540e3": {
+      "new_lat": 22.720971,
+      "new_lng": 120.312922,
+      "dir": 246.3,
+      "note": "[CARDINAL] GSV L3 L50 W12: 高雄楠梓加昌×瑞屏 RMS 1.10m"
+    },
+    "57fddcfba1de": {
+      "new_lat": 24.048634,
+      "new_lng": 120.430387,
+      "dir": 294.4,
+      "note": "[CARDINAL][COORD_DRIFT] GSV L3 L50 W12: 彰化福興沿海×龍舟 (27969) shifted 30.2m ESE RMS 0.06m"
+    },
+    "94250a943e6a": {
+      "new_lat": 24.190067,
+      "new_lng": 120.612836,
+      "dir": 113.4,
+      "note": "[CARDINAL] GSV L3 L50 W12: 台中西屯三261 RMS 0.08m"
+    },
+    "f11f35f051be": {
+      "new_lat": 23.504252,
+      "new_lng": 120.476735,
+      "dir": 251.2,
+      "note": "[CARDINAL] GSV L3 L50 W12: 嘉義東義路653 RMS 0.15m"
+    },
+    "962ec4a65f6c": {
+      "new_lat": 23.665488,
+      "new_lng": 120.25899,
+      "dir": 156.8,
+      "note": "[CARDINAL] GSV L3 L50 W12: 雲林東勢153×守密街 RMS 0.26m"
+    },
+    "8cec43a894ab": {
+      "new_lat": 25.080499,
+      "new_lng": 121.522255,
+      "dir": 202.3,
+      "note": "[CARDINAL] GSV L3 L50 W12: 台北承德四×通河"
+    },
+    "aa2e1ec3f43f": {
+      "new_lat": 24.171959,
+      "new_lng": 120.621228,
+      "dir": 25.5,
+      "note": "[CARDINAL] GSV L3 L50 W13 (Neon rescue): 台中西屯安和99-38 RMS 0.01m"
+    },
+    "3e9cebb2adf8": {
+      "new_lat": 22.772059,
+      "new_lng": 120.388734,
+      "dir": 66.6,
+      "note": "[CARDINAL] GSV L3 L50 W13 (Neon rescue): 高雄燕巢深興130 RMS 0.42m"
+    },
+    "5f251acfcd0f": {
+      "new_lat": 22.677241,
+      "new_lng": 120.345923,
+      "dir": 68.7,
+      "note": "[CARDINAL] GSV L3 L50 W13: 高雄仁武仁雄×澄仁 RMS 0.14m"
+    },
+    "4f3b8ee42e3d": {
+      "new_lat": 24.834022,
+      "new_lng": 120.944222,
+      "dir": 111.5,
+      "note": "[CARDINAL] GSV L3 L50 W13: 新竹天府一×東大三291巷 RMS 0.34m"
+    },
+    "53c25f1445ec": {
+      "new_lat": 25.141799,
+      "new_lng": 121.738841,
+      "dir": 157.2,
+      "note": "[CARDINAL] GSV L3 L50 W13: 基隆中山二×健民(南向) separate median pole"
+    },
+    "cc143f7ef243": {
+      "new_lat": 25.141188,
+      "new_lng": 121.739239,
+      "dir": 337.5,
+      "note": "[CARDINAL] GSV L3 L50 W13: 基隆中山二×健民(北向) separate median pole"
+    },
+    "9eebf44d5ea2": {
+      "new_lat": 22.65923,
+      "new_lng": 120.275793,
+      "dir": 202.0,
+      "note": "[CARDINAL] GSV L3 L50 W13: 高雄鼓山三×青峰 RMS 0.75m"
+    },
+    "40f3825d87f9": {
+      "new_lat": 25.065086,
+      "new_lng": 121.536524,
+      "dir": 156.4,
+      "note": "[CARDINAL] GSV L3 L50 W13: 台北建國北×農安 (130111) RMS 0.11m"
+    },
+    "360ec6ae518e": {
+      "new_lat": 24.254891,
+      "new_lng": 120.522511,
+      "dir": 291.2,
+      "note": "[CARDINAL] GSV L3 L50 W13: 台中梧棲中二×台灣大道10段"
+    },
+    "d3f84e140e98": {
+      "new_lat": 24.783936,
+      "new_lng": 121.006652,
+      "dir": 13.9,
+      "note": "[CROSS_STREET_AXIS] GSV L3 L50 W13: 竹科園區一×竹村一(北向) 76deg fix (was 90 on cross-street axis), separate south median pole"
+    },
+    "e80c22eeffbc": {
+      "new_lat": 24.784126,
+      "new_lng": 121.006685,
+      "dir": 193.9,
+      "note": "[CROSS_STREET_AXIS] GSV L3 L50 W13: 竹科園區一×竹村一(南向) 76deg fix (was 270 on cross-street axis), separate north median pole"
+    },
+    "e287600482a0": {
+      "new_lat": 23.575867,
+      "new_lng": 119.677263,
+      "dir": 16.8,
+      "note": "[CARDINAL] GSV L3 L50 W13: 澎湖202線菓葉9.9K"
+    },
+    "1ee4fa99fe23": {
+      "new_lat": 24.964924,
+      "new_lng": 121.416269,
+      "dir": 248.8,
+      "note": "[CARDINAL] GSV L3 L50 W14: 新北擺接堡×民權往三峽 RMS 0.04m"
+    },
+    "3081ebef3463": {
+      "new_lat": 25.077822,
+      "new_lng": 121.600295,
+      "dir": 339.3,
+      "note": "[CARDINAL] GSV L3 L50 W14: 台北金湖路200 RMS 0.23m"
+    },
+    "b25f556e6f75": {
+      "new_lat": 24.374179,
+      "new_lng": 120.842826,
+      "dir": 7.5,
+      "note": "[COORD_DRIFT][CARDINAL] GSV L3 L50 W14: 苗栗台3 137.2K栗林國小 shifted 36.6m NNE RMS <0.3m"
+    },
+    "4940c11853e9": {
+      "new_lat": 23.659755,
+      "new_lng": 119.562625,
+      "dir": 110.8,
+      "note": "[CARDINAL] GSV L3 L50 W14: 澎湖203線通梁19.9K tan box RMS 0.015m"
+    },
+    "a851142cb04d": {
+      "new_lat": 22.66,
+      "new_lng": 120.320013,
+      "dir": 73.0,
+      "note": "[CARDINAL] GSV L3 L50 W14: 高雄明誠一528對面 RMS 0.65m"
+    },
+    "cdb196774713": {
+      "new_lat": 25.047657,
+      "new_lng": 121.564011,
+      "dir": 68.9,
+      "note": "[CARDINAL] GSV L3 L50 W14: 台北市民大道五50 RMS 0.84m"
+    },
+    "8c4aa22133bb": {
+      "new_lat": 25.001463,
+      "new_lng": 121.539205,
+      "dir": 159.8,
+      "note": "[CARDINAL] GSV L3 L50 W14: 台北羅斯福五240 RMS <0.5m"
+    },
+    "231620af9efb": {
+      "new_lat": 23.559362,
+      "new_lng": 119.598508,
+      "dir": 294.3,
+      "note": "[CARDINAL] GSV L3 L50 W14: 澎湖204×澎23中正國中 RMS 0.00m"
+    },
+    "25f7a2e06490": {
+      "new_lat": 23.49825,
+      "new_lng": 120.451344,
+      "dir": 339.7,
+      "note": "[CARDINAL][COORD_DRIFT] GSV L3 L50 W15 (Neon rescue, 0.14m RMS): 嘉義忠孝×義教 4-carriageway boulevard; raw snapped to NB slow lane, pole on NB main east divider ~25m upstream of stop line (16.0m WSW); fixed L-arm rear-shot NB 339.7° (L=50)"
+    },
+    "67fda116c5f4": {
+      "new_lat": 25.104275,
+      "new_lng": 121.72622,
+      "dir": 183.7,
+      "note": "[COORD_DRIFT] GSV L3 L50 W15 (Neon rescue, 0.21m RMS): 基隆八堵路185巷口(南下) ~25m upstream of SB stop line (63.5m NNE of raw, separate pole from NB twin c5339bb5821a 116m south); fixed rear-shot SB 183.7° (L=50)"
+    },
+    "c90f615beb2b": {
+      "new_lat": 22.812761,
+      "new_lng": 120.32704,
+      "dir": null,
+      "note": "[BIDIR_UPGRADE][CARDINAL] GSV L3 L50 W15 (0.35-0.69m RMS): 高雄岡山大莊路60巷90號對面 (7.6m SW of raw, axis 9.9°/189.9°); undivided 2-lane road with 50+警52 posted in BOTH directions -> bidirectional fail-safe (dir=null)"
     }
   }
 }

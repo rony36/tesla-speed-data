@@ -295,6 +295,7 @@ print(json.dumps({{"osm_speed_cameras": cams[:10], "osm_addresses": addrs[:10], 
     cmd = [
         "uv",
         "run",
+        "--offline",
         "--project",
         "/home/antigravity/tw-speed-trap/pipeline",
         "--with",
