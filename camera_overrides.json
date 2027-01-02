@@ -1773,6 +1773,30 @@
       "new_lng": 121.579846,
       "dir": null,
       "note": "GSV 2025-10 dual-angle L3 locked (RMS 0.31m, 26.1m WNW): 吉安知卡宣大道×永華二街 無分隔島路邊雙向雷達且雙向皆有60+警52; 依鐵則設dir=null (L=60)"
+    },
+    "7be1ee93e2c8": {
+      "new_lat": 24.742459,
+      "new_lng": 120.908319,
+      "dir": null,
+      "note": "GSV 2026-04/05 dual-angle L3 locked (RMS 0.96m, 18.5m SSE): 新竹中華路六段×五福路一段 中央分隔島圓柱可轉桿＋雙向皆有60+警52＋竹市警局無單向限定; 依鐵則設dir=null (L=60)"
+    },
+    "e36338d1763b": {
+      "new_lat": 24.607557,
+      "new_lng": 120.832148,
+      "dir": 206.2,
+      "note": "GSV 2026-10 dual-angle L3 locked (RMS 0.18m, 10m WNW): 苗栗後龍台13甲線12.4K(新蓮寺) 固定單向北向南拍車尾 axis 206.2° (fixes 180°, L=60)"
+    },
+    "4054a1986fcc": {
+      "new_lat": 24.223034,
+      "new_lng": 120.578563,
+      "dir": 329.5,
+      "note": "GSV 2024-09/2026-01 dual-angle L3 locked (RMS 0.34m, 33.9m SE): 沙鹿臺灣大道七段×晉文路口 中央分隔島固定單向往西北拍車尾 axis 329.5° (fixes 0°, L=60; 84m上游60+警52)"
+    },
+    "67bc82572df2": {
+      "new_lat": 23.94619,
+      "new_lng": 120.56342,
+      "dir": 208.0,
+      "note": "GSV 2024-06/2025-03 dual-angle L3 locked (RMS 0.29m, 14.3m ENE): 員林中山路1段×柳橋東路口 中央分隔島固定單向南向拍車尾 axis 208.0° (fixes 180°, L=60)"
     }
   }
 }
