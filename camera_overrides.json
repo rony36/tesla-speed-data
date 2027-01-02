@@ -3010,6 +3010,66 @@
       "new_lng": 121.212793,
       "dir": 18.0,
       "note": "L3 GSV 2026-11 [G] (flash v1.9, 15 calls, rms=0.169m): fixed non-swivel rear-shot NB pole on 平鎮中豐路一段255號 central median, shifted 32.3m SW, axis=18.0°."
+    },
+    "c9db5d71a211": {
+      "new_lat": 24.142064,
+      "new_lng": 120.589727,
+      "dir": null,
+      "note": "L3 GSV 2025-09 [G] (User-guided Neon lock, 8 calls, 0.036m/0.056m intra-epoch RMS): raised-median swivel-turret ('雙頭怪') pole on 南屯永春南路 (~193m WSW of raw), axis=69.1°, bidirectional dir=null."
+    },
+    "9f2742f3b9c1": {
+      "new_lat": 23.6339,
+      "new_lng": 119.597251,
+      "dir": 358.5,
+      "note": "L3 GSV 2026-05 [G] (flash v1.9, 13 calls, rms=0.572m): Penghu terracotta fixed rear-shot NB pole on 縣道203線講美段12.3K, shifted 3.5m NNE, axis=358.5°."
+    },
+    "0b8fcb2a13af": {
+      "new_lat": 24.172611,
+      "new_lng": 120.660657,
+      "dir": 161.2,
+      "note": "L3 GSV 2025-10 [G] (flash v1.9, 15 calls, rms=0.244m): fixed rear-shot SB pole on 西屯河南路二段×長安路二段 median, shifted 5.0m N, axis=161.2°."
+    },
+    "c253f843c1ed": {
+      "new_lat": 23.649531,
+      "new_lng": 119.5995,
+      "dir": 192.1,
+      "note": "L3 GSV 2026-05 [G] (flash v1.9, 15 calls, rms=1.013m): Penghu tan/khaki fixed rear-shot SB pole on 縣道203線港子段14K, shifted 2.5m N, axis=192.1°."
+    },
+    "36c8855a078d": {
+      "new_lat": 24.220461,
+      "new_lng": 120.615093,
+      "dir": 150.9,
+      "note": "L3 GSV 2025-12 [G] (flash v1.9, 12 calls, rms=1.18m): fixed rear-shot SB pole on 大雅東大路二段×月祥路 median, shifted 43.0m NNW, dir=150.9° (-29.1° fix)."
+    },
+    "85bf5152d21c": {
+      "new_lat": 25.094372,
+      "new_lng": 121.25005,
+      "dir": 345.6,
+      "note": "L3 GSV 2026-07 [G] (Neon rescue #31, 16 calls, rms=0.406m): fixed rear-shot NB pole + downstream flash pole on 大園三民路一段(復興空廚前) median, shifted 57.5m SSE, axis=345.6°."
+    },
+    "8b20a0c25d5f": {
+      "new_lat": 23.552423,
+      "new_lng": 119.610578,
+      "dir": 190.3,
+      "note": "L3 GSV 2026-05 [G] (flash v1.9, 13 calls, rms=0.677m): Penghu tan/khaki fixed rear-shot SB pole on 縣道201線興仁岔路口 island, shifted 6.0m SSE, axis=190.3°."
+    },
+    "012adf4e478a": {
+      "new_lat": 24.183328,
+      "new_lng": 120.68619,
+      "dir": 0.7,
+      "note": "L3 GSV 2025-10 [G] (flash v1.9, 15 calls, rms=0.167m): fixed L-arm rear-shot NB pole on 北屯崇德路×崇德八路 median, shifted 7.7m NW, axis=0.7°."
+    },
+    "318fd7fb21a3": {
+      "new_lat": 24.209296,
+      "new_lng": 120.721663,
+      "dir": 187.4,
+      "note": "L3 GSV 2025-12 [G] (flash v1.9, 16 calls, rms=0.067m): low-mount fixed rear-shot SB pole on 潭子豐興路二段(中89線4.2K) west curb, shifted 8.5m NW, axis=187.4°."
+    },
+    "8df163eaebf4": {
+      "new_lat": 23.584165,
+      "new_lng": 119.656843,
+      "dir": 76.9,
+      "note": "L3 GSV 2026-05 [G] (flash v1.9, 16 calls, rms=0.143m): Penghu dusty-pink fixed rear-shot EB pole on 縣道202線湖西段7.1k south curb, shifted 5.7m NE, axis=76.9°."
     }
   }
 }
