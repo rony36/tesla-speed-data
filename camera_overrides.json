@@ -2578,6 +2578,30 @@
       "new_lng": 120.32704,
       "dir": null,
       "note": "[BIDIR_UPGRADE][CARDINAL] GSV L3 L50 W15 (0.35-0.69m RMS): 高雄岡山大莊路60巷90號對面 (7.6m SW of raw, axis 9.9°/189.9°); undivided 2-lane road with 50+警52 posted in BOTH directions -> bidirectional fail-safe (dir=null)"
+    },
+    "09ce71b806f6": {
+      "new_lat": 25.000107,
+      "new_lng": 121.621436,
+      "dir": 77.0,
+      "note": "GSV 2025-01/11 dual-angle L3 locked (RMS 0.84m): 深坑106乙文山路2段喜樂橋頭 中央分隔島固定單向往石碇拍車尾 axis 77.0° (fixes 90°, L=60; 西行無警52)"
+    },
+    "491696413cb5": {
+      "new_lat": 24.111069,
+      "new_lng": 120.648388,
+      "dir": 249.8,
+      "note": "GSV 2025-10/12 dual-angle L3 locked (RMS 0.45m): 臺中南區復興路一段129號前 中央分隔島固定單向東向西拍車尾 axis 249.8° (fixes 270°, L=60)"
+    },
+    "39fbb500604f": {
+      "new_lat": 24.324495,
+      "new_lng": 120.823724,
+      "dir": 159.1,
+      "note": "GSV 2026-11 dual-angle L3 locked (RMS 0.23m, 16.9m SSW): 苗栗卓蘭台3線146.8K豐田國小旁 西側路邊固定單向北向南拍車尾 axis 159.1° (fixes 180°, L=60; 僅南下有警52)"
+    },
+    "c16bc1f5ffa2": {
+      "new_lat": 23.978243,
+      "new_lng": 120.571493,
+      "dir": 339.6,
+      "note": "GSV 2024-04/06 dual-angle L3 locked (RMS 0.69m, 12.8m SSW): 彰化大村中山路1段×美港路口 中央分隔島固定單向北向拍車尾 axis 339.6° (fixes 0°, L=60)"
     }
   }
 }
