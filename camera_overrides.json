@@ -3460,6 +3460,36 @@
       "new_lng": 121.511759,
       "dir": 120.1,
       "note": "L3 GSV 2025-05 [G] (flash v1.9, 15 calls, rms=0.052m): fixed L-arm rear-shot ESE pole on 台北和平西路寧波西街口 median, axis=120.1° (+30.1° fix)."
+    },
+    "e5bf69f0c086": {
+      "new_lat": 25.054706,
+      "new_lng": 121.522766,
+      "dir": 2.4,
+      "note": "L3 GSV 2025-02 [G] + 2026-11 [CAoS] (Neon rescue #41, 14 calls, rms=0.108m): fixed L-arm rear-shot NB pole on 台北中山北路2段長春路口 east median, axis=2.4°."
+    },
+    "2dc754e4db8c": {
+      "new_lat": 22.997107,
+      "new_lng": 120.224246,
+      "dir": 183.4,
+      "note": "L3 GSV 2024-11/2025-01/02 [G] (flash v1.9, 15 calls, rms=0.125m): fixed rear-shot SB pole on 台南林森路二段後甲國中 median (-117.6m SSW of raw), axis=183.4°."
+    },
+    "6fd973ce6088": {
+      "new_lat": 22.923608,
+      "new_lng": 120.184833,
+      "dir": 187.8,
+      "note": "L3 GSV 2026-05 [G] (flash v1.9, 15 calls, rms=0.609m): fixed rear-shot SB pole on 台南明興路×1312巷 west curb (+15.8m NNE), axis=187.8°."
+    },
+    "064fd20cf5fe": {
+      "new_lat": 22.98316,
+      "new_lng": 120.177075,
+      "dir": 100.3,
+      "note": "L3 GSV 2025-02/05 [G] (flash v1.9, 16 calls, rms=0.702m): fixed L-arm rear-shot EB pole on 台南健康路三段×文平路 median (-13.1m WNW), axis=100.3°."
+    },
+    "629c16770e36": {
+      "new_lat": 22.967919,
+      "new_lng": 120.357245,
+      "dir": 275.2,
+      "note": "L3 GSV 2025-03 [G] (flash v1.9, 16 calls, rms=0.545m): low-mount fixed rear-shot WB pole on 台南市道182線中正路×南屏路 median, axis=275.2°."
     }
   }
 }
