@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T12:40:47Z",
+  "updated_at": "2027-01-02T12:54:42Z",
   "source_repo": "rony36/tw-speed-trap",
   "upstream_repo": "gde-pass/tw-speed-trap",
   "source_license": "MIT",
@@ -8,9 +8,9 @@
   "section_count": 192,
   "red_light_count": 710,
   "tech_count": 362,
-  "overrides_applied": 536,
+  "overrides_applied": 546,
   "excluded_by_lane": 5,
   "excluded_by_override": 41,
-  "sha256": "716ce9fbc3dbc8c53654e8f30edac527059d99437fe1e411f077c55eb1563abf",
+  "sha256": "5df3cda3e4be9994d84809dbd7eeb00519804e0902593afac2323fe0869508c5",
   "data_url": "https://raw.githubusercontent.com/rony36/tesla-speed-data/main/tw_speed_cameras.json"
 }
