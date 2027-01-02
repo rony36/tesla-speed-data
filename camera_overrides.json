@@ -2790,6 +2790,60 @@
       "new_lng": 121.553294,
       "dir": 81.9,
       "note": "GSV L3 L50 W19 (0.15m RMS): 新店北宜二82巷口(往坪林) south curb; fixed L-arm rear-shot EB 81.9° (50+警52 verified)"
+    },
+    "d2e0e3ccb50c": {
+      "new_lat": 25.03449,
+      "new_lng": 121.476399,
+      "dir": 220.5,
+      "note": "[COORD_DRIFT][CROSS_STREET_AXIS] GSV L3 L50 W20 (Neon rescue, 0.44m RMS): 板橋華江橋下坡(往板橋) raised median ~25m upstream of 長江路 (297.7m SW of raw, 49.5° fix 270->220.5°); fixed rear-shot SW 220.5°"
+    },
+    "addb69504537": {
+      "new_lat": 25.056636,
+      "new_lng": 121.401737,
+      "dir": 110.8,
+      "note": "[CARDINAL] GSV L3 L50 W20 (Neon rescue, 0.49m RMS): 泰山大科路331-6號旁(往新莊) south curb behind utility pole; fixed L-arm rear-shot ESE 110.8° (note: pavement 40 seen vs NTPC 50)"
+    },
+    "240c353c376b": {
+      "new_lat": 24.781909,
+      "new_lng": 121.001438,
+      "dir": 104.9,
+      "note": "[CARDINAL] GSV L3 L50 W20 (0.60m RMS): 竹科新安×展業一 raised median ~20m upstream of stop line (11.8m WSW of raw); fixed rear-shot ESE 104.9°"
+    },
+    "db769d442eb2": {
+      "new_lat": 24.984815,
+      "new_lng": 121.540828,
+      "dir": 157.7,
+      "note": "[CARDINAL] GSV L3 L50 W20 (0.24m RMS): 新店北新三×順安(往新店) raised median; 22.3° fix (180->157.7°), fixed rear-shot SSE 157.7°"
+    },
+    "dd6863fbd5b0": {
+      "new_lat": 24.92671,
+      "new_lng": 121.371835,
+      "dir": 17.5,
+      "note": "[CARDINAL] GSV L3 L50 W20 (0.35m RMS): 三峽中正一×大同(往復興路) raised median; fixed L-arm rear-shot NNE 17.5° (50+警52 verified)"
+    },
+    "f155791f9e67": {
+      "new_lat": 25.017984,
+      "new_lng": 121.948908,
+      "dir": 253.4,
+      "note": "[CARDINAL][COORD_DRIFT] GSV L3 L50 W20 (0.32m RMS): 貢寮東興街42號前(往瑞芳) north curb (19.4m WSW of raw); fixed L-arm rear-shot WSW 253.4° (50+警52 verified)"
+    },
+    "dd09eb6b0e19": {
+      "new_lat": 24.920148,
+      "new_lng": 121.369408,
+      "dir": 261.9,
+      "note": "GSV L3 L50 W20 (0.11m RMS): 三峽中正一524號旁(往大溪) north curb; fixed rear-shot W 261.9° (50+前有測速照相 gantry verified)"
+    },
+    "fe79f1c24e28": {
+      "new_lat": 24.957049,
+      "new_lng": 121.361245,
+      "dir": 89.2,
+      "note": "GSV L3 L50 W20 (0.50m RMS): 鶯歌中正一426號前(往樹林) south curb; fixed L-arm rear-shot E 89.2° (50 pavement verified)"
+    },
+    "494397ee00bc": {
+      "new_lat": 24.770689,
+      "new_lng": 121.026671,
+      "dir": 349.1,
+      "note": "[COORD_DRIFT] GSV L3 L50 W20 (0.004m RMS): 竹科力行×世界先進便道 raised median nose (16.5m SE of raw); fixed rear-shot NNW 349.1°"
     }
   }
 }
