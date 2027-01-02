@@ -2892,6 +2892,12 @@
       "new_lng": 121.006322,
       "dir": 1.6,
       "note": "[COORD_DRIFT] GSV L3 L50 W21 (0.072m RMS): 竹科新安×園區一 raised central median (40.5m S of raw); fixed rear-shot NB 1.6°"
+    },
+    "fe1baf3abaee": {
+      "new_lat": 25.12742,
+      "new_lng": 121.732402,
+      "dir": 33.4,
+      "note": "[COORD_DRIFT][CARDINAL] GSV L3 L50 User-guided Neon lock (0.48m RMS): 基隆安樂路一段167號(崇德街口) SE curb arcade edge ~22m SW of stop line (126.7m SW of raw); fixed L-arm rear-shot NE 33.4° (50+警52 at 280號 verified)"
     }
   }
 }
