@@ -2749,6 +2749,60 @@
       "new_lng": 120.21991,
       "dir": 257.3,
       "note": "GSV 2026-06 dual-angle L3 locked (RMS 0.52m, 11.5m NW): 臺南麻豆176線16.9K麻豆口路口 中央分隔島固定單向西向拍車尾 axis 257.3° (fixes 270°, L=60; 東行無警52)"
+    },
+    "1b521b7ecb46": {
+      "new_lat": 23.696823,
+      "new_lng": 120.537636,
+      "dir": 79.0,
+      "note": "GSV 2024-07 dual-angle L3 locked (16m E): 斗六大學路×中山路口 中央分隔島固定單向西向東拍車尾 axis 79.0° (fixes 90°, L=60; 僅東行有60+警52)"
+    },
+    "95369bd5bed5": {
+      "new_lat": 24.20356,
+      "new_lng": 120.61087,
+      "dir": 12.4,
+      "note": "GSV 2025-12 dual-angle L3 locked (err <=0.57m): 西屯東大路一段×科園路口快車道 快慢分隔島固定單向南往北拍車尾 axis 12.4° (fixes 0°, L=60; 僅北上有60+警52)"
+    },
+    "4df7a400bec9": {
+      "new_lat": 24.57879,
+      "new_lng": 120.803801,
+      "dir": 286.8,
+      "note": "GSV 2026-04/08 dual-angle L3 locked (RMS 1.20m): 苗栗新川里柑園5號前處 北側路邊固定單向東向西拍車尾 axis 286.8° (fixes 270°, L=60; 對向無警52)"
+    },
+    "339a5724b903": {
+      "new_lat": 25.07901,
+      "new_lng": 121.508285,
+      "dir": 169.2,
+      "note": "GSV 2025-04 dual-angle L3 locked (RMS 0.81m): 臺北環河北路近敦煌路 平面中央分隔島固定單向北向南拍車尾 axis 169.2° (fixes 180°, L=60; 僅南下有60+警52)"
+    },
+    "b4a2641fa767": {
+      "new_lat": 23.04589,
+      "new_lng": 120.188506,
+      "dir": 10.8,
+      "note": "GSV 2025-05 dual-angle L3 locked (RMS 0.04m, 10.8m E): 臺南安吉路-安中路口 東側人行道固定單向北向拍車尾 axis 10.8° (fixes 0°, L=60; 僅北上有測速警告牌)"
+    },
+    "6cb7861f2f18": {
+      "new_lat": 24.780932,
+      "new_lng": 120.919132,
+      "dir": null,
+      "note": "GSV 2026-03/04 dual-angle L3 locked (RMS 1.34m, 19.4m SSW): 新竹中華路五段320巷口 中央分隔島圓柱可轉座＋竹市警局官網無單向限定; 依鐵則設dir=null (L=60)"
+    },
+    "f90fe8dd60b8": {
+      "new_lat": 22.743447,
+      "new_lng": 120.316918,
+      "dir": 167.4,
+      "note": "GSV 2024-07/2026-03 dual-angle L3 locked (RMS 1.31m): 橋頭成功南路×經武路口 中央分隔島固定單向北向南拍車尾 axis 167.4° (fixes 180°, L=60; 僅南下有60+警52)"
+    },
+    "0ec9938c97f0": {
+      "new_lat": 22.961849,
+      "new_lng": 120.192988,
+      "dir": 258.1,
+      "note": "GSV 2025-02 dual-angle L3 locked (RMS 0.87m, 48m E): 臺南中華南路-德興路口 中央分隔島固定單向西向拍車尾 axis 258.1° (fixes 270°, L=60; 東行無警52)"
+    },
+    "7406b901e116": {
+      "new_lat": 23.888126,
+      "new_lng": 120.48717,
+      "dir": 101.3,
+      "note": "GSV 2025-03 dual-angle L3 locked (RMS 1.27m, 20.1m W): 彰化埤頭斗苑東路313號前 南側固定懸臂單向東向拍車尾 axis 101.3° (fixes 90°, L=60; 彰化警局#49明列東向)"
     }
   }
 }
