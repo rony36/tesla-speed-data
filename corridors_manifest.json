@@ -1,0 +1,17 @@
+{
+  "updated_at": "2027-01-02T02:37:20Z",
+  "corridor_count": 278,
+  "mainline_segments": 17937,
+  "ramp_count": 5236,
+  "ramp_breakdown": {
+    "ic_sep0": 748,
+    "ic_sep1": 945,
+    "off_sep0": 799,
+    "off_sep1": 1167,
+    "on_sep0": 715,
+    "on_sep1": 862
+  },
+  "bytes": 1177195,
+  "sha256": "79d726f7ea4ccc170721a194939e5b0162e8f9d1ef06ce0243a9c50888421759",
+  "data_url": "https://raw.githubusercontent.com/rony36/tesla-speed-data/main/tw_elevated_corridors.json"
+}

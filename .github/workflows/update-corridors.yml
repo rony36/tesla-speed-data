@@ -1,0 +1,40 @@
+name: Update Taiwan Elevated Corridors Data
+
+on:
+  schedule:
+    # Monthly on the 1st at 04:40 Taiwan time (20:40 UTC on previous day / 20:40 UTC on 1st)
+    - cron: "40 20 1 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install pyosmium
+        run: pip install --no-cache-dir osmium
+
+      - name: Extract Taiwan elevated corridors and ramps from Geofabrik OSM
+        run: python3 scripts/update_elevated_corridors.py --pbf /tmp/taiwan-latest.osm.pbf
+
+      - name: Commit updated dataset if changed
+        run: |
+          if git diff --quiet tw_elevated_corridors.json && [ -f tw_elevated_corridors.json ]; then
+            echo "No corridor dataset changes detected."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add tw_elevated_corridors.json corridors_manifest.json
+          git commit -m "Auto-update elevated corridors dataset ($(date -u +%Y-%m-%d))"
+          git push
