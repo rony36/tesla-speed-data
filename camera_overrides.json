@@ -3172,6 +3172,54 @@
       "new_lng": 120.627269,
       "dir": 92.4,
       "note": "L3 GSV 2025-10/2026-11 [G] (flash v1.9, 15 calls, rms=0.036m): fixed L-arm rear-shot EB pole on 南屯向上路三段418號 median, axis=92.4°."
+    },
+    "bbbbbfdae1bd": {
+      "new_lat": 25.102679,
+      "new_lng": 121.739564,
+      "dir": 100.1,
+      "note": "L3 GSV 2025-06 [G] (User-guided Neon lock, 9 calls, rms=0.106m): low-mount fixed L-arm rear-shot EB pole on 基隆源遠路76號 south curb, axis=100.1°."
+    },
+    "76e5379e83f8": {
+      "new_lat": 24.154274,
+      "new_lng": 120.716798,
+      "dir": 201.4,
+      "note": "L3 GSV 2025-12 [G] (Neon 7-call finish, rms=0.05m): fixed L-arm rear-shot SB pole on 太平環中東路三段 inner SB surface median under 台74, axis=201.4° (+21.4° fix)."
+    },
+    "a7125c13b2b5": {
+      "new_lat": 24.164875,
+      "new_lng": 120.618449,
+      "dir": 189.1,
+      "note": "L3 GSV 2025-12 [G] (flash v1.9, 12 calls, rms=0.032m): fixed L-arm rear-shot SB pole on 西屯安和路41之8號 west curb (-20.5m SSW, 50+警52 verified), axis=189.1°."
+    },
+    "b9785f18cb65": {
+      "new_lat": 24.140115,
+      "new_lng": 120.664401,
+      "dir": null,
+      "note": "L3 GSV 2024-10/2025-09 [G] (flash v1.9, 16 calls, rms=0.788m): 五權西路一段 median pole (+31.6m E), lens+strobe face W (~271°) vs official dir=90° (180° conflict), fail-safe dir=null."
+    },
+    "9f95dd9416ea": {
+      "new_lat": 24.240375,
+      "new_lng": 120.614597,
+      "dir": null,
+      "note": "L3 GSV 2024-09/2025-12 [G] (flash v1.9, 16 calls, rms=0.379m): 沙鹿東大路二段1507號 median pole (cylindrical top-collar, lens faces N 10.4° vs official SB 190.4°), fail-safe dir=null."
+    },
+    "a4d8215731e5": {
+      "new_lat": 24.140028,
+      "new_lng": 120.64644,
+      "dir": null,
+      "note": "L3 GSV 2024-10/2025-11 [G] (flash v1.9, 16 calls, rms=1.453m): 南屯五權西路二段×文心路 median mast (-91.7m W) with 4 opposing E+W cameras, bidirectional dir=null."
+    },
+    "a808f0d2af50": {
+      "new_lat": 24.171744,
+      "new_lng": 120.689311,
+      "dir": 276.9,
+      "note": "L3 GSV 2025-12 [G] (flash v1.9, 16 calls, rms=0.284m): fixed rear-shot WB pole on 文心路四段715號 median under MRT pier, axis=276.9°."
+    },
+    "a4a40559223c": {
+      "new_lat": 24.140984,
+      "new_lng": 120.713652,
+      "dir": 346.9,
+      "note": "L3 GSV 2024-07/08 [G] (flash v1.9, 16 calls, rms=0.736m): fixed rear-shot NB pole on 太平市民大道一段×溪洲西路 median (-35.4m SSE), axis=346.9°."
     }
   }
 }
