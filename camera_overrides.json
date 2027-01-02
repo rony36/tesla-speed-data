@@ -2910,6 +2910,12 @@
       "new_lng": 120.938058,
       "dir": 196.9,
       "note": "[COORD_DRIFT][CARDINAL] GSV L3 L50 User-guided Neon lock (0.36m RMS): 新竹香山五福路二段120巷口(112號) west curb behind twin utility poles (60.3m SSW of raw); fixed L-arm rear-shot SSW 196.9°"
+    },
+    "76d67c530782": {
+      "new_lat": 24.238008,
+      "new_lng": 120.703566,
+      "dir": null,
+      "note": "[BIDIR_UPGRADE][COORD_DRIFT] GSV L3 L50 User-guided Neon lock (0.51m RMS): 豐原大道一段573號(西勢路口) raised median (54.3m SSE of raw); 2024/2025 GSV lens+overhead arm+50+警52 all face NW 323.2° (東往西), conflicting 180° with gov.tw 西往東 -> bidirectional fail-safe"
     }
   }
 }
