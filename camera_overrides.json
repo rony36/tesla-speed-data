@@ -1867,6 +1867,60 @@
     "3d79afffe0bb": {
       "dir": 156.9,
       "note": "GSV 2025-06/08 verified overhead 2SPC #10 tech-enforcement cantilever gantry + inductive loops at 南科北路×南科七路口 (no traditional radar pole); aligned SB dir 180°->156.9° (L=60)"
+    },
+    "14900d6fefc4": {
+      "new_lat": 25.02853,
+      "new_lng": 121.830059,
+      "dir": 64.0,
+      "note": "GSV 2026-09 dual-angle L3 locked (RMS 0.18m): 雙溪台2丙線17K 固定單向往雙溪拍車尾 axis 64.0° (fixes 45°, L=60; 僅往雙溪有60+警52)"
+    },
+    "dd038bb026ef": {
+      "new_lat": 22.943351,
+      "new_lng": 120.508509,
+      "dir": null,
+      "note": "GSV 2025-04/05 dual-angle L3 locked (RMS 0.87m): 旗山台29線旗甲路三段58K+274 無分隔島兩線道且南北雙向-195m/+145m皆有60+警52; 依鐵則設dir=null (L=60)"
+    },
+    "bb6a148d6af2": {
+      "new_lat": 23.114706,
+      "new_lng": 120.274956,
+      "dir": 156.8,
+      "note": "GSV 2025-06/08 dual-angle L3 locked (RMS 0.30m): 臺南南科北路×南科八路口 中央分隔島固定單向南向拍車尾 axis 156.8° (fixes 180°, L=60; 上游230m有60+警52)"
+    },
+    "be153521f076": {
+      "new_lat": 24.443588,
+      "new_lng": 120.648176,
+      "dir": null,
+      "note": "GSV 2026-04 dual-angle L3 locked (RMS 1.27m, 12.3m NNW): 苗栗台1線140.8K臨海路口 苗栗警局新表改列南北雙向＋中央分隔島可轉式圓柱座＋雙向60+警52; 依鐵則設dir=null (L=60)"
+    },
+    "dfefb83a1109": {
+      "new_lat": 24.252136,
+      "new_lng": 120.520911,
+      "dir": null,
+      "note": "GSV 2022-08/2026-01/02 dual-angle L3 locked (RMS 1.38m, 15.2m SSE): 臺中港中二路3k+587建新物流旁 臺中港警官網明列南北雙向＋中央分隔島可轉座＋雙向60+警52; 依鐵則設dir=null (L=60)"
+    },
+    "81bb94854d91": {
+      "new_lat": 22.91338,
+      "new_lng": 120.493367,
+      "dir": null,
+      "note": "GSV 2025-04 dual-angle L3 locked (RMS 0.11m): 旗山旗甲路一段圓潭橋前 無分隔島兩線道且對向圓潭橋東側立有60+警52; 依鐵則設dir=null (L=60)"
+    },
+    "52e0b7dca093": {
+      "new_lat": 25.1303,
+      "new_lng": 121.496725,
+      "dir": 337.2,
+      "note": "GSV 2025-03 dual-angle L3 locked (RMS 0.54m, 12.4m WNW): 臺北大業路412號前 中央分隔島固定單向南向北拍車尾 axis 337.2° (fixes 0°, L=60; 僅北上有60+警52)"
+    },
+    "c5d9f2ed2e4e": {
+      "new_lat": 24.18639,
+      "new_lng": 120.58521,
+      "dir": 115.6,
+      "note": "GSV 2024-09 dual-angle L3 locked (89.8m WNW): 龍井臺灣大道五段×遊園南路口 東海別墅BRT旁中央分隔島固定單向西往東拍車尾 axis 115.6° (fixes 90°, L=60)"
+    },
+    "5e42388fd739": {
+      "new_lat": 24.182531,
+      "new_lng": 120.701941,
+      "dir": 186.5,
+      "note": "GSV 2025-12 dual-angle L3 locked (104.5m NNE): 北屯北屯路×松竹路口 中央分隔島固定單向往市區拍車尾 axis 186.5° (fixes 180°, L=60)"
     }
   }
 }
