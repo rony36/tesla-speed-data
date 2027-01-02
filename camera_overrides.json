@@ -2916,6 +2916,40 @@
       "new_lng": 120.703566,
       "dir": null,
       "note": "[BIDIR_UPGRADE][COORD_DRIFT] GSV L3 L50 User-guided Neon lock (0.51m RMS): 豐原大道一段573號(西勢路口) raised median (54.3m SSE of raw); 2024/2025 GSV lens+overhead arm+50+警52 all face NW 323.2° (東往西), conflicting 180° with gov.tw 西往東 -> bidirectional fail-safe"
+    },
+    "dba84ea8f101": {
+      "new_lat": 23.308798,
+      "new_lng": 120.325729,
+      "dir": 30.4,
+      "note": "[CARDINAL][COORD_DRIFT] GSV L3 L50 User-guided Neon lock (0.28m RMS): 臺南台1線290.3K×東山路 raised yellow-black central median (12.1m S of raw); fixed rear-shot NNE 30.4° (50+警52 verified)"
+    },
+    "d6f911a92439": {
+      "new_lat": 23.477233,
+      "new_lng": 120.430912,
+      "dir": 330.3,
+      "note": "[CROSS_STREET_AXIS] GSV L3 L50 User-guided Neon lock (0.77m RMS): 嘉義高鐵大道×福義街 east fast/slow grass divider; 60.3° fix (raw 270.0° -> true NNW 330.3° fixed rear-shot)"
+    },
+    "62c9d12ab1de": {
+      "new_lat": 22.884402,
+      "new_lng": 120.471944,
+      "dir": 135.9,
+      "note": "[COORD_DRIFT][CROSS_STREET_AXIS] GSV L3 L50 User-guided Neon lock (0.73m RMS): 高雄台28線29.2K(旗山濟元宮北) SW curb (155m NW of raw, 45.9° fix 90->135.9°); fixed L-arm rear-shot SE 135.9°"
+    },
+    "91ec99404fdc": {
+      "new_lat": 23.584559,
+      "new_lng": 119.608175,
+      "dir": 32.0,
+      "note": "[CARDINAL] GSV L3 L50 User-guided Neon lock (0.13m RMS): 澎湖203線許家段6.1K east curb dusty-pink camouflage pole; fixed rear-shot NNE 32.0° (50+警52 verified)"
+    },
+    "527c430ebba3": {
+      "new_lat": 23.491528,
+      "new_lng": 121.396753,
+      "dir": null,
+      "note": "[BIDIR_UPGRADE][COORD_DRIFT] GSV L3 L50 User-guided Neon lock (0.44m RMS): 花蓮193線88.15K/89.12K north shoulder single bidirectional cylindrical-collar pole (75m ESE of raw, dual 50+警52 bracketing); merged paired 9b89f4ac6721 -> dir=null"
+    },
+    "9b89f4ac6721": {
+      "exclude": true,
+      "note": "[SWIVEL_DUP] DUP_TWIN of 527c430ebba3 (花蓮193線88.15K/89.12K same single bidirectional curbside pole at 23.491528,121.396753; covered bidir by 527c430ebba3)"
     }
   }
 }
