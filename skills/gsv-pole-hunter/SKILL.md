@@ -2,7 +2,7 @@
 name: gsv-pole-hunter
 description: Autonomous, iterative Google Street View speed-camera pole hunting protocol for Taiwan (`rony36/tesla-speed-data`). Use whenever dispatching or running a hunter subagent to locate an exact physical speed-camera pole, compute its true OSM road axis, and prove its enforced direction with dual-angle Street View verification (`L3`) using `scripts/gsv_hunter.py`.
 ---
-# GSV Pole Hunter (v1.7 — Tunable Subagent Skill)
+# GSV Pole Hunter (v1.8 — Tunable Subagent Skill)
 
 Autonomous Street View hunting SOP for locating Taiwan speed-camera poles (`fixed`, `red_light`, `tech`) accurately in ONE pass with zero guesswork.
 
@@ -64,12 +64,16 @@ Run `gsv_hunter.py probe` along the resolved road axis (`--range 150 --step 25 -
 4. **Rule: Mandatory `NO_POLE_FOUND` / `SIGN_ONLY` Gate**:
    - Before returning `NO_POLE_FOUND` or `SIGN_ONLY`, confirm you inspected **BOTH curbs** from **BOTH forward AND reverse** directions PLUS **perpendicular (`axis ± 90°`) shots at the resolved anchor** at `fov ≥ 70` with zero truck/bus occlusion (using `[CAoS]` if `[G]` is vehicle-blocked), AND checked pre-construction imagery when active roadwork/hoarding appears.
 
-### Phase 3 — Mandatory Dual-Angle Anti-Flip Lock (`zoom` / `shot`) & 3-Step Geometry Proof
+### Phase 3 — Mandatory Dual-Angle Anti-Flip Lock (`zoom` / `shot`) & Standardized Geometry Proof
 **NEVER declare a pole's direction from a single backlit or frontal shot!**
 1. Take opposing upstream + downstream `[G]` shots (`fov=25–35`) PLUS **1 close perpendicular side-profile shot (`fov=45–55`)** for sub-meter triangulation (`< 1 m` RMS) and unmistakable visor vs backplate + mounting type (fixed L-arm vs cylindrical swivel collar).
-2. Verify all **3 Geometry Steps**:
-   - **Step 1 (Landmark & Pano Bearing)**: Pano coords, dates, `[G]`/`[CAoS]`, headings, landmarks, triangulated `(new_lat, new_lng)` to ±2 m.
-   - **Step 2 (Traffic Flow on Each Carriageway)**: Lane arrows, upright/upside-down pavement text (`50`/`禁行機車`), vehicle orientation, and `警 52` on upstream approach(es).
+2. **Standardized Triangulation & Road-Tangent Axis CLI (v1.8 — Mandatory, Zero Hand-Rolled Math)**:
+   - **Pole coordinates (`triangulate`)**: Run `python3 scripts/gsv_hunter.py triangulate --ray lat,lng,bearing ...` (or `--ray lat,lng,hdg,fov,x_px[,640]` to auto-convert pixel offset via exact pinhole projection) across 3+ `[G]` panos. Verify `rms_m < 2.0` (target `< 1.0`) and all rays have `"forward": true`.
+   - **True road axis (`axis`)**: NEVER take a single Street View car heading (a single car frame may be swerving/lane-changing). Instead, run `python3 scripts/gsv_hunter.py axis --pt lat,lng --pt lat,lng ...` using **3+ ordered same-carriageway `[G]` pano coordinates spanning ±20–40 m around the pole** along traffic flow, and cross-check against OSM. On S-bends or when OSM snaps to a cross-alley (`fd92`, `f0ac`), the continuous same-carriageway `[G]` pano-chain tangent is authoritative.
+   - **Optical-Ray Sanity Check**: Standing **downstream** looking **upstream** (`hdg ≈ opp_dir`) and seeing the **front lens** proves the box points **downstream** (`enforced_dir`, rear-shooting `拍車尾`). Never confuse camera viewing heading with box pointing direction!
+3. Verify all **3 Geometry Steps**:
+   - **Step 1 (Landmark & Pano Bearing)**: Pano coords, dates, `[G]`/`[CAoS]`, headings, landmarks, `triangulate` output `(new_lat, new_lng)` + `rms_m`.
+   - **Step 2 (Traffic Flow on Each Carriageway)**: Lane arrows, upright/upside-down pavement text (`50`/`禁行機車`), vehicle orientation, `axis` output, and `警 52` on upstream approach(es).
    - **Step 3 (Front Lens vs Back Bracket from 2+ Opposing Angles)**: Confirm dark lens/radar apertures vs solid rear backplate, and apply the Ironclad "雙頭怪" & Front-vs-Rear Conflict rules.
 
 ### Phase 4 — Cleanup & Structured Verdict Output
@@ -79,3 +83,4 @@ Run `gsv_hunter.py probe` along the resolved road axis (`--range 150 --step 25 -
 ## Tuning Log
 - **v1.0–v1.6.1 (2027-01-01)**: 5-phase protocol, `osm-lookup`, `[G]`/`[CAoS]` tagging, `shot --pano-id`, Both-Curbs Gate, Perpendicular Anchor-Curb Shots, Nearest-Junction `警 52` Shortcut, Ironclad "雙頭怪" Rule.
 - **v1.7 (2027-01-02)**: Added `dist_m < 15 m` fast-start (`probe` before `osm-lookup` to avoid PBF contention), Stop-Line Reverse-Look + `[CAoS]` vehicle-occlusion breaker (`0932`, `7e6b`), Full `100–300 m` Chase Past Intersection (`03f0`), Non-Yellow Painted Camouflage (`6135` tan, `9baf` pink), Paired `< 80 m` Swivel-Twin Check (`58d4+7a2c` vs `497d/4c9d`), and Front-vs-Rear Conflict `dir=null` Safety Rule (`bfbe`, `e46a`, `17bc`).
+- **v1.8 (2027-01-02)**: Added `scripts/gsv_hunter.py triangulate` (2D ENU least-squares + pinhole pixel-to-bearing) and `axis` (2D PCA road-tangent fit over continuous same-carriageway `[G]` panos, replacing ad-hoc scripts and preventing single-frame heading or OSM cross-alley errors like `fd92`/`f0ac`), plus `uv run --offline` for `osm-lookup` and optical-ray sanity check.

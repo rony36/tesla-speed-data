@@ -487,6 +487,129 @@ def cmd_cleanup(args: argparse.Namespace) -> None:
         print(f"Deleted {target}")
 
 
+def cmd_triangulate(args: argparse.Namespace) -> None:
+    """Solve 2D local-tangent-plane least-squares ray intersection for pole localization."""
+    rays = []
+    for spec in args.ray:
+        parts = [float(x.strip()) for x in spec.split(",")]
+        if len(parts) == 3:
+            lat, lng, brg = parts
+        elif len(parts) in (5, 6):
+            lat, lng, hdg, fov, x_px = parts[:5]
+            img_w = parts[5] if len(parts) == 6 else 640.0
+            offset_rad = math.atan(((x_px - img_w / 2.0) / (img_w / 2.0)) * math.tan(math.radians(fov / 2.0)))
+            brg = (hdg + math.degrees(offset_rad)) % 360.0
+        else:
+            raise SystemExit(f"Invalid --ray spec '{spec}': expected 3, 5, or 6 comma-separated numbers")
+        rays.append((lat, lng, brg % 360.0))
+
+    if len(rays) < 2:
+        raise SystemExit("triangulate requires at least 2 --ray arguments (3+ recommended for RMS)")
+
+    lat0 = sum(r[0] for r in rays) / len(rays)
+    lng0 = sum(r[1] for r in rays) / len(rays)
+    m_per_lat = 111320.0
+    m_per_lng = 111320.0 * math.cos(math.radians(lat0))
+
+    a00 = a01 = a11 = b0 = b1 = 0.0
+    local_rays = []
+    for lat, lng, brg in rays:
+        ox = (lng - lng0) * m_per_lng
+        oy = (lat - lat0) * m_per_lat
+        rad = math.radians(brg)
+        dx, dy = math.sin(rad), math.cos(rad)
+        nx, ny = -dy, dx  # unit normal to ray
+        c = nx * ox + ny * oy
+        a00 += nx * nx
+        a01 += nx * ny
+        a11 += ny * ny
+        b0 += nx * c
+        b1 += ny * c
+        local_rays.append((ox, oy, dx, dy, nx, ny, brg))
+
+    det = a00 * a11 - a01 * a01
+    if abs(det) < 1e-9:
+        raise SystemExit("Rays are parallel or degenerate; cannot triangulate")
+
+    px = (a11 * b0 - a01 * b1) / det
+    py = (-a01 * b0 + a00 * b1) / det
+
+    new_lat = lat0 + py / m_per_lat
+    new_lng = lng0 + px / m_per_lng
+
+    per_ray = []
+    sq_sum = 0.0
+    for ox, oy, dx, dy, nx, ny, brg in local_rays:
+        vx, vy = px - ox, py - oy
+        perp_err = abs(vx * nx + vy * ny)
+        along = vx * dx + vy * dy
+        sq_sum += perp_err * perp_err
+        per_ray.append({
+            "bearing_deg": round(brg, 2),
+            "perp_err_m": round(perp_err, 3),
+            "dist_m": round(math.hypot(vx, vy), 2),
+            "forward": along > 0,
+        })
+
+    rms_m = math.sqrt(sq_sum / len(rays))
+    out = {
+        "new_lat": round(new_lat, 6),
+        "new_lng": round(new_lng, 6),
+        "rms_m": round(rms_m, 3),
+        "max_err_m": round(max(r["perp_err_m"] for r in per_ray), 3),
+        "ray_count": len(rays),
+        "rays": per_ray,
+    }
+    print(json.dumps(out, ensure_ascii=False, indent=2))
+
+
+def cmd_axis(args: argparse.Namespace) -> None:
+    """Fit road tangent bearing from 2+ ordered same-carriageway [G] pano coordinates."""
+    pts = []
+    for spec in args.pt:
+        parts = [float(x.strip()) for x in spec.split(",")]
+        if len(parts) != 2:
+            raise SystemExit(f"Invalid --pt spec '{spec}': expected lat,lng")
+        pts.append((parts[0], parts[1]))
+
+    if len(pts) < 2:
+        raise SystemExit("axis requires at least 2 --pt arguments")
+
+    lat0 = sum(p[0] for p in pts) / len(pts)
+    lng0 = sum(p[1] for p in pts) / len(pts)
+    m_per_lat = 111320.0
+    m_per_lng = 111320.0 * math.cos(math.radians(lat0))
+
+    xy = [((lng - lng0) * m_per_lng, (lat - lat0) * m_per_lat) for lat, lng in pts]
+    sxx = sum(x * x for x, _ in xy)
+    syy = sum(y * y for _, y in xy)
+    sxy = sum(x * y for x, y in xy)
+
+    # Principal axis via 2x2 symmetric eigendecomposition
+    theta = 0.5 * math.atan2(2.0 * sxy, sxx - syy)
+    ux, uy = math.cos(theta), math.sin(theta)
+    # Orient along first -> last point
+    fx, fy = xy[-1][0] - xy[0][0], xy[-1][1] - xy[0][1]
+    if ux * fx + uy * fy < 0:
+        ux, uy = -ux, -uy
+
+    axis_deg = math.degrees(math.atan2(ux, uy)) % 360.0
+    opp_deg = (axis_deg + 180.0) % 360.0
+    span_m = math.hypot(fx, fy)
+    # Max perpendicular deviation from straight line
+    nx, ny = -uy, ux
+    max_curve_m = max(abs(x * nx + y * ny) for x, y in xy)
+
+    out = {
+        "axis_deg": round(axis_deg, 1),
+        "opp_deg": round(opp_deg, 1),
+        "span_m": round(span_m, 1),
+        "max_curve_m": round(max_curve_m, 2),
+        "pt_count": len(pts),
+    }
+    print(json.dumps(out, ensure_ascii=False, indent=2))
+
+
 def normalize_negative_flag_values(argv: list[str]) -> list[str]:
     """Allow `--offsets -90,-30,30,90`, `--lateral -9`, and `--pano-id -...` without argparse error."""
     value_flags = {"--offsets", "--lateral", "--dists", "--pitch", "--pano-id"}
@@ -581,6 +704,25 @@ def main() -> None:
     cl.add_argument("--cid", default="")
     cl.add_argument("--all", action="store_true")
     cl.set_defaults(func=cmd_cleanup)
+
+    tr = sub.add_parser(
+        "triangulate",
+        help="Least-squares multi-ray pole triangulation (accepts lat,lng,bearing or lat,lng,hdg,fov,x_px[,w])",
+    )
+    tr.add_argument(
+        "--ray",
+        action="append",
+        required=True,
+        help="Ray spec: lat,lng,bearing_deg OR lat,lng,hdg_deg,fov_deg,x_px[,img_w=640]",
+    )
+    tr.set_defaults(func=cmd_triangulate)
+
+    ax = sub.add_parser(
+        "axis",
+        help="Fit true road tangent bearing from 2+ ordered same-carriageway [G] pano coordinates",
+    )
+    ax.add_argument("--pt", action="append", required=True, help="Ordered point: lat,lng")
+    ax.set_defaults(func=cmd_axis)
 
     args = ap.parse_args(normalize_negative_flag_values(sys.argv[1:]))
     args.func(args)
