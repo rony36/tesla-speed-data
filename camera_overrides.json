@@ -3262,6 +3262,78 @@
       "new_lng": 121.442227,
       "dir": 0.5,
       "note": "L3 GSV 2025-04 [G] (User-caught Neon lock, 7 calls, rms=0.135m): fixed L-arm rear-shot NB pole on 新莊中環路二段台65橋下 median hedge (50+警52 verified 165m upstream), axis=0.5° (rescued from pre-v1.9 false REMOVED_GHOST)."
+    },
+    "f77fe7a40e1a": {
+      "new_lat": 24.13842,
+      "new_lng": 120.608958,
+      "dir": 91.7,
+      "note": "L3 GSV 2024-10 [G] (Neon rescue #36, 10 calls, rms=0.075m): fixed L-arm rear-shot EB pole on 南屯永春南路148號 south sidewalk (-36.4m SW), axis=91.7°."
+    },
+    "f74f51042559": {
+      "new_lat": 24.166489,
+      "new_lng": 120.673387,
+      "dir": 343.0,
+      "note": "L3 GSV 2025-10 [G] (Neon rescue #37, 8 calls, rms=0.123m): fixed L-arm rear-shot NB pole on 北區中清路一段447號×漢口路 central median, axis=343.0°."
+    },
+    "f3d42c020d4e": {
+      "new_lat": 24.156011,
+      "new_lng": 120.694374,
+      "dir": 179.9,
+      "note": "L3 GSV 2024-11/2025-12 [G] (Neon rescue #38, 12 calls, rms=0.314m): fixed L-arm rear-shot SB pole on 北區進化路×興進路 median (50+警52 verified), axis=179.9°."
+    },
+    "d092ecb04d6e": {
+      "new_lat": 24.075356,
+      "new_lng": 120.699959,
+      "dir": 352.5,
+      "note": "L3 GSV 2025-11 [G] (Neon rescue #39, 17 calls, rms=0.62m): fixed L-arm rear-shot NB pole on 霧峰中正路1236號 median (+29.8m N, 50+警52 verified), axis=352.5°."
+    },
+    "114dd124aafc": {
+      "new_lat": 24.989776,
+      "new_lng": 121.539621,
+      "dir": 0.9,
+      "note": "L3 GSV 2025-01/04 [G] (flash v1.9, 13 calls, rms=0.749m): fixed L-arm rear-shot NB pole on 台北羅斯福路6段469巷口 median, axis=0.9°."
+    },
+    "3dec0378e447": {
+      "new_lat": 25.053948,
+      "new_lng": 121.612311,
+      "dir": 86.2,
+      "note": "L3 GSV 2025-06/11 [G] (flash v1.9, 13 calls, rms=0.198m): fixed rear-shot EB pole on 台北市民大道8段500號 median (-87.1m WSW of raw), axis=86.2°."
+    },
+    "47163b11d6c6": {
+      "new_lat": 25.081788,
+      "new_lng": 121.570046,
+      "dir": 111.5,
+      "note": "L3 GSV 2025-05 [G] (flash v1.9, 12 calls, rms=0.27m): fixed rear-shot ESE pole on 台北內湖路1段324號 MRT median, axis=111.5° (+21.5° fix)."
+    },
+    "25ed113e5b70": {
+      "new_lat": 25.052639,
+      "new_lng": 121.611593,
+      "dir": 82.7,
+      "note": "L3 GSV 2025-10 [G] (flash v1.9, 13 calls, rms=0.026m): fixed L-arm rear-shot EB pole on 台北忠孝東路七段511號 median (50+警52 verified), axis=82.7°."
+    },
+    "3ea142cd16fb": {
+      "new_lat": 25.027776,
+      "new_lng": 121.537927,
+      "dir": 0.7,
+      "note": "L3 GSV 2024-09/2025-02 [G] (flash v1.9, 14 calls, rms=0.375m): fixed L-arm rear-shot NB pole on 台北建國南路2段179號 surface median, axis=0.7°."
+    },
+    "48df0c35e054": {
+      "new_lat": 25.078477,
+      "new_lng": 121.580961,
+      "dir": 89.3,
+      "note": "L3 GSV 2025-03 [G] (flash v1.9, 15 calls, rms=0.273m): fixed L-arm rear-shot EB pole on 台北文德路66巷口 MRT median (50+警52 verified), axis=89.3°."
+    },
+    "3ccc2d9c0f0e": {
+      "new_lat": 24.991641,
+      "new_lng": 121.551462,
+      "dir": 163.1,
+      "note": "L3 GSV 2025-01 [G] (flash v1.9, 16 calls, rms=0.342m): fixed rear-shot SB pole at 台北辛亥路6段懷恩隧道出口 median, axis=163.1°."
+    },
+    "49b8706cf922": {
+      "new_lat": 25.033001,
+      "new_lng": 121.496679,
+      "dir": 252.8,
+      "note": "L3 GSV 2024-12/2025-05 [G] (flash v1.9, 14 calls, rms=1.692m): fixed L-arm rear-shot WB pole on 台北艋舺大道297號 median (50+警52 verified), axis=252.8°."
     }
   }
 }
