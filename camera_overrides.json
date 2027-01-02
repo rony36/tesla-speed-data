@@ -2741,6 +2741,55 @@
       "new_lng": 121.451891,
       "dir": 182.9,
       "note": "GSV L3 L50 W18 (0.23m RMS): 淡水台2正德國中賢孝校區前 west curb; fixed L-arm rear-shot SB 182.9° (50 pavement verified)"
+    },
+    "17d248f4bd7d": {
+      "new_lat": 25.042752,
+      "new_lng": 121.460085,
+      "dir": 0.6,
+      "note": "GSV L3 L50 W19 (Neon rescue, 0.02m same-pass / 1.45m 4-ray RMS): 新莊思源×長青(往五股) raised divider under MRT viaduct (9.9m ENE of raw); fixed L-arm rear-shot NB 0.6°"
+    },
+    "d6f3d0ee0147": {
+      "new_lat": 25.061517,
+      "new_lng": 121.65142,
+      "dir": 78.9,
+      "note": "[CARDINAL] GSV L3 L50 W19 (0.75m RMS): 汐止台5線14.4K(往基隆) raised median; fixed L-arm rear-shot EB 78.9°"
+    },
+    "968d743c924a": {
+      "new_lat": 25.005414,
+      "new_lng": 121.441326,
+      "dir": 185.9,
+      "note": "GSV L3 L50 W19 (0.19m RMS): 板橋環河西五歡仔園陸橋前(往土城) west curb; fixed L-arm rear-shot SB 185.9° (50+警52 verified)"
+    },
+    "d1e6f7fd0488": {
+      "new_lat": 25.103613,
+      "new_lng": 121.775072,
+      "dir": 350.0,
+      "note": "GSV L3 L50 W19 (1.36m RMS): 瑞芳台2丁5.95K瑞楓陸橋前(往基隆) east curb; fixed L-arm rear-shot NB 350.0° (50+警52 verified)"
+    },
+    "ab37fc99ee5c": {
+      "new_lat": 25.208935,
+      "new_lng": 121.652768,
+      "dir": 267.6,
+      "limit": 60,
+      "note": "[LIMIT_CHANGE] GSV L3 L50 W19 (0.26m RMS): 萬里台2大鵬國小對面(往金山) north shoulder; fixed L-arm rear-shot WB 267.6°; upstream 60 sign & dual-lane 60 pavement verified (limit 50->60)"
+    },
+    "bd8594e5c4a6": {
+      "new_lat": 25.029368,
+      "new_lng": 121.482964,
+      "dir": 341.6,
+      "note": "[CARDINAL] GSV L3 L50 W19 (0.03m RMS): 板橋環河西四002597燈桿旁(往三重) gravel median; fixed L-arm rear-shot NB 341.6° (50+警52 verified)"
+    },
+    "b8b397d2a9bf": {
+      "new_lat": 25.173372,
+      "new_lng": 121.435794,
+      "dir": 281.4,
+      "note": "[CARDINAL] GSV L3 L50 W19 (0.79m RMS): 淡水文化×中正(往漁人碼頭) raised median; fixed L-arm rear-shot WNW 281.4°"
+    },
+    "c2bf8773779d": {
+      "new_lat": 24.953305,
+      "new_lng": 121.553294,
+      "dir": 81.9,
+      "note": "GSV L3 L50 W19 (0.15m RMS): 新店北宜二82巷口(往坪林) south curb; fixed L-arm rear-shot EB 81.9° (50+警52 verified)"
     }
   }
 }
