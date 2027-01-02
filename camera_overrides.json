@@ -2844,6 +2844,54 @@
       "new_lng": 121.026671,
       "dir": 349.1,
       "note": "[COORD_DRIFT] GSV L3 L50 W20 (0.004m RMS): 竹科力行×世界先進便道 raised median nose (16.5m SE of raw); fixed rear-shot NNW 349.1°"
+    },
+    "ef13259cb547": {
+      "new_lat": 24.922907,
+      "new_lng": 121.549375,
+      "dir": 186.3,
+      "note": "GSV L3 L50 W21 (Neon rescue, 0.45m RMS): 新店新烏二×屈尺(往烏來) west curb low-mount ~18m upstream of stop line (7.0m WNW of raw); fixed L-arm rear-shot SB 186.3°"
+    },
+    "e2ac52e2d239": {
+      "new_lat": 25.066831,
+      "new_lng": 121.664621,
+      "dir": 249.3,
+      "note": "[CARDINAL] GSV L3 L50 W21 (Neon rescue, 0.099m RMS): 汐止台5線15.86K(往汐止) raised median; 20.7° fix (270->249.3°), fixed rear-shot WSW 249.3°"
+    },
+    "1695bf1991bf": {
+      "new_lat": 24.832501,
+      "new_lng": 120.951618,
+      "dir": 97.6,
+      "note": "[COORD_DRIFT] GSV L3 L50 W21 (User-guided Neon lock, 0.94m RMS): 新竹東大三77巷口(往市區) south curb ~30cm E of striped utility pole (14.4m W of raw); fixed rear-shot EB 97.6°"
+    },
+    "73e0a259ddce": {
+      "new_lat": 24.803882,
+      "new_lng": 120.977022,
+      "dir": 280.6,
+      "note": "[COORD_DRIFT] GSV L3 L50 W21 (0.50m RMS): 新竹東大高架花園街上方 elevated WB deck concrete divider (13.3m E of raw); fixed rear-shot WNW 280.6°"
+    },
+    "983606dd4623": {
+      "new_lat": 24.805133,
+      "new_lng": 120.955683,
+      "dir": 197.9,
+      "note": "[CARDINAL][COORD_DRIFT] GSV L3 L50 W21 (1.53m RMS): 新竹經國二×延平一 raised median (17.2m NE of raw); fixed rear-shot SSW 197.9° (50+警52 verified)"
+    },
+    "d50c15db957b": {
+      "new_lat": 24.781977,
+      "new_lng": 120.991863,
+      "dir": null,
+      "note": "[BIDIR_UPGRADE][COORD_DRIFT] GSV L3 L50 W21 (0.17m RMS): 竹科園區三×研新四 east sidewalk (15.2m SSW of raw); NB-facing lens 353.2° + NB-only 50+警52 conflicts 180° with gov.tw dir=180 往南 -> bidirectional fail-safe"
+    },
+    "70c8a3e03a45": {
+      "new_lat": 24.825385,
+      "new_lng": 121.05777,
+      "dir": 283.7,
+      "note": "[CARDINAL] GSV L3 L50 W21 (0.074m RMS): 新埔文山亞東369號 north sidewalk planter; fixed rear-shot WNW 283.7°"
+    },
+    "8ad9f06e25f4": {
+      "new_lat": 24.780303,
+      "new_lng": 121.006322,
+      "dir": 1.6,
+      "note": "[COORD_DRIFT] GSV L3 L50 W21 (0.072m RMS): 竹科新安×園區一 raised central median (40.5m S of raw); fixed rear-shot NB 1.6°"
     }
   }
 }
