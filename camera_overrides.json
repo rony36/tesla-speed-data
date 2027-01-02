@@ -3112,6 +3112,66 @@
       "new_lng": 120.765483,
       "dir": 283.5,
       "note": "L3 GSV 2025-11 [G] (flash v1.9, 13 calls, rms=0.281m): fixed L-arm rear-shot WB pole on 北屯東山路二段151-3號 north curb, shifted 5.8m N, axis=283.5°."
+    },
+    "07daa49684ee": {
+      "new_lat": 24.829416,
+      "new_lng": 120.960439,
+      "dir": 289.9,
+      "note": "L3 GSV 2026-02 [G] (User-guided Neon lock, 6 calls, rms=0.005m): fixed L-arm rear-shot WB pole on 新竹公道五路四段 north curb (205.4m ESE of raw), axis=289.9°."
+    },
+    "47a0f7e75538": {
+      "new_lat": 24.126918,
+      "new_lng": 120.646127,
+      "dir": 181.8,
+      "note": "L3 GSV 2025-11 [G] (Neon rescue #34, 20 calls, rms=0.113m): fixed rear-shot SB pole on 文心南路 west curb (99.2m N of raw, 50+警52 verified), axis=181.8°."
+    },
+    "5fa0719b9659": {
+      "new_lat": 24.130968,
+      "new_lng": 120.74143,
+      "dir": 90.1,
+      "note": "L3 GSV 2026-03 [CAoS] + 2025-10 [G] landmark anchor (Neon rescue #33, 18 calls): reinstalled fixed L-arm EB pole on 太平長龍路一段 south curb (~15.2m ESE of raw, 50+警52 verified), axis=90.1°."
+    },
+    "873cfa71d281": {
+      "new_lat": 24.149564,
+      "new_lng": 120.699647,
+      "dir": 12.6,
+      "note": "L3 GSV 2025-12 [G] (flash v1.9, 13 calls, rms=0.216m): fixed L-arm rear-shot NB pole on 東區旱溪西路二段17巷口 east curb (17.7m SE), axis=12.6°."
+    },
+    "8ea77a9058d9": {
+      "new_lat": 24.122659,
+      "new_lng": 120.67931,
+      "dir": 179.6,
+      "note": "L3 GSV 2025-12 [G] (flash v1.9, 13 calls, rms=1.11m): fixed rear-shot SB pole on 南區國光路×南門路 median (50+警52 verified), axis=179.6°."
+    },
+    "809dc4b75c49": {
+      "new_lat": 24.196199,
+      "new_lng": 120.594727,
+      "dir": 194.0,
+      "note": "L3 GSV 2025-12 [G] (flash v1.9, 12 calls, rms=0.703m): fixed rear-shot SB pole on 西屯都會園路 median, axis=194.0°."
+    },
+    "790a2a610b24": {
+      "new_lat": 24.302401,
+      "new_lng": 120.545009,
+      "dir": 359.1,
+      "note": "L3 GSV 2024-08 [G] (flash v1.9, 15 calls, rms=0.44m): fixed L-arm rear-shot NB pole on 高美環港北路190燈桿 east curb (+139.2m N of raw), axis=359.1°."
+    },
+    "8d9102f22789": {
+      "new_lat": 24.111501,
+      "new_lng": 120.679139,
+      "dir": 166.9,
+      "note": "L3 GSV 2025-12 [G] (flash v1.9, 16 calls, rms=0.132m): fixed L-arm rear-shot SB pole on 大里國光路二段505號 median (50+警52 verified), axis=166.9°."
+    },
+    "9c7cfbb18932": {
+      "new_lat": 24.150803,
+      "new_lng": 120.647334,
+      "dir": 270.0,
+      "note": "L3 GSV 2025-09 [G] (flash v1.9, 15 calls, rms=0.857m): fixed multi-sensor WB pole on 南屯公益路二段×文心路一段 median (警52 WB verified), axis=270.0°."
+    },
+    "901a254c1de2": {
+      "new_lat": 24.145058,
+      "new_lng": 120.627269,
+      "dir": 92.4,
+      "note": "L3 GSV 2025-10/2026-11 [G] (flash v1.9, 15 calls, rms=0.036m): fixed L-arm rear-shot EB pole on 南屯向上路三段418號 median, axis=92.4°."
     }
   }
 }
