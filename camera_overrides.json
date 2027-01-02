@@ -3250,6 +3250,12 @@
       "new_lng": 121.586241,
       "dir": 79.6,
       "note": "L3 GSV 2025-12 [G] (flash v1.9, 16 calls, rms=0.23m): fixed L-arm rear-shot EB pole on 台北市民大道七段 planter island, axis=79.6°."
+    },
+    "a8418fb9d910": {
+      "new_lat": 24.952946,
+      "new_lng": 121.544849,
+      "dir": 106.6,
+      "note": "L3 GSV 2025-04 [G] (User-caught Neon lock, 9 calls, rms=0.126m): fixed rear-shot EB pole on 新店北宜路一段246號 south sidewalk (8.2m S of raw), axis=106.6° (rescued from pre-v1.9 false REMOVED_GHOST)."
     }
   }
 }
