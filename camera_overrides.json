@@ -1797,6 +1797,36 @@
       "new_lng": 120.56342,
       "dir": 208.0,
       "note": "GSV 2024-06/2025-03 dual-angle L3 locked (RMS 0.29m, 14.3m ENE): 員林中山路1段×柳橋東路口 中央分隔島固定單向南向拍車尾 axis 208.0° (fixes 180°, L=60)"
+    },
+    "dbc2d40f9de9": {
+      "new_lat": 23.857714,
+      "new_lng": 120.595716,
+      "dir": 153.7,
+      "note": "GSV 2024-05 dual-angle L3 locked (RMS 0.13m): 彰化田中縣141線13.3K南下 固定L臂雙機單向南向拍車尾 axis 153.7° (fixes 180°, L=60)"
+    },
+    "9e9dd7e73dba": {
+      "new_lat": 22.531478,
+      "new_lng": 120.403679,
+      "dir": 207.8,
+      "note": "GSV 2024-09/2026-11 dual-angle L3 locked (<0.5m, 15.3m ENE): 高雄林園台25線14.5K 中央分隔島固定單向北向南拍車尾 axis 207.8° (fixes 180°, L=60; 僅南下有60+警52)"
+    },
+    "1a3ee0db490d": {
+      "new_lat": 24.832439,
+      "new_lng": 120.927178,
+      "dir": 28.6,
+      "note": "GSV 2026-03 dual-angle L3 locked (10.6m SSW): 新竹西濱路×榮濱南路口 中央分隔島L臂固定單向南往北拍車尾 axis 28.6° (fixes 0°, L=60; 僅北上上游120m有60+警52)"
+    },
+    "779ca7d1c466": {
+      "new_lat": 24.822025,
+      "new_lng": 121.09376,
+      "dir": null,
+      "note": "GSV 2026-06/11 dual-angle L3 locked (RMS 0.05m, 14.9m WSW): 新竹新埔新關路五埔段×1046巷 無分隔島路邊單面箱＋最新警局PDF無單向限定＋東西雙向皆有60+警52; 依鐵則設dir=null (L=60)"
+    },
+    "92d854777c46": {
+      "new_lat": 23.717135,
+      "new_lng": 120.551452,
+      "dir": null,
+      "note": "GSV 2024-02/03/07 dual-angle L3 locked (RMS 1.34m, 87.4m ESE): 雲林斗六明德北路×育英北街 中央分隔島可轉式圓管座＋東西雙向皆有60+警52; 依鐵則設dir=null (L=60)"
     }
   }
 }
