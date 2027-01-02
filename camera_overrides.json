@@ -3220,6 +3220,36 @@
       "new_lng": 120.713652,
       "dir": 346.9,
       "note": "L3 GSV 2024-07/08 [G] (flash v1.9, 16 calls, rms=0.736m): fixed rear-shot NB pole on 太平市民大道一段×溪洲西路 median (-35.4m SSE), axis=346.9°."
+    },
+    "6fe46ac23125": {
+      "new_lat": 24.7742,
+      "new_lng": 120.998579,
+      "dir": 125.4,
+      "note": "L3 GSV 2026-03 [G] (User-guided Neon lock, 4 calls, rms=0.093m): fixed dual L-arm rear-shot ESE pole at 竹科園區三路119號 (+47.2m ESE), axis=125.4° (+35.4° fix)."
+    },
+    "9dc658b35b05": {
+      "new_lat": 24.785045,
+      "new_lng": 121.079821,
+      "dir": null,
+      "note": "L3 GSV 2026-11 [G] (User-guided Neon lock, 16 calls, rms=0.09m): 芎林文德路259號 pole on west ditch plinth (+85m NNE of raw, axis=189.8°), dual 50+警52 on undivided 2-lane road -> fail-safe dir=null."
+    },
+    "bbc58a7263a2": {
+      "new_lat": 24.181934,
+      "new_lng": 120.597703,
+      "dir": 91.5,
+      "note": "L3 GSV 2024-09/10 [G] (Neon rescue #35, 13 calls, rms=0.723m): fixed L-arm rear-shot EB K-band pole on 臺灣大道四段2088號 central median behind Golden Rain Tree, axis=91.5°."
+    },
+    "ecdc16efbe85": {
+      "new_lat": 24.176653,
+      "new_lng": 120.71059,
+      "dir": 167.3,
+      "note": "L3 GSV 2024-07/2025-12 [G] (flash v1.9, 13 calls, rms=0.032m): fixed L-arm rear-shot SB pole on 北屯旱溪東路三段51號 west levee curb (50+警52 verified), axis=167.3°."
+    },
+    "0330c881d2ad": {
+      "new_lat": 25.049976,
+      "new_lng": 121.586241,
+      "dir": 79.6,
+      "note": "L3 GSV 2025-12 [G] (flash v1.9, 16 calls, rms=0.23m): fixed L-arm rear-shot EB pole on 台北市民大道七段 planter island, axis=79.6°."
     }
   }
 }
