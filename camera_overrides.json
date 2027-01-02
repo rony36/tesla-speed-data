@@ -3070,6 +3070,48 @@
       "new_lng": 119.656843,
       "dir": 76.9,
       "note": "L3 GSV 2026-05 [G] (flash v1.9, 16 calls, rms=0.143m): Penghu dusty-pink fixed rear-shot EB pole on 縣道202線湖西段7.1k south curb, shifted 5.7m NE, axis=76.9°."
+    },
+    "2d46168487fb": {
+      "new_lat": 24.221276,
+      "new_lng": 120.653032,
+      "dir": 97.4,
+      "note": "L3 GSV 2025-12 [G] (Neon rescue #32, 20 calls, rms=0.041m): fixed L-arm + strobe post on 大雅雅潭路四段 median (52.1m WNW of raw), dir=97.4° (82.6° fix from official 180°!)."
+    },
+    "743360aaac08": {
+      "new_lat": 24.167703,
+      "new_lng": 120.733365,
+      "dir": 0.1,
+      "note": "L3 GSV 2025-11 [G] (flash v1.9, 13 calls, rms=0.127m): fixed L-arm rear-shot NB pole on 北屯廍子路456號 east sidewalk, shifted 9.8m SW, axis=0.1°."
+    },
+    "58413a6b4162": {
+      "new_lat": 24.087032,
+      "new_lng": 120.696029,
+      "dir": 160.9,
+      "note": "L3 GSV 2025-11 [G] (flash v1.9, 12 calls, rms=0.292m): fixed L-arm rear-shot SB pole on 大里中興路一段288號 west curb, shifted 11.7m WSW, axis=160.9°."
+    },
+    "74f07e4afd68": {
+      "new_lat": 24.188043,
+      "new_lng": 120.718241,
+      "dir": 170.2,
+      "note": "L3 GSV 2025-12 [G] (flash v1.9, 13 calls, rms=1.392m): fixed L-arm rear-shot SB pole on 北屯軍功路二段571號 west curb, axis=170.2°."
+    },
+    "581df5f5b2b2": {
+      "new_lat": 24.142611,
+      "new_lng": 120.657288,
+      "dir": 0.9,
+      "note": "L3 GSV 2024-05/2025-11 [G] (flash v1.9, 14 calls, rms=0.009m): fixed rear-shot NB pole on 西區忠明南路×福人街 median, shifted 6.5m WNW, axis=0.9°."
+    },
+    "5550c96625b5": {
+      "new_lat": 24.192755,
+      "new_lng": 120.671446,
+      "dir": 330.0,
+      "note": "L3 GSV 2024-06 [G] (flash v1.9, 16 calls, rms=0.424m): fixed rear-shot NNW pole on 北屯后庄路×松竹路三段 median, dir=330.0° (-30.0° fix)."
+    },
+    "52309a141206": {
+      "new_lat": 24.198964,
+      "new_lng": 120.765483,
+      "dir": 283.5,
+      "note": "L3 GSV 2025-11 [G] (flash v1.9, 13 calls, rms=0.281m): fixed L-arm rear-shot WB pole on 北屯東山路二段151-3號 north curb, shifted 5.8m N, axis=283.5°."
     }
   }
 }
