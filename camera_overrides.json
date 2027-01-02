@@ -2678,6 +2678,34 @@
       "new_lng": 120.320271,
       "dir": 345.0,
       "note": "GSV 2026-03 dual-angle L3 locked (RMS 0.11m, 18.1m SE): 高雄高楠公路×德民路口 東南角固定單向南向北拍車尾 axis 345.0° (fixes 0°, L=60; 僅北上有60+警52)"
+    },
+    "e146e3c5ecbb": {
+      "new_lat": 22.948749,
+      "new_lng": 120.173851,
+      "dir": 342.4,
+      "note": "GSV 2025-02 dual-angle L3 locked (RMS 0.74m, 148m NNW): 臺南安平港聯外道路高分鯤鯓54右38號電桿 中央分隔島固定單向北向拍車尾 axis 342.4° (fixes 0°, L=60; 上游144m有警52)"
+    },
+    "52efaa527c10": {
+      "new_lat": 24.163476,
+      "new_lng": 120.717785,
+      "dir": 104.2,
+      "note": "GSV 2024-07/2025-12 dual-angle L3 locked (RMS 0.49m): 北屯太原路三段1027-1號前 中央分隔島固定單向西向東拍車尾 axis 104.2° (fixes 90°, L=60; 西行無警52)"
+    },
+    "72312dc5a1ba": {
+      "new_lat": 25.182076,
+      "new_lng": 121.450765,
+      "dir": 124.9,
+      "note": "GSV 2024-01 dual-angle L3 locked (RMS 0.99m): 淡水淡金路2段125號 輕軌橋下中央分隔島固定單向往淡水拍車尾 axis 124.9° (fixes 135°, L=60; 僅往淡水有60+警52)"
+    },
+    "211691c4f962": {
+      "new_lat": 24.666072,
+      "new_lng": 120.965727,
+      "dir": 13.9,
+      "note": "GSV 2026-06 dual-angle L3 locked (RMS 0.56m, 30.9m NE): 苗栗三灣台3線95.5K 分隔島固定單向南向北拍車尾 axis 13.9° (fixes 0°, L=60; 僅北上有60+警52)"
+    },
+    "1df4d59d6b57": {
+      "dir": 165.6,
+      "note": "GSV 2022-10 [G] pre-install & 2026-03 [CAoS] overhead tech-enforcement L-arm at 斗南延平路×光華路 (2022-12-01 雲林多功能科技執法啟用); aligned SB dir 180°->165.6° (L=60)"
     }
   }
 }
